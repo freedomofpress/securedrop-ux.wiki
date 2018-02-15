@@ -22,7 +22,7 @@ Create interview script for SD user interview
 Over the next 2 weeks, advertise we are looking to speak with **current** SD users at IFF.
 
 ***Possible tweet message***
-"Are you a journlist? Do you use SecureDrop? Are you going to #IFF2018? We'd like to buy you a coffee and learn about yioyur esperience of using SD, See details here: https://LINK-TO-DISCOURSE-THREAD"
+"Are you a journalist? Do you use SecureDrop? Are you going to #IFF2018? We'd like to buy you a coffee and learn about your experience of using SD, See details here: https://LINK-TO-DISCOURSE-THREAD"
 
 ***SecureDrop Discourse post***
 ToDo
