@@ -65,6 +65,11 @@ I'd like to understand the SecureDrop development process.
 - Can you tell me about your tooling?
 - How is work split between CI/Testing/Web App?
 
+I'd like to understand the SecureDrop governance.
+- Who is empowered to make decisions on SecureDrop ?
+- How do someone become empowered to make decisions on SecureDrop ?
+- How are decisions made to prioritize what is implemented ?
+
 # Finishing
 
 Thanks very much [NAME/ALIAS] for your time and patience. As a little thank you, I'd like to give you this SecureDrop sticker.
