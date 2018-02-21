@@ -30,5 +30,5 @@ ToDo
 Research Interview participants
 
 Research materials
-[SecureDrop user interview script](SecureDropUserInterviewScript)
-[SecureDrop contributor interview script](SecureDropContributorInterviewScript)
+*  [SecureDrop user interview script](SecureDropUserInterviewScript)
+*  [SecureDrop contributor interview script](SecureDropContributorInterviewScript)
