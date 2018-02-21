@@ -1,5 +1,3 @@
-
-
 # Transcribing interviews
 
 2 very good tools for helping with transcribing interviews are:
