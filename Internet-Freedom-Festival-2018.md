@@ -14,6 +14,11 @@
 1, 2 above: carry out intercept interview
 3, 4 above: ask participants of 2 for other people to talk to
 
+**Localisation sprint**
+
+SD has been accepted to the Localisation Lab sprint. This will provide a good opportunity to meet potential contributors, potential users, and maybe current users.
+
+@ei8fdb will be at the sprint to understand localisation processes.  
 
 **Advertisement of research**
 Over the next 2 weeks, advertise we are looking to speak with **current** SD users at IFF.
