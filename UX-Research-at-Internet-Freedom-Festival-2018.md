@@ -28,3 +28,7 @@ Over the next 2 weeks, advertise we are looking to speak with **current** SD use
 ToDo
 
 Research Interview participants
+
+Research materials
+[SecureDrop user interview script](SecureDropUserInterviewScript)
+[SecureDrop contributor interview script](SecureDropContributorInterviewScript)
