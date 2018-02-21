@@ -1,5 +1,7 @@
 **Some notes**
 
+This page is for research participation advertisement for IFF 2018.
+
 On social media: It would be good if these messages could be published once second day between now and the 5th of March. (For Twitter: Tweetdeck has a great schedule tweet option) 
 
 **Short advertisement message**
