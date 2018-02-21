@@ -45,7 +45,7 @@ Do you have any questions before we begin?
 # About SecureDrop
 - Can you tell me how you got involved in SecureDrop?
 - In your own words, can you tell me what SecureDrop is?
-    - Further prompt if necessary: Describe what is does/what does it allow users to do?
+    - Further prompt if necessary: Describe what it does/what does it allow users to do?
 
 # SecureDrop users
 - Have you ever interacted with SecureDrop users?
