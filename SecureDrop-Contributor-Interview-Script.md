@@ -46,24 +46,21 @@ Do you have any questions before we begin?
 - Can you tell me your name, or an alias I can call you during this interview? 
 - Can you tell me your occupation?
     - Alternative: or what do you spend your time doing most?
-- Do you work at an organisation?
-    - What's it's name?
-    - Alternative: what does the organisation do?
-- Do you work with other journalists outside your organisation?
-- What country in the world do you work in?
+- Can you tell me how you got involved in SecureDrop?
 
 # About SecureDrop
-- Can you tell me how you got involved in SecureDrop?
+
 - In your own words, can you tell me what SecureDrop is?
     - Further prompt if necessary: Describe what it does/what does it allow users to do?
 
 # SecureDrop users
 - Have you ever interacted with SecureDrop users?
     - Can you tell me about that?
-    - Further prompt if necessary: Where was that? When was that?
+    - (Further prompt if necessary) Where was that? When was that?
 - What other ways do you interact with SecureDrop users?
     - (Further prompt if necessary) Can you tell me about the last time?
-- Can you tell me about the SecureDrop instance maintainers?
+- Can you tell me about the SecureDrop instance admins?
+    - (Clarification if needed) These are the people who work in the organisations that use SeureDrop
  
 # SecureDrop developement process
 
@@ -76,13 +73,13 @@ I'd like to understand the SecureDrop development process.
 - How is work split between CI/Testing/Web App?
 
 I'd like to understand the SecureDrop governance.
-- Who is empowered to make decisions on SecureDrop ?
-- How do someone become empowered to make decisions on SecureDrop ?
-- How are decisions made to prioritize what is implemented ?
+- Who is empowered to make decisions on SecureDrop?
+- How does someone become empowered to make decisions on SecureDrop?
+- How are decisions made to prioritize what is implemented?
 
 # Finishing
 
-Thanks very much [NAME/ALIAS] for your time and patience. As a little thank you, I'd like to give you this SecureDrop sticker.
+Thanks very much [NAME/ALIAS] for your time and patience. As a little thank you, I'd like to give you [SMALL GIFT].
 
 Is there anybody you know who uses SecureDrop? Would it be OK to introduce me to them so I can talk to them about SecureDrop?
 
