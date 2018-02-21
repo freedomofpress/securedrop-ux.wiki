@@ -1,9 +1,5 @@
 (Work-In-Progress)
 
-**Tools needed**
-- consent form
-- audio recorder
-- laptop(s) with SD running
 
 **Research objectives**
 
@@ -31,5 +27,5 @@ ToDo
 Research Interview participants
 
 Research materials
-*  [SecureDrop user interview script](SecureDropUserInterviewScript)
-*  [SecureDrop contributor interview script](SecureDropContributorInterviewScript)
+*  [SecureDrop user interview script](SecureDrop-User-Interview-Script)
+*  [SecureDrop contributor interview script](SecureDrop-Contributor-Interview-Script)
