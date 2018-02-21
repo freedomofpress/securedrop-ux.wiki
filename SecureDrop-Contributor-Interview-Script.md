@@ -28,7 +28,8 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 
 Hello there, my name is [interviewer]. I am a contributor to Securedrop. Thank you for agreeing to speak with me. I'd like to speak to you about SecureDrop.
 
-## OPTIONAL: Get consent for recording the audio of the session
+## Get consent for recording the audio of the session
+(This is only needed if you're actually able to record the interview)
 
 I would like to ask you for your permission to record our discussion today. 
 
