@@ -21,10 +21,11 @@ SD has been accepted to the Localisation Lab sprint. This will provide a good op
 @ei8fdb will be at the sprint to understand localisation processes.  
 
 **Advertisement of research**
-Over the next 2 weeks, advertise we are looking to speak with **current** SD users at IFF.
+It would be helpful to advertise on various channels that SecureDrop would like to speak with some users at IFF. Between now and the start of IFF (5th March)  
 
-***Possible tweet message***
-"Are you a journalist? Do you use SecureDrop? Are you going to #IFF2018? We'd like to buy you a coffee and learn about your experience of using SD, See details here: https://LINK-TO-DISCOURSE-THREAD"
+I've put together some [suggested advertisement content](Internet-Freedom-Festival-2018-Research-Participation).
+
+Over the next 2 weeks, advertise we are looking to speak with **current** SD users at IFF.
 
 ***SecureDrop Discourse post***
 ToDo
