@@ -13,10 +13,9 @@
 5. Become familiar with SecureDrop and reasons users use it (will help to formalise usability testing scenarios) 
 
 **Methodology**
-1, 2 above: carry out short opportunistic interview
-Link to @dachary's developer interview script
+1, 2 above: carry out intercept interview
 3, 4 above: ask participants of 2 for other people to talk to
-Create interview script for SD user interview
+
 
 **Advertisement of research**
 Over the next 2 weeks, advertise we are looking to speak with **current** SD users at IFF.
