@@ -16,6 +16,12 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 - About SecureDrop, and Usage of SecureDrop (to learn about their uderstanding, and usage of SecureDrop)
 - Usability of SecureDrop (to learn about difficulties the user may have)
 
+# Tools needed
+
+- laptop(s) with SD running
+- way to take notes (paper, or laptop)
+- audio recorder (optional)
+
 # Interview script
 
 ## Introduction
