@@ -18,7 +18,6 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 
 # Tools needed
 
-- laptop(s) with SD running
 - way to take notes (paper, or laptop)
 - audio recorder (optional)
 
