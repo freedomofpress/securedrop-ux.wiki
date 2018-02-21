@@ -74,8 +74,6 @@ I'd like to understand the SecureDrop governance.
 
 Thanks very much [NAME/ALIAS] for your time and patience. As a little thank you, I'd like to give you this SecureDrop sticker.
 
-Would it be OK if I asked you for an email address so I can contact you about SecureDrop? If you'd like to use PGP encrypted email I will send you my PGP key.
-
 Is there anybody you know who uses SecureDrop? Would it be OK to introduce me to them so I can talk to them about SecureDrop?
 
 Thanks again.
