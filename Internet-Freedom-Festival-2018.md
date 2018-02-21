@@ -10,7 +10,7 @@
 4. Make connection with 5-10 potential (i.e. not current) SD users
 5. Become familiar with SecureDrop and reasons users use it (will help to formalise usability testing scenarios) 
 
-**Methodology**
+**Methodologies**
 1, 2 above: carry out intercept interview
 3, 4 above: ask participants of 2 for other people to talk to
 
