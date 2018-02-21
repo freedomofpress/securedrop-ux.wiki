@@ -2,7 +2,7 @@
 
 Intercept Interviews are short, semi-structured, exploratory interviews (In the Internet Freedom community commonly called "Intercept Interviews") are useful ways of researching broad topics, 
 
-They provide you with basic understanding of what users do, and establish opportunities for further dialogue with users. 
+They provide you with basic understanding of what participants do, and establish opportunities for further dialogue with them. 
 
 These can then be used to carry out further, more focused research.
 
@@ -16,14 +16,19 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 - About SecureDrop, and Usage of SecureDrop (to learn about their uderstanding, and usage of SecureDrop)
 - Usability of SecureDrop (to learn about difficulties the user may have)
 
-
 # Interview script
 
 ## Introduction
 
 Hello there, my name is [interviewer]. I am a contributor to Securedrop. Thank you for agreeing to speak with me. I'd like to speak to you about SecureDrop.
 
-## Get consent
+## OPTIONAL: Get consent for recording the audio of the session
+
+I would like to ask you for your permission to record our discussion today. Recording allows me to focus my attention on you. I will use this recording to make notes of our discussion today. Once I've made the notes, I will delete the recording.
+
+May I record our discussion?
+
+## Get consent for questions and making notes public
 
 You can answer my questions to the extent that you feel comfortable. You're free to choose not to answer a question, or to stop the interview at any moment. OK?
 
