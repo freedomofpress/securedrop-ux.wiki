@@ -5,7 +5,7 @@
 [Useful software tools for user centred design](Useful Software Tools)
 
 # User Research
-(Interview outputs)[interviewoutputs]
+[Interview outputs](interviewoutputs)
 
 # Useful articles
 [User Experience without user research is not User Experience](https://www.nngroup.com/articles/ux-without-user-research/)
