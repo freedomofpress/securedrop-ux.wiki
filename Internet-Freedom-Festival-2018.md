@@ -1,5 +1,6 @@
 (Work-In-Progress)
 
+See the [SecureDrop Agenda at IFF](https://forum.securedrop.club/t/securedrop-agenda-internet-freedom-festival-2018/426/4) for details.
 
 **Research objectives**
 
