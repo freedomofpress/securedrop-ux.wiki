@@ -6,6 +6,7 @@ If you have a relationship with a SecureDrop user, you can use this email templa
 
 # Recruitment email for SecureDrop users 
 
+<pre>
 From: ux@securedrop.org
 
 Dear SecureDrop user,
@@ -35,7 +36,7 @@ Sincerely,
 [3] https://lab.securedrop.club/main/ux/wikis/SecureDrop-User-Interview-Script
 [4] http://www.ei8fdb.org/thoughts/
 [5] https://uxmag.com/articles/the-secret-to-designing-an-intuitive-user-experience
-
+</pre>
 
 # Recruitment email for SecureDrop instance admins
 coming-shortly
