@@ -4,6 +4,9 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 
 [Useful software tools for user centred design](Useful Software Tools)
 
+# Research participant recruitment
+[Research recruitment email template](Research recruitment email template)
+
 # User Research
 [Interview outputs](interviewoutputs)
 
