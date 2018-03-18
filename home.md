@@ -15,7 +15,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 [User Research Guidelines](User-Research-Guidelines)
 
 # User Research
-[Journalist interactions with the journalist interface](journalist_interface)
+[Journalist interactions with the journalist interface](journalist-tools-to-communicate-with-sources-interview-script)
 
 [Interview outputs](interviewoutputs)
 
