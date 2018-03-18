@@ -17,5 +17,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 
 [Interview outputs](interviewoutputs)
 
+[User Research Guidelines](User-Research-Guidelines)
+
 # Useful articles
 [User Experience without user research is not User Experience](https://www.nngroup.com/articles/ux-without-user-research/)
