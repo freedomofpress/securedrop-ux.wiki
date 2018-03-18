@@ -28,4 +28,4 @@ Over the years, a number of improvements were implemented to improve the journal
 
 * [Add globe icon in the locale dropdown for better understanding](https://github.com/freedomofpress/securedrop/pull/3121) (2018)
 * [Css: Delete confirmation with css-only modal](https://github.com/freedomofpress/securedrop/pull/2946) (2017)
-* [Localization](https://github.com/freedomofpress/securedrop/issues/480)
+* [Localization](https://github.com/freedomofpress/securedrop/issues/480) (2017)
