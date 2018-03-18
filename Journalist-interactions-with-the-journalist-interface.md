@@ -10,13 +10,22 @@ The journalist interface covers how a journalist interacts with the online serve
 
 # Issues
 
-Over the years, a number of improvements were implemented to improve the journalist interface and some of them were suggested but not acted upon, or left in a draft state implementation that could be resumed:
+Over the years, a number of improvements were implemented to improve the journalist interface and some of them were suggested but not acted upon, or left in a draft state implementation that could be resumed.
 
-* [1550 - proposing retirement of Shared Inbox](https://github.com/freedomofpress/securedrop/issues/1550) (2017)
-* [1488 - create *per user* vs. per newsroom individual message starring](https://github.com/freedomofpress/securedrop/issues/1488) (2016)
-* [98 - Allow sources contact specific journalists](https://github.com/freedomofpress/securedrop/issues/98) (2013)
-* [1356 - Allow sources to choose specific destinations for their submissions](https://github.com/freedomofpress/securedrop/issues/1356) (2016)
-* [1170 - Submission categories] (https://github.com/freedomofpress/securedrop/issues/1170) (2015)
-* [1489 - Conversation history in the Secure Viewing Station](https://github.com/freedomofpress/securedrop/issues/1489) (2016)
-* [1540 - Recommended 0.4 JOURNALIST UI fixes](https://github.com/freedomofpress/securedrop/issues/1540) (2017)
-* [1355 - Assign journalists to specific sources](https://github.com/freedomofpress/securedrop/issues/1355) was [implemented](https://github.com/freedomofpress/securedrop/pull/1359) in 2016 and [withdrawn](https://github.com/freedomofpress/securedrop/pull/1671) in 2017 for technical reasons
+## Proposed workflow improvements
+
+* [proposing retirement of Shared Inbox](https://github.com/freedomofpress/securedrop/issues/1550) (2017)
+* [create *per user* vs. per newsroom individual message starring](https://github.com/freedomofpress/securedrop/issues/1488) (2016)
+* [Allow sources contact specific journalists](https://github.com/freedomofpress/securedrop/issues/98) (2013)
+* [Allow sources to choose specific destinations for their submissions](https://github.com/freedomofpress/securedrop/issues/1356) (2016)
+* [Submission categories] (https://github.com/freedomofpress/securedrop/issues/1170) (2015)
+* [1Conversation history in the Secure Viewing Station](https://github.com/freedomofpress/securedrop/issues/1489) (2016)
+* [Recommended 0.4 JOURNALIST UI fixes](https://github.com/freedomofpress/securedrop/issues/1540) (2017)
+* [Assign journalists to specific sources](https://github.com/freedomofpress/securedrop/issues/1355) was [implemented](https://github.com/freedomofpress/securedrop/pull/1359) in 2016 and [withdrawn](https://github.com/freedomofpress/securedrop/pull/1671) in 2017 for technical reasons
+* [daily email alert to journalists about submissions received in the past 24h](https://github.com/freedomofpress/securedrop/pull/2803) (2018, **in progress**)
+
+## Usability improvements implemented after 2016
+
+* [Add globe icon in the locale dropdown for better understanding](https://github.com/freedomofpress/securedrop/pull/3121) (2018)
+* [Css: Delete confirmation with css-only modal](https://github.com/freedomofpress/securedrop/pull/2946) (2017)
+* [Localization](https://github.com/freedomofpress/securedrop/issues/480)
