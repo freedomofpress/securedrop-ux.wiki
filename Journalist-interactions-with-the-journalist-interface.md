@@ -10,7 +10,7 @@ The journalist interface covers how a journalist interacts with the online serve
 
 # Issues
 
-Over the years, a number of improvements were implemented to improve the journalist interface and some of them were suggested but not acted upon, or left in a draft state implementation that could be resumed. Late 2017 all issues have been labeled and issues with no labels are labeled on a weekly basis:
+Over the years, a number of improvements were implemented for the journalist interface and some of them were suggested but not acted upon, or left in a draft state implementation that could be resumed. Late 2017 all issues have been labeled and issues with no labels are labeled on a weekly basis:
 
 * [journalist experience](https://github.com/freedomofpress/securedrop/issues?q=is%3Aopen+is%3Aissue+label%3A%22goals%3A+journalist+experience%22)
 * [journalist interface](https://github.com/freedomofpress/securedrop/issues?q=is%3Aopen+is%3Aissue+label%3Ajournalist_interface)
