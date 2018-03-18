@@ -18,6 +18,5 @@ Over the years, a number of improvements were implemented to improve the journal
 * [1356 - Allow sources to choose specific destinations for their submissions](https://github.com/freedomofpress/securedrop/issues/1356) (2016)
 * [1170 - Submission categories] (https://github.com/freedomofpress/securedrop/issues/1170) (2015)
 * [1489 - Conversation history in the Secure Viewing Station](https://github.com/freedomofpress/securedrop/issues/1489) (2016)
-* [1540 - Recommended 0.4 JOURNALIST UI fixes] (https://github.com/freedomofpress/securedrop/issues/1540) (2017)
-
-
+* [1540 - Recommended 0.4 JOURNALIST UI fixes](https://github.com/freedomofpress/securedrop/issues/1540) (2017)
+* [1355 - Assign journalists to specific sources](https://github.com/freedomofpress/securedrop/issues/1355) was [implemented](https://github.com/freedomofpress/securedrop/pull/1359) in 2016 and [withdrawn](https://github.com/freedomofpress/securedrop/pull/1671) in 2017 for technical reasons
