@@ -8,7 +8,7 @@ The journalist interface covers how a journalist interacts with the online serve
 * The web interface implements a webmail like interface, [introduced in 2011](https://github.com/freedomofpress/securedrop/commits/8b1b3580137a57c76f27a9c90101926255da2b5b)
 * All documents and messages are encrypted and cannot be read from the web interface, the journalists must download them, copy them to the airgap workstation that has the private key to decrypt them
 
-# Issues
+# The backlog, what was done and what is in progress
 
 Over the years, a number of improvements were implemented for the journalist interface and some of them were suggested but not acted upon, or left in a draft state implementation that could be resumed. Late 2017 all issues have been labeled and issues with no labels are labeled on a weekly basis:
 
