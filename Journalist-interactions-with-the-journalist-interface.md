@@ -15,7 +15,7 @@ Over the years, a number of improvements were implemented for the journalist int
 * [journalist experience](https://github.com/freedomofpress/securedrop/issues?q=is%3Aopen+is%3Aissue+label%3A%22goals%3A+journalist+experience%22)
 * [journalist interface](https://github.com/freedomofpress/securedrop/issues?q=is%3Aopen+is%3Aissue+label%3Ajournalist_interface)
 
-To get a better view of the current state of our work and what was accomplished in the past year, issues and pull request were sorted below:
+To get a better view of the current state of our work and what was accomplished in the past year, issues and pull request were sorted below. Note that the **Admin** interface, although part of the journalist interface from a technical point of view is not meant to be used by journalists and is left out.
 
 ## Implemented workflow improvements after 2016
 
