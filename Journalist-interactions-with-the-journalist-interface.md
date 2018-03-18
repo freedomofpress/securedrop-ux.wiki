@@ -33,6 +33,7 @@ To get a better view of the current state of our work and what was accomplished 
 * [1Conversation history in the Secure Viewing Station](https://github.com/freedomofpress/securedrop/issues/1489) (2016)
 * [Recommended 0.4 JOURNALIST UI fixes](https://github.com/freedomofpress/securedrop/issues/1540) (2017)
 * [Assign journalists to specific sources](https://github.com/freedomofpress/securedrop/issues/1355) was [implemented](https://github.com/freedomofpress/securedrop/pull/1359) in 2016 and [withdrawn](https://github.com/freedomofpress/securedrop/pull/1671) in 2017 for technical reasons
+* [Possible race condition when two Journalists Reply to same Source simultaneously](https://github.com/freedomofpress/securedrop/issues/1728)
 
 ## Usability improvements implemented after 2016
 
@@ -45,9 +46,13 @@ To get a better view of the current state of our work and what was accomplished 
 
 ## Proposed usability improvements
 
-* ???
+* [Add injectable organization name to source/journalist interface](https://github.com/freedomofpress/securedrop/issues/1575)
+* [Change reset buttons for YubiKey/Authenticator in Journalist/Admin interface](https://github.com/freedomofpress/securedrop/issues/1572)
+* [Show message for journalists when replies are deleted](https://github.com/freedomofpress/securedrop/issues/3097)
+* [Downloaded submissions should reflect the logged in journalist's status](https://github.com/freedomofpress/securedrop/issues/3074)
 
-## Journalist workflow improvements in progress unrelated to the web interface
+## Journalist workflow improvements unrelated to the web interface
 
-* [daily email alert to journalists about submissions received in the past 24h](https://github.com/freedomofpress/securedrop/pull/2803)
-* [Add simple GUI updater for Tails journalist workstation ](https://github.com/freedomofpress/securedrop/issues/3076)
+* [daily email alert to journalists about submissions received in the past 24h](https://github.com/freedomofpress/securedrop/pull/2803) (**in progress**)
+* [Add simple GUI updater for Tails journalist workstation ](https://github.com/freedomofpress/securedrop/issues/3076) (**in progress**)
+* [better documentation for a journalist working with the SVS](https://github.com/freedomofpress/securedrop/issues/2721)
