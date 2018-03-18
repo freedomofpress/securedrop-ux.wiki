@@ -64,3 +64,12 @@ In the past, user interaction were designed and implemented based on private con
 * We have no trace of the conversations that led to a design decision. When the time comes to challenge the assumptions (for instance, is the shared inbox a good idea?), we risk introducing a regression. For instance, we could decide to revert the [force journalists to use diceware passwords](https://github.com/freedomofpress/securedrop/pull/1509) because journalists complain about these long passwords and we have no record of the user research that led to this decision.
 
 * We do not conduct user research before implementing a change in the journalist workflow. For instance the idea [periodically send email notifications to journalists](https://github.com/freedomofpress/securedrop/issues/544) lingered during a few years and that gave it some legitimity. The decision to implement it was motivated by a private conversation between a journalist new to SecureDrop and a developer, late 2017. It was a [significant effort that lasted months](https://github.com/freedomofpress/securedrop/pull/2803) and involved five developers. Because there was no user research, there is a chance that journalist do not actually want that change, which would be a waste of developer time.
+
+# Proposed methology
+
+* Intercept interviews with journalists who are SecureDrop users either [generic](https://lab.securedrop.club/main/ux/wikis/SecureDrop-User-Interview-Script) or more specific (for instance focused on the journalist interface rather than the broader SecureDrop usage).
+* Compile an [affinity diagram](https://www.nngroup.com/articles/affinity-diagram/) based on the interview transcripts
+* Create a [forum thread](https://forum.securedrop.club/c/ux) to figure out how to approach a desired workflow modification
+* Conduct paper based or prototype experiments with users to validate the change
+* Create one or more [issues](https://github.com/freedomofpress/securedrop/issues/new) to discuss the implementation of a desired workflow change
+* Implement the issues
