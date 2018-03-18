@@ -14,7 +14,9 @@ Over the years, a number of improvements were implemented to improve the journal
 
 ## Implemented workflow improvements after 2016
 
-* [Force journalists to use diceware passwords](https://github.com/freedomofpress/securedrop/pull/1509)
+* [Force journalists to use diceware passwords](https://github.com/freedomofpress/securedrop/pull/1509) (2017)
+* [Add unread submission icon and select all unread button to submission view](https://github.com/freedomofpress/securedrop/issues/1353) (2017)
+* [Fix button inconsistencies](https://github.com/freedomofpress/securedrop/pull/1665) (2017)
 
 ## Proposed workflow improvements
 
@@ -26,7 +28,6 @@ Over the years, a number of improvements were implemented to improve the journal
 * [1Conversation history in the Secure Viewing Station](https://github.com/freedomofpress/securedrop/issues/1489) (2016)
 * [Recommended 0.4 JOURNALIST UI fixes](https://github.com/freedomofpress/securedrop/issues/1540) (2017)
 * [Assign journalists to specific sources](https://github.com/freedomofpress/securedrop/issues/1355) was [implemented](https://github.com/freedomofpress/securedrop/pull/1359) in 2016 and [withdrawn](https://github.com/freedomofpress/securedrop/pull/1671) in 2017 for technical reasons
-* [daily email alert to journalists about submissions received in the past 24h](https://github.com/freedomofpress/securedrop/pull/2803) (2018, **in progress**)
 
 ## Usability improvements implemented after 2016
 
@@ -39,4 +40,9 @@ Over the years, a number of improvements were implemented to improve the journal
 
 ## Proposed usability improvements
 
-* pass
+* ???
+
+## Journalist workflow improvements in progress unrelated to the web interface
+
+* [daily email alert to journalists about submissions received in the past 24h](https://github.com/freedomofpress/securedrop/pull/2803)
+* [Add simple GUI updater for Tails journalist workstation ](https://github.com/freedomofpress/securedrop/issues/3076)
