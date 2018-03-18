@@ -36,8 +36,8 @@ If you have feedback or questions about these guidelines, please contact us by e
 
 14. We aim to review these research guidelines every year and update them if necessary.
 
-[1] https://userresearch.blog.gov.uk/2014/06/05/how-we-do-research-analysis-in-agile/
-[2] https://www.nngroup.com/articles/affinity-diagram/
+1. https://userresearch.blog.gov.uk/2014/06/05/how-we-do-research-analysis-in-agile/
+2. https://www.nngroup.com/articles/affinity-diagram/
 
 These guidelines were developed publicly by the Secure Drop community at:
 
