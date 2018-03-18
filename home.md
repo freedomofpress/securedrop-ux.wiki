@@ -11,13 +11,12 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 
 # Research participant recruitment
 [Research recruitment email template](Research recruitment email template)
+[User Research Guidelines](User-Research-Guidelines)
 
 # User Research
 [Journalist interactions with the journalist interface](journalist_interface)
 
 [Interview outputs](interviewoutputs)
-
-[User Research Guidelines](User-Research-Guidelines)
 
 # Useful articles
 [User Experience without user research is not User Experience](https://www.nngroup.com/articles/ux-without-user-research/)
