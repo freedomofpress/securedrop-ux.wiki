@@ -14,6 +14,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 
 # User Research
 [Journalist interactions with the journalist interface](journalist_interface)
+
 [Interview outputs](interviewoutputs)
 
 # Useful articles
