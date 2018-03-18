@@ -31,9 +31,8 @@ If you have feedback or questions about these guidelines, please contact us by e
 11. Video clips might be shown in presentations to SecureDrop contributors. As part of the informed consent process, participants can request that no video clips from their research session are kept. In extraordinary circumstances, we might want to include video clips in public presentations. Research participants will be contacted in advance to obtain explicit consent in these cases. Participants' faces, if captured in the video recording, will be blurred to make them unrecognizable to the best of our ability.
 
 12. The research analysis process is carried out by SecureDrop contributors using the affinity diagram approach.
-
-* https://userresearch.blog.gov.uk/2014/06/05/how-we-do-research-analysis-in-agile/
-* https://www.nngroup.com/articles/affinity-diagram/
+  * https://userresearch.blog.gov.uk/2014/06/05/how-we-do-research-analysis-in-agile/
+  * https://www.nngroup.com/articles/affinity-diagram/
 
 13. The SecureDrop user experience team produces a report summarizing the research findings. There may be two versions of this report: one with video clips available to SecureDrop contributors only, and one without video clips that will be publicly available. Apart from the removal of the video clips, both reports are identical.
 
