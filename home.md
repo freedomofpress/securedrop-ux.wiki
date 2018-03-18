@@ -11,6 +11,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 
 # Research participant recruitment
 [Research recruitment email template](Research recruitment email template)
+
 [User Research Guidelines](User-Research-Guidelines)
 
 # User Research
