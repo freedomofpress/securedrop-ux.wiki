@@ -2,6 +2,12 @@
 
 The journalist interface covers how a journalist interacts with the online server in which encrypted submissions from sources are stored.
 
+# Description
+
+* The journalist accesses a web interface which is only accessible as a .onion service
+* The web interface implements a webmail like interface, [introduced in 2011](https://github.com/freedomofpress/securedrop/commits/8b1b3580137a57c76f27a9c90101926255da2b5b)
+* All documents and messages are encrypted and cannot be read from the web interface, the journalists must download them, copy them to the airgap workstation that has the private key that will allow them to decrypt them
+
 # Issues
 
 * [UX Wiki](https://lab.securedrop.club/main/ux/wikis/home)
