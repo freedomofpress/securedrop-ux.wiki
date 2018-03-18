@@ -56,3 +56,10 @@ To get a better view of the current state of our work and what was accomplished 
 * [daily email alert to journalists about submissions received in the past 24h](https://github.com/freedomofpress/securedrop/pull/2803) (**in progress**)
 * [Add simple GUI updater for Tails journalist workstation ](https://github.com/freedomofpress/securedrop/issues/3076) (**in progress**)
 * [better documentation for a journalist working with the SVS](https://github.com/freedomofpress/securedrop/issues/2721)
+
+# Problems with our current approach to the journalist interface
+
+In the past, user interaction were designed and implemented based on private conversations and developer's intuition. This is problematic because:
+
+* We have no trace of the conversations that led to a design decision. When the time comes to challenge the assumptions (for instance, is the shared inbox a good idea?), we risk introducing a regression. For instance, we could decide to revert the [force journalists to use diceware passwords](https://github.com/freedomofpress/securedrop/pull/1509) because journalists complain about these long passwords and we have no record of the user research that led to this decision.
+
