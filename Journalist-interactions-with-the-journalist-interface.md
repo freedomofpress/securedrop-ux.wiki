@@ -33,7 +33,7 @@ To get a better view of the current state of our work and what was accomplished 
 * [1Conversation history in the Secure Viewing Station](https://github.com/freedomofpress/securedrop/issues/1489) (2016)
 * [Recommended 0.4 JOURNALIST UI fixes](https://github.com/freedomofpress/securedrop/issues/1540) (2017)
 * [Assign journalists to specific sources](https://github.com/freedomofpress/securedrop/issues/1355) was [implemented](https://github.com/freedomofpress/securedrop/pull/1359) in 2016 and [withdrawn](https://github.com/freedomofpress/securedrop/pull/1671) in 2017 for technical reasons
-* [Possible race condition when two Journalists Reply to same Source simultaneously](https://github.com/freedomofpress/securedrop/issues/1728)
+* [Possible race condition when two Journalists Reply to same Source simultaneously](https://github.com/freedomofpress/securedrop/issues/1728) (2017)
 
 ## Usability improvements implemented after 2016
 
