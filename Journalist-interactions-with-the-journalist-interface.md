@@ -12,6 +12,10 @@ The journalist interface covers how a journalist interacts with the online serve
 
 Over the years, a number of improvements were implemented to improve the journalist interface and some of them were suggested but not acted upon, or left in a draft state implementation that could be resumed.
 
+## Implemented workflow improvements after 2016
+
+* [Force journalists to use diceware passwords](https://github.com/freedomofpress/securedrop/pull/1509)
+
 ## Proposed workflow improvements
 
 * [proposing retirement of Shared Inbox](https://github.com/freedomofpress/securedrop/issues/1550) (2017)
@@ -29,3 +33,10 @@ Over the years, a number of improvements were implemented to improve the journal
 * [Add globe icon in the locale dropdown for better understanding](https://github.com/freedomofpress/securedrop/pull/3121) (2018)
 * [Css: Delete confirmation with css-only modal](https://github.com/freedomofpress/securedrop/pull/2946) (2017)
 * [Localization](https://github.com/freedomofpress/securedrop/issues/480) (2017)
+* [Added expiration to sessions](https://github.com/freedomofpress/securedrop/pull/1494) (2017)
+* [indication of which journalist is logged in](https://github.com/freedomofpress/securedrop/issues/2293) (2017)
+* [Improve the login form usability by making input fields larger](https://github.com/freedomofpress/securedrop/pull/2417) (2017)
+
+## Proposed usability improvements
+
+* pass
