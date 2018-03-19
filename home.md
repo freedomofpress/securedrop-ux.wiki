@@ -3,6 +3,9 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 # UX Meetings
 * [16 March 2018](ux-meetings/20180316)
 
+# UX Design decisions
+
+
 [Research at Internet Freedom Festival 2018](Internet Freedom Festival 2018)
 
 [Useful software tools for user centred design](Useful Software Tools)
