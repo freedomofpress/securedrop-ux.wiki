@@ -1,10 +1,13 @@
+# Date
+Late March, 2018
+
+#Notes by
+@ei8fdb 
+
+# Description
 The note is to explain the rationale behind the feature documented in [GH 3076 - Add simple GUI updater for Tails journalist workstation ](https://github.com/freedomofpress/securedrop/issues/3076#issuecomment-374319180).
 
 It comes from a conversation with a SecureDrop (SD) contributor.
-
-Date: Late March, 2018
-
-Notes by: @ei8fdb
 
 ------------------------
 
@@ -15,10 +18,10 @@ After doing a number of site visits to SD users, "to do CLI things for journalis
 
 2. even though they know the importance of doing updates are not willing (comment: or possibly not technical proficient enough) to do any manual [...] Tails upgrades that require "more than clicking a button in a GUI"
 
-## Awareness that something's wrong
+## User's awareness that something's wrong
 The reason for the site visit was to address the exact issue of the update - "they only knew of the need to manually upgrade Tails (since Tails puts up a dialog box to let users know they are behind), which was the reason they had requested a visit
 
-### Finding the issue
+## Finding the issue
 Once onsite by talking to journalists and inspecting their workstations, the contributor found the journalist was aware of the need for the update, but "seeing that every "upgrade" action involving the command line had not been done due to them not being comfortable and not understanding".
 
 In normal circumstances "their administrator usually does, but when they are not with their administrator they are basically out of luck". This was due to the administrator
