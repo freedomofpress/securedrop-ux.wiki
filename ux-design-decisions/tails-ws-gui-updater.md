@@ -3,6 +3,7 @@ The note is to explain the rationale behind the feature documented in [GH 3076 -
 It comes from a conversation with a SecureDrop (SD) contributor.
 
 Date: Late March, 2018
+
 Notes by: @ei8fdb
 
 ------------------------
