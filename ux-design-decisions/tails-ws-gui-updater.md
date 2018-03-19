@@ -30,3 +30,7 @@ In normal circumstances "their administrator usually does, but when they are not
 The contributor has observed this issue at least 4 times.  
 
 They think the issue is a large scale problem - though due to the technical proficiency of many SD users they "manage to update regardless of the difficulty (this happens because the admins are on top of things), they just don't love the workflow".
+
+There is a need for this feature to provide the users with an easy way, non-threatening/technical over-complicated way to update their Tails workstation.
+
+The benefit the user gets is maintained security by applying required updates.
