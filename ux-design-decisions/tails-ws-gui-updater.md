@@ -12,7 +12,7 @@ Late March, 2018
 ------------------------
 
 # The problem
-Users are not updating the** SecureDrop related pieces** of the SD Tails workstation software.
+Users are not updating the **SecureDrop related pieces** of the SD Tails workstation software.
 
 (For background: there are two kinds of updates "Tails" (non-SD pieces maintained by Tails) and "SD", there is an automatic update for the former already provided by Tails, but the latter would be provided by this updater)
 
@@ -38,4 +38,4 @@ They think the issue is a large scale problem - though due to the technical prof
 
 There is a need for this feature to provide the users with an easy way, non-threatening/technical over-complicated way to update their Tails workstation.
 
-The benefit the user gets is maintained security by applying required updates.
+The benefit the user gets is maintained security by applying required updates**.
