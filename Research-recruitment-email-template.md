@@ -74,7 +74,7 @@ Dear Journalist,
 TL;DR: You can help improve the tools sources use to communicate with journalists with a 30 minute interview.
 
 * Why do you need my help?
-The SecureDrop team is constantly fighting two battles: security and usability. Every security improvement means more usability challenges[1]. The SecureDrop UX team is actively looking for feedback from journalists with experience handling classified or confidential documents to ensure it evolves in a user centered way. [2]
+The SecureDrop team is constantly fighting two battles: security and usability. Every security improvement means more usability challenges[1]. The SecureDrop UX team is actively looking for first hand testimony from journalists with experience handling classified or confidential documents to ensure it evolves in a user centered way. [2]
 As a journalist, you can help by taking part in a 30 minute interview conducted by Bernard Tyers[3], a member of the SecureDrop UX team.
 
 * What happens after the interview?
