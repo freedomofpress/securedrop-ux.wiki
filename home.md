@@ -6,10 +6,10 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 * [26 March 2018](ux-meetings/20180326)
 * [Meeting template](ux-meetings/template)
 
-# UX Design decisions
+# UX Design research and decisions
 
-- [Github Issue 3076](ux-design-decisions/tails-ws-gui-updater)
-- [Security indicator on the source page](https://lab.securedrop.club/main/ux/wikis/ux-meetings/ux-design-decisions/security-indicator-on-the-source-page)
+- [Tails SecureDrop GUI updater](ux-design-decisions/tails-ws-gui-updater): **implementation stage**
+- [Security indicator on the source page](https://lab.securedrop.club/main/ux/wikis/ux-meetings/ux-design-decisions/security-indicator-on-the-source-page): **discussion stage**
 
 # Research participant recruitment
 
