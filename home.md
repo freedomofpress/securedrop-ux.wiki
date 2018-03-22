@@ -9,24 +9,21 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 # UX Design decisions
 
 - [Github Issue 3076](ux-design-decisions/tails-ws-gui-updater)
-
 - [Security indicator on the source page](https://lab.securedrop.club/main/ux/wikis/ux-meetings/ux-design-decisions/security-indicator-on-the-source-page)
 
-- [Research at Internet Freedom Festival 2018](Internet Freedom Festival 2018)
-
-- [Useful software tools for user centred design](Useful Software Tools)
-
-- [Organisations that have SecureDrop instances](https://securedrop.org/directory)
-
 # Research participant recruitment
-[Research recruitment email template](Research recruitment email template)
 
-[User Research Guidelines](User-Research-Guidelines)
+- [Research at Internet Freedom Festival 2018](Internet Freedom Festival 2018)
+- [Research recruitment email template](Research recruitment email template)
+- [User Research Guidelines](User-Research-Guidelines)
 
 # User Research
-[Journalist interactions with the journalist interface](Journalist-interactions-with-the-journalist-interface)
 
-[Interview outputs](interviewoutputs)
+- [Journalist interactions with the journalist interface](Journalist-interactions-with-the-journalist-interface)
+- [Interview outputs](interviewoutputs)
 
-# Useful articles
-[User Experience without user research is not User Experience](https://www.nngroup.com/articles/ux-without-user-research/)
+# Useful articles and links
+
+- [User Experience without user research is not User Experience](https://www.nngroup.com/articles/ux-without-user-research/)
+- [Software tools for user centred design](Useful Software Tools)
+- [Organisations that have SecureDrop instances](https://securedrop.org/directory)
