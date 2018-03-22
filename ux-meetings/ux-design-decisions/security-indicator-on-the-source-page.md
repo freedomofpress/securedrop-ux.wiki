@@ -26,6 +26,9 @@ Example of organization not listed in the [securedrop.org directory](https://sec
 
 Example of an unbranded [SecureDrop instance](https://pubdrop4dw6rk3aq.onion/) running SecureDrop 0.4.3, with a vanity onion suggesting **pubdrop** is the organization that tried to set it up.
 
+Example of a branded [SecureDrop instance](https://pubdrop4dw6rk3aq.onion/) running SecureDrop 0.4.3 with a SSL certificate that belongs to a known news organization.
+
+
 ## Finding the issue
 
 The contributor talked to a dozen person in half a dozen organizations (during conferences mostly). The contributor noticed that a large number of organizations who do not have SecureDrop would like to use it. However their mental model of SecureDrop is very similar to DropBox (some even switched the terms SecureDropBox) or WeTransfert. The contributor suspected this may lead some organizations to deploy SecureDrop as a DropBox/WeTransfert alternative and discard the inconvenient security features because their threat model does not require them. The contributor has knowledge of one organization where it actually is the case.
