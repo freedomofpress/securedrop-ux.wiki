@@ -7,14 +7,16 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 * [Meeting template](ux-meetings/template)
 
 # UX Design decisions
+
 - [Github Issue 3076](ux-design-decisions/tails-ws-gui-updater)
 
+- [Security indicator on the source page](https://lab.securedrop.club/main/ux/wikis/ux-meetings/ux-design-decisions/security-indicator-on-the-source-page)
 
-[Research at Internet Freedom Festival 2018](Internet Freedom Festival 2018)
+- [Research at Internet Freedom Festival 2018](Internet Freedom Festival 2018)
 
-[Useful software tools for user centred design](Useful Software Tools)
+- [Useful software tools for user centred design](Useful Software Tools)
 
-[Organisations that have SecureDrop instances](https://securedrop.org/directory)
+- [Organisations that have SecureDrop instances](https://securedrop.org/directory)
 
 # Research participant recruitment
 [Research recruitment email template](Research recruitment email template)
