@@ -8,7 +8,7 @@ Some SecureDrop did not follow the [recommended installation procedure](https://
 
 # The observations
 The contributor knows of one SecureDrop instance which does not implement some important security recommendations such as the airgap machine or OTP.
-Every new SecureDrop instance installed has the same source interface page and shows publicly when [looking for SecureDrop instances](http://www.onionsearh6bygec.onion/?q=securedrop).
+Every new SecureDrop instance installed has the same source interface page and shows publicly when [looking for SecureDrop instances](http://www.onionsearh6bygec.onion/?q=intitle%3Asecuredrop).
 
 ## User's awareness that something's wrong
 
