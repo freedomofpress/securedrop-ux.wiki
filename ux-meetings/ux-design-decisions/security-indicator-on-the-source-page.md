@@ -26,6 +26,8 @@ Example of organization not listed in the [securedrop.org directory](https://sec
 
 Example of an unbranded [SecureDrop instance](https://pubdrop4dw6rk3aq.onion/) running SecureDrop 0.4.3, with a vanity onion suggesting **pubdrop** is the organization that tried to set it up.
 
+Example of an unbranded [SecureDrop instance](http://623cq5q7n7agdinn.onion/) running SecureDrop 0.3.5
+
 Example of a branded [SecureDrop instance](https://pubdrop4dw6rk3aq.onion/) running SecureDrop 0.4.3 with a SSL certificate that belongs to a known news organization.
 
 
