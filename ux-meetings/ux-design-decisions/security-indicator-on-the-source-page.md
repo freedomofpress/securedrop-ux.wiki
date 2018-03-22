@@ -24,11 +24,11 @@ The source is not instructed to perform these verifications.
 
 Example of organization not listed in the [securedrop.org directory](https://securedrop.org/directory): [Invisible Institute](https://invisible.institute/) [landing page](https://invisible.institute/contact/) and [SecurDrop instance](http://uhuak5r55e4lic7e.onion/) up-to-date with 0.6.
 
-Example of an unbranded [SecureDrop instance](https://pubdrop4dw6rk3aq.onion/) running SecureDrop 0.4.3, with a vanity onion suggesting **pubdrop** is the organization that tried to set it up.
+Example of an unbranded [SecureDrop instance](https://pubdrop4dw6rk3aq.onion/) running SecureDrop 0.4.3, with a vanity onion **pubdrop** that suggests (but that can be faked) that Pro Publica is the organization that tried to set it up.
 
 Example of an unbranded [SecureDrop instance](http://623cq5q7n7agdinn.onion/) running SecureDrop 0.3.5
 
-Example of a branded [SecureDrop instance](https://pubdrop4dw6rk3aq.onion/) running SecureDrop 0.4.3 with a SSL certificate that belongs to a known news organization.
+Example of a branded [SecureDrop instance](https://pubdrop4dw6rk3aq.onion/) running SecureDrop 0.4.3 with a SSL certificate that belongs to Pro Publica
 
 
 ## Finding the issue
