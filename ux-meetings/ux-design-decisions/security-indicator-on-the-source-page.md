@@ -36,3 +36,9 @@ The contributor talked to a dozen person in half a dozen organizations (during c
 # Scale of the issue
 
 The contributor has observed the problem one time on a SecureDrop instance that has been active for more than one year. It stands to reason that other live SecureDrop instances also have the same problem but the contributor does not have first hand knowledge that it is the case.
+
+# TODO
+
+* Are there others instances with the same issue?
+* How many?
+* Are they all very bad, a bit bad, actually not that bad?
