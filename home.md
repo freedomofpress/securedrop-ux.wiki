@@ -11,7 +11,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 - [Tails SecureDrop GUI updater](ux-design-decisions/tails-ws-gui-updater): **implementation stage**
 - [Security indicator on the source page](https://lab.securedrop.club/main/ux/wikis/ux-meetings/ux-design-decisions/security-indicator-on-the-source-page): **discussion stage**
 
-# Research participant guidelines and recruitment
+# Research guidelines and participant recruitment
 
 - [User Research Guidelines](User-Research-Guidelines)
 - [Research recruitment email template](Research recruitment email template)
