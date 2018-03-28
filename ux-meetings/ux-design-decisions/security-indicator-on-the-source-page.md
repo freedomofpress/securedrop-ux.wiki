@@ -42,3 +42,4 @@ The contributor has observed the problem one time on a SecureDrop instance that 
 * Are there others instances with the same issue?
 * How many?
 * Are they all very bad, a bit bad, actually not that bad?
+* Idea: I would ask people to impersonate a source and submit classified documents via securedrop to a selected list of three SecureDrop instances, without the security indicator. Knowing that one has good security and is in the directory, another has good security but not in the directory, another has not good security. And run the same experience with the security indicator. With the objective of measuring a) in what way it influences how sources assert the security of an instance, b) how much it influences the submission workflow of a source
