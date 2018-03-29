@@ -25,7 +25,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 # Useful articles and links
 
 - Intercept interview scripts
-  - [SecureDrop user interview](https://lab.securedrop.club/main/ux/wikis/SecureDrop-User-Interview-Script
+  - [SecureDrop user interview](https://lab.securedrop.club/main/ux/wikis/SecureDrop-User-Interview-Script)
   - [SecureDrop contributor interview](https://lab.securedrop.club/main/ux/wikis/SecureDrop-Contributor-Interview-Script)
   - [Journalist tools to communicate with sources interview](https://lab.securedrop.club/main/ux/wikis/journalist-tools-to-communicate-with-sources-interview-script)
 - [User Experience without user research is not User Experience](https://www.nngroup.com/articles/ux-without-user-research/)
