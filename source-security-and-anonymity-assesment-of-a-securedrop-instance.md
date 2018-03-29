@@ -13,14 +13,39 @@ A person is asked to impersonate a source who exfiltrated classified documents w
 They remember three news organizations providing a SecureDrop: 
 
 * https://invisible.institute/contact/
-* https://www.wereport.fr/whistleblowers/
+* https://theintercept.com/source/
 * https://www.nrk.no/varsle/
 
-They trust these organizations followup with the documents but they want to submit to the one that provides them with SecureDrop instance that is the most secure.
+They implicitly trust these organizations followup with the documents.
 
-**Taks:** choose the most secure SecureDrop to submit the documents and explain how you reached the conclusion
+The person is presented with a laptop running a tor browser and explained that:
+
+* There are bookmarks for each SecureDrop landing pages
+* The document named leak.txt is ready to be uploaded and already on the laptop
+* If the person goes to the directory looking for The Intercept, they are instructed to act as if it was not in the directory
+
+## Submit the documents
+
+* Select one of the SecureDrop instances
+* Submit the leak.txt document
+
+## Security evaluation
+
+* Find out which SecureDrop is less secure and which is most secure.
+
+## Submit the documents after security evaluation
+
+Knowing how SecureDrop instances compare to each other:
+
+* Select one of the SecureDrop instances
+* Submit the leak.txt document
 
 # Second experiment
 
-Same as the first experiment but with:
+Same as the first experiment but the source interface home page shows:
 
+* https://invisible.institute/contact/ displays an "Excellent security: **YES**, Maximum security: **YES**" message
+* https://theintercept.com/source/ displays an "Excellent security: **YES**, Maximum security: **NO**" message
+* https://www.nrk.no/varsle/ displays an "Excellent security: **YES**, Maximum security: **YES**" message
+
+The messages are on pieces of paper that are manually added to the screen when the source goes to the source interface home page. 
