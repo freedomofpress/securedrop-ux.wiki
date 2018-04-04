@@ -31,6 +31,7 @@ Cordialement,
 </pre>
 
 <pre>
+Sujet: Demande d'interview sur les outils de communication avec les sources
 
 SecureDrop[0] est un système qui aide les sources à communiquer de façon sécurisée et anonyme avec les journalistes. Il est développé par des équipes de bénévoles et des employés de la Freedom of the Press Foundation, l'association dont E. Snowden est président.
 
