@@ -47,13 +47,13 @@ TL;DR: You can help improve the SecureDrop admin experience with a 30 minute int
 
 * Why do you need my help?
 The SecureDrop team is constantly fighting two battles: security and usability. Every security improvement means more usability challenges[1]. The SecureDrop UX team is actively looking for feedback from SecureDrop admins to ensure it evolves in a user centered way. [2]
-As an admin using SecureDrop, you can help by taking part in a 30 minute interview conducted by Bernard Tyers[3], a member of the SecureDrop UX team.
+As an admin using SecureDrop, you can help by taking part in a 30 minute interview conducted by a member of the SecureDrop UX team.
 
 * What happens after the interview?
 A transcript of the conversation will be sent for you to approve, even before it is shared with the SecureDrop team. You also get to decide if it is published for everyone to see or if it is only shared among the people participating in the SecureDrop UX team.
 
 * How will this help me?
-With these interviews we can better understand the mental model of a SecureDrop admin and adapt the conceptual model of the system accordingly. [4]
+With these interviews we can better understand the mental model of a SecureDrop admin and adapt the conceptual model of the system accordingly. [3]
 
 * OK, I want to help. Now what happens?
 Scheduling an interview is simple: just reply to this message. We prefer to meet in person, if possible, but an end-to-end encrypted video or voice conversation also works fine.
@@ -62,8 +62,7 @@ Sincerely,
 
 [1] http://www.jnd.org/dn.mss/when_security_gets_in_the_way.html
 [2] https://en.wikipedia.org/wiki/User-centered_design
-[3] http://www.ei8fdb.org/thoughts/
-[4] https://uxmag.com/articles/the-secret-to-designing-an-intuitive-user-experience
+[3] https://uxmag.com/articles/the-secret-to-designing-an-intuitive-user-experience
 </pre>
 
 # Recruitment email for journalists with experience handling classified or confidential documents
