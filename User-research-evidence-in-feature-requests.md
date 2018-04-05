@@ -7,7 +7,7 @@ By **user research evidence** we mean any observations or insights obtained via 
 Interactions with users can happen directly (primary research) and indirectly (secondary research):
 
 * Some examples of direct interactions with users:
-  * Planned user research activities such as interviews, contextual enquiries or usability studies.
+  * Planned user research activities such as [interviews](http://internetfreedom.secondmuse.com/framework-elements/intercept-interviews/), [contextual enquiries](https://en.wikipedia.org/wiki/Contextual_inquiry) or [usability studies](https://en.wikipedia.org/wiki/Usability_testing).
   * Conversations with users in person (at conferences or events) or remotely (e-mail, Gitter, forum, etc).
   * Experiences from maintaining a SecureDrop instance or providing support for their maintainers.
   * Experiences using SecureDrop for sending or receiving documents.
@@ -32,7 +32,7 @@ You only need to answer two questions:
 Here is an example (please note that this example is completely fictional and made up!):
 
 * **Observation or insight:** journalists using SecureDrop seem to struggle to identify which documents have already been read or dealt with by colleagues at their news organisation.
-* **How did I collect it?:** on Friday April 6th 2018 I attended a presentation at the Foreign Press Association in London. I striked a conversation with a couple of journalists working for a media organisation that happens to use SecureDrop. They commented on how they came to understand the importance of SecureDrop, but also told me about some of the challenges they experience with it. One of them was the fact that there was no way of signalling to other journalists that you had taken ownership of a certain document, which led to some confusion and duplication of effort.
+* **How did I collect it?:** on Friday April 6th 2018 I attended a presentation at the Foreign Press Association in London. I striked a conversation with a couple of journalists working for a media organisation that happens to use SecureDrop. They commented on how they came to understand the importance of SecureDrop, but also told me about some of the challenges they experience with it. One of them was the fact that there was no way of signaling to other journalists that you had taken ownership of a certain document, which led to some confusion and duplication of effort.
 
 ## What happens if I don't have any user research evidence?
 
