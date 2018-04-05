@@ -32,7 +32,7 @@ You only need to answer two questions:
 Here is an example (please note that this example is completely fictional and made up!):
 
 * **Observation or insight:** journalists using SecureDrop seem to struggle to identify which documents have already been read or dealt with by colleagues at their news organisation.
-* **How did I collect it?:** on Friday April 6th 2018 I attended a presentation at the Foreign Press Association in London. I striked a conversation with a couple of journalists working for a media organisation that happens to use SecureDrop. They commented on how they came to understand the importance of SecureDrop, but also told me about some of the challenges they experience with it. One of them was the fact that there was no way of signaling to other journalists that you had taken ownership of a certain document, which led to some confusion and duplication of effort.
+* **How did I collect it?:** on Friday April 6th 2018 I attended a presentation at the Foreign Press Association in London. I had a conversation with a couple of journalists working for a media organisation that happens to use SecureDrop. They commented on how they came to understand the importance of SecureDrop, but also told me about some of the challenges they experience with it. One of them was the fact that there was no way of signaling to other journalists that you had taken ownership of a certain document, which led to some confusion and duplication of effort.
 
 ## What happens if I don't have any user research evidence?
 
