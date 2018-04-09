@@ -5,6 +5,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 * [16 March 2018](ux-meetings/20180316)
 * [26 March 2018](ux-meetings/20180326)
 * [9 April 2018](ux-meetings/20180409)
+* [16 April 2018](ux-meetings/20180416)
 * [Meeting template](ux-meetings/template)
 
 # UX Design research and decisions
