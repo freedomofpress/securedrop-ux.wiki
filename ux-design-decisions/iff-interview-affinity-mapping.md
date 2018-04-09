@@ -10,25 +10,25 @@ You can see (how we worked in this little time-lapse video)[https://transfer.sh/
 
 The purpose of the activity was to:
 
-  1) evaluate doing UX work remotely
-  2) evaluate doing affinity mapping exercise remotely 
+1. evaluate remote UX work
+2. evaluate doing affinity mapping exercise remotely 
     (will it be possible? successful?)
-  3) evaluate the Framemo.org software we used to do the remote affinity mapping exercise
+3. evaluate the Framemo.org software we used to do the remote affinity mapping exercise
 
 ## Outcome
 
 We did the remote affinity diagramming workshop in order to see how working remotely on UX work would go.
 
-### Doing UX work remotely
+### 1. Remote UX work
 Personally, (@ei8fdb) I think this went well. We all were motivated to reach a result. When we had difficulties, we stopped, spoke about it and found a solution.
 
-### Doing remote affinity mapping exercise
+### 2. Remote affinity mapping exercise
 
 I think this worked very well. Much better than I expected. Everybody collaborated, gave space, explained their rational.
 
 It took longer than it would have if we were all in the same room, but that's a constraint of remote working.
 
-### The software
+### 3. The software
 
 This software worked very well. It is simple (users put post-its on a canvas), and so we were able to adapt it for our use.
 
@@ -37,10 +37,8 @@ We had some basic technical issues initially with it. Due to the simplicity of t
 
 # Next step
 
-- We have mapped themes of 4 interviews. The next step is to do this for the rest of the interviews.
+- We have mapped themes of 4 interviews. **The next step is to do this for the rest of the interviews.**
 
 - We then need to analyse the results
 
 - Finally communicate these to the whole team
-
-
