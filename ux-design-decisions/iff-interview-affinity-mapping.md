@@ -17,6 +17,10 @@ The purpose of the activity was to:
 
 ## Outcome
 
+NB: this exercise isn't finished yet!
+
+You can see the affinity mapping so far: on the [public Framemo board](https://framemo.org/SecureDropSorting). See Next steps below.
+
 We did the remote affinity diagramming workshop in order to see how working remotely on UX work would go.
 
 ### 1. Remote UX work
