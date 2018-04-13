@@ -25,7 +25,7 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 
 ## Introduction
 
-Hello there, my name is [interviewer]. I am a contributor to Securedrop. Thank you for agreeing to speak with me. I'd like to speak to you about the tools you use when you communicate with your sources.
+Hello there, my name is [interviewer]. I am a contributor to Securedrop. Thank you for agreeing to speak with me. I'd like to speak to you about the tools and methods you use when you communicate with your sources.
 
 ## Get consent for recording the audio of the session
 (This is only needed if you're actually able to record the interview)
@@ -58,6 +58,20 @@ Do you have any questions before we begin?
     - Further prompt if necessary: Describe what is does/what does it allow you to do?
 - Where did you hear about these tools?
     - Further prompt if necessary: When was that?
+- Could you explain, in your own words, what is (when the interviewee knows the concept, ask for a tool that implements the concept):
+    - Encrypted e-mail
+    - An encryption key
+    - A public key
+    - A private key
+    - Tor
+    - Tor browser
+    - A .onion URL
+    - 2FA
+    - Live system
+    - Airgap machine
+    - An encrypted disk
+    - A whistleblower system
+    - metadata
 
 # Usage of the tools
 - Tell me about how you started to use these tools.
