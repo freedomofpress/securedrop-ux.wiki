@@ -58,20 +58,70 @@ Do you have any questions before we begin?
     - Further prompt if necessary: Describe what is does/what does it allow you to do?
 - Where did you hear about these tools?
     - Further prompt if necessary: When was that?
-- Could you explain, in your own words, what is (when the interviewee knows the concept, ask for a tool that implements the concept):
+- Could you explain, in your own words, the following concepts. When the interviewee knows the concept, ask for a tool that implements the concept and ask them to explain how it can help protect privacy and/or security:
     - Encrypted e-mail
     - An encryption key
     - A public key
     - A private key
+    - A fingerprint
     - Tor
     - Tor browser
     - A .onion URL
     - 2FA
-    - Live system
+    - TOTP and HOTP
+    - Live system, tails
     - Airgap machine
     - An encrypted disk
     - A whistleblower system
     - metadata
+    - how is a USB storage key different from an SSD or a hard drive
+    - E2E
+    - passphrase vs password
+    - password strength
+    - A cryptographic signature
+    - A checksum
+    - Checksum collision attack
+    - A threat model
+    - An adversary in the context of a thread model
+    - A referer in the context of visiting a web site
+    - The logs of a website
+    - The logs  of a service
+    - IDS
+    - Cleaning metadata on files
+    - GSM antenna
+    - Security update
+    - Device/machine compromission
+    - Malware
+    - Man in the middle
+    - HTTPS compare HTTP
+    - HTTPS in Tor
+    - Cloud
+    - Shared hosting vs dedicated hosting
+    - Virtual machine
+    - Hosted physical machine
+    - Self-hosted
+    - What migrate from one Nextcloud to another Nextcloud
+    - Backup and restore
+    - JavaScript
+    - JavaScript virtual machine
+    - Online service fingerprinting
+    - Web Browser fingerprinting
+    - What happens when a web page displays an advertisement? Where does the ad comes from? How is it chosen?
+    - What is a third party?
+    - Which third party do you need to trust when using:
+      - Tor?
+      - HTTPS?
+      - Encrypted Email?
+      - Signal?
+      - Facebook?
+      - Twitter?
+      - Mastodon?
+      - OTR?
+    - Safely erasing a file or a disk
+    - Perfect Forward Secrecy
+    - Encryption strength
+    - Brute force attack
+    - Wrench attack
 
 # Usage of the tools
 - Tell me about how you started to use these tools.
