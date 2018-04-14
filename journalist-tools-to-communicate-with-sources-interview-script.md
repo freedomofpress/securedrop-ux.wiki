@@ -105,6 +105,8 @@ Do you have any questions before we begin?
     - JavaScript
     - JavaScript virtual machine
     - Online service fingerprinting
+    - Internet filtering
+    - Internet blocking or censorship
     - Web Browser fingerprinting
     - What happens when a web page displays an advertisement? Where does the ad comes from? How is it chosen?
     - What is a third party?
