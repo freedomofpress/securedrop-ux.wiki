@@ -40,6 +40,3 @@ There is a need for this feature to provide the users with an easy way, non-thre
 
 <<<<<<< HEAD
 The benefit the user gets is maintained security by applying required updates.
-=======
-The benefit the user gets is maintained security by applying required updates**.
->>>>>>> 198a5f909428b095652753274e377407fc9622e3
