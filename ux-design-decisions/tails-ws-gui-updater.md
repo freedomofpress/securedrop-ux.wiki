@@ -38,5 +38,4 @@ They think the issue is a large scale problem - though due to the technical prof
 
 There is a need for this feature to provide the users with an easy way, non-threatening/technical over-complicated way to update their Tails workstation.
 
-<<<<<<< HEAD
 The benefit the user gets is maintained security by applying required updates.
