@@ -66,6 +66,8 @@ Do you have any questions before we begin?
 - How often do you use it?
     - When was the last time you used it? Tell me about that time.
     - Further prompt if necessary: what were you trying to do?
+- Describe how you use SecureDrop
+    - (Aspects to cover) Getting documents, Tails updates, Documents organization, Backups
 - Do you work with other journalists on your SecureDrop work?
 - If you have questions about SecureDrop, who answers them?
     - Do you help anyone with SecureDrop?

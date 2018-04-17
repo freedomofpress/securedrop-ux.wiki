@@ -10,10 +10,11 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 
 ## Essential parts of the interview are:
 
-- Introduction (to explain to the participant who you are, why you are talking to them) 
+- Introduction (to explain to the participant who you are, why you are talking to them)
+- Security concepts (to find what people know (e.g. if someone uses encrypted email... we cannot assume they know what a public key is, if they use protonmail for instance) and get a glimpse of their mental model people have for a given concept. It will bring us closer to the mental model of journalists with regard to security tools).
 - Get consent (to establish trust with the participant) 
 - About the participant (to learn about the participant, and their organisation) 
-- About SecureDrop, and Usage of SecureDrop (to learn about their uderstanding, and usage of SecureDrop)
+- About the tools, and Usage of the tools (to learn about their uderstanding)
 - Usability of SecureDrop (to learn about difficulties the user may have)
 
 # Tools needed
@@ -58,6 +59,74 @@ Do you have any questions before we begin?
     - Further prompt if necessary: Describe what is does/what does it allow you to do?
 - Where did you hear about these tools?
     - Further prompt if necessary: When was that?
+- Could you explain, in your own words, the following concepts. When the interviewee knows the concept, ask for a tool that implements the concept and ask them to explain how it can help protect privacy and/or security. Pick at most five concepts and stop after two concepts are cannot be explained. For those unexplained concepts, give a very short explanation of what it is:
+    - Encrypted e-mail
+    - An encryption key
+      - A public key
+      - A private key
+      - A key fingerprint
+    - Tor
+      - Tor browser
+      - A .onion URL
+      - HTTPS in Tor
+    - 2FA
+      - TOTP and HOTP
+    - Live system, tails
+    - Airgap machine
+    - An encrypted disk
+    - A whistleblower system
+    - Metadata
+      - file metadata
+      - mobile device metadata
+      - computers metadata
+      - Cleaning metadata on files
+    - how is a USB storage key different from an SSD or a hard drive
+    - E2E
+    - passphrase vs password
+    - password strength
+    - A cryptographic signature
+    - A checksum
+      - Checksum collision attack
+    - A threat model
+      - An adversary in the context of a thread model
+    - HTTP
+      - HTTPS compare HTTP
+      - A referer in the context of visiting a web site
+      - The logs of a website
+      - The logs  of a service
+    - IDS
+    - GSM antenna
+    - Security update
+    - Device/machine compromission
+    - Malware
+    - Man in the middle
+    - Cloud
+      - Shared hosting vs dedicated hosting
+      - Hosted physical machine
+      - Virtual machine
+      - Self-hosted
+    - Backup and restore
+    - Web Browser fingerprinting
+      - JavaScript
+      - JavaScript virtual machine
+      - What happens when a web page displays an advertisement? Where does the ad comes from? How is it chosen?
+    - Online service fingerprinting
+    - Internet filtering
+    - Internet blocking or censorship
+    - What is a third party?
+    - Which third party do you need to trust when using:
+      - Tor?
+      - HTTPS?
+      - Encrypted Email?
+      - Signal?
+      - Facebook?
+      - Twitter?
+      - Mastodon?
+      - OTR?
+    - Safely erasing a file or a disk
+    - Perfect Forward Secrecy
+    - Encryption strength
+    - Brute force attack
 
 # Usage of the tools
 - Tell me about how you started to use these tools.

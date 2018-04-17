@@ -4,26 +4,36 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 * Useful tool: [Meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)
 * [16 March 2018](ux-meetings/20180316)
 * [26 March 2018](ux-meetings/20180326)
+* [9 April 2018](ux-meetings/20180409)
+* [16 April 2018](ux-meetings/20180416)
+* [Meeting template](ux-meetings/template)
 
-# UX Design decisions
-- [Github Issue 3076](ux-design-decisions/tails-ws-gui-updater)
+# UX Design research and decisions
+
+- [Tails SecureDrop GUI updater](ux-design-decisions/tails-ws-gui-updater): **implementation stage**
+- [Security indicator on the source page](https://lab.securedrop.club/main/ux/wikis/ux-meetings/ux-design-decisions/security-indicator-on-the-source-page): **discussion stage**
+- [IFF Interview affinity mapping workshop (Part 1)](ux-design-decisions/iff-interview-affinity-mapping)
 
 
-[Research at Internet Freedom Festival 2018](Internet Freedom Festival 2018)
+# Research guidelines and participant recruitment
 
-[Useful software tools for user centred design](Useful Software Tools)
+- [User Research Guidelines](User-Research-Guidelines)
+- [Research recruitment email template](Research recruitment email template)
+- [Research at Internet Freedom Festival 2018](Internet Freedom Festival 2018)
 
-[Organisations that have SecureDrop instances](https://securedrop.org/directory)
-
-# Research participant recruitment
-[Research recruitment email template](Research recruitment email template)
-
-[User Research Guidelines](User-Research-Guidelines)
 
 # User Research
-[Journalist interactions with the journalist interface](Journalist-interactions-with-the-journalist-interface)
 
-[Interview outputs](interviewoutputs)
+- [Journalist interactions with the journalist interface](Journalist-interactions-with-the-journalist-interface)
+- [Interview outputs](interviewoutputs)
+- [User research evidence in feature requests](https://lab.securedrop.club/main/ux/wikis/User-research-evidence-in-feature-requests)
 
-# Useful articles
-[User Experience without user research is not User Experience](https://www.nngroup.com/articles/ux-without-user-research/)
+# Useful articles and links
+
+- Intercept interview scripts
+  - [SecureDrop user interview](https://lab.securedrop.club/main/ux/wikis/SecureDrop-User-Interview-Script)
+  - [SecureDrop contributor interview](https://lab.securedrop.club/main/ux/wikis/SecureDrop-Contributor-Interview-Script)
+  - [Journalist tools to communicate with sources interview](https://lab.securedrop.club/main/ux/wikis/journalist-tools-to-communicate-with-sources-interview-script)
+- [User Experience without user research is not User Experience](https://www.nngroup.com/articles/ux-without-user-research/)
+- [Software tools for user centred design](Useful Software Tools)
+- [Organisations that have SecureDrop instances](https://securedrop.org/directory)
