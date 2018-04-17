@@ -78,6 +78,7 @@ Do you have any questions before we begin?
 - What other ways do you interact with SecureDrop users?
     - (Further prompt if necessary) Can you tell me about the last time?
 - Can you tell me about the SecureDrop instance admins?
+    - (Aspects to cover) Installation, Tails updates, Disaster recovery
     - (Clarification if needed) These are the people who work in the organisations that use SeureDrop
 
 # SecureDrop development process
