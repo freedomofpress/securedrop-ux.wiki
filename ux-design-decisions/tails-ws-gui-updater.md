@@ -7,7 +7,7 @@ It comes from a conversation with a SecureDrop (SD) contributor.
 Late March, 2018
 
 ### Notes by
-@ei8fdb 
+@ei8fdb
 
 ------------------------
 
