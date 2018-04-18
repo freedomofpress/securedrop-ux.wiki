@@ -9,6 +9,10 @@ You can also purchase an audio recorder for little money (£€30-40).
 
 # Transcribing interviews
 
+If the volume of the recording is too low, [it can be amplified](https://trac.ffmpeg.org/wiki/AudioVolume) with:
+
+    ffmpeg -i interview.mp3 -filter:a "volume=5.0" amplified.mp3
+
 2 very good tools for helping with transcribing interviews are:
 - [Parlatype](https://gkarsay.github.io/parlatype/) 
 - [OTranscribe](http://otranscribe.com/)
