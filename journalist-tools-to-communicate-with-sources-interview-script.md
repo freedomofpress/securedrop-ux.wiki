@@ -73,6 +73,7 @@ Do you have any questions before we begin?
       - TOTP and HOTP
     - Live system, tails
     - Airgap machine
+    - If someone steals the disk from your computer (not the whole computer), can they read your files without your password?
     - An encrypted disk
     - A whistleblower system
     - Metadata
