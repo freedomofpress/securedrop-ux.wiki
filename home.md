@@ -1,6 +1,7 @@
 UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or [OSD](https://discourse.opensourcedesign.net/)
 
 # UX Meetings
+
 * Useful tool: [Meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)
 
 * [Meeting template](ux-meetings/template)
