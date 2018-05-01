@@ -11,6 +11,8 @@ You can also purchase an audio recorder for little money (£€30-40).
 
 ## Audio recorder on GNU/Linux
 
+To record a conversation over jit.si for instance
+
 * apt-get install [simplerecorder](http://www.maartenbaert.be/simplescreenrecorder/)
 * simplerecorder # test it before the real interview, the interface is not super intuitive and it's easy to get it wrong
 
