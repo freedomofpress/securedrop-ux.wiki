@@ -2,10 +2,17 @@
 # Recording interviews
 
 ## Mobile apps
+
 Android has a useful, simple audio recording application built-in since Android 7.
 
 ## Audio recorder
+
 You can also purchase an audio recorder for little money (£€30-40).
+
+## Audio recorder on GNU/Linux
+
+* apt-get install [simplerecorder](http://www.maartenbaert.be/simplescreenrecorder/)
+* simplerecorder # test it before the real interview, the interface is not super intuitive and it's easy to get it wrong
 
 # Transcribing interviews
 
