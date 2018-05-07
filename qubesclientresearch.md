@@ -5,23 +5,22 @@ The purpose research is to understand how SecureDrop (SD) users handle submissio
  
 The research will cover from the point they receive the submissions to the point it is used in a story, or not used.
  
+# Objectives
  
-## Objectives
- 
- The objectives are to:
+The objectives are to:
 
- 1. develop an understanding of the workflows different types of SecureDrop users have
- 2. understand how SD users handle and work with the information after they've received it from sources
- 3. document individual user workflow from the point the submission is received, to the point it begins to be used/or not in a story
- 4. generate insights to inform the design of low-fidently prototypes for the Qubes workstation SD client application
+1. develop an understanding of the workflows different types of SecureDrop users have
+2. understand how SD users handle and work with the information after they've received it from sources
+3. document individual user workflow from the point the submission is received, to the point it begins to be used/or not in a story
+4. generate insights to inform the design of low-fidently prototypes for the Qubes workstation SD client application
 
- 
- # Participating organisations
 
- Due to the diverse nature of the SD userbase, it's preferable that we can recruit a broad cross-section of users.
+# Participating organisations
 
- The main criteria for recruitment are that the participanting organisations:
- (*note* this needs more work)
+Due to the diverse nature of the SD userbase, it's preferable that we can recruit a broad cross-section of users.
+
+The main criteria for recruitment are that the participanting organisations:
+(*note* this needs more work)
 
 - have geographically disperse offices (organisations should have at least 1 office in a different city)
 - work across different timezones
@@ -45,11 +44,13 @@ This research is focused on the workflow of the people who work with SecureDrop.
 - have varying number of years working for the organisations
 - **NOTE:** others?
 
+
 # Confidentality and anonymity
 
 (**NOTE:** This is a proposal)
 
 Confidentality of information and anonymity of participants will be provided by 1) providing participant organisation with signed confidentality agreement (**NOTE** them and researcher *or* FPF?), 2) removing information which can identify individuals, organisations, their location, or any specifics about computer networks, etc. 
+
 
 # Methodologies used
  
@@ -62,7 +63,6 @@ Depending on the location of the organisations that agree to take part in the re
 The participant would be required to create a detailed, rich daily record of their SecureDrop activities.
 
 The use of detailed diary studies could prove useful in this context. The participant would be able to decide on what information to provide - they could provide aliases, obfuscate specifics as needed.
-
 
 ## Indepth individual interviews
 
@@ -93,7 +93,6 @@ It will also allow the researcher to pick-up areas of interest they may not have
 - Write diary study protocol
 - Write interview protocol
 
-
 ## May 14 - 20: Preparation & research
 
 - Schedule research
@@ -105,7 +104,6 @@ It will also allow the researcher to pick-up areas of interest they may not have
 ## May 21 - 27: Research
 
 - Remote interviews
-
 
 ## May 28 - June 3: Analysis and findings
 
