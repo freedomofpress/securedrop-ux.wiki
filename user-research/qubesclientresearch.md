@@ -39,7 +39,7 @@ The main criteria for recruitment are that the participanting organisations:
 
 This research is focused on the workflow of the people who work with SecureDrop. Therefore the people we need to recruit for this research:
 
-- spend the majority (at least 70%) of the working time interacting with SecureDrop
+- spend a significant porportion of their time (they use SecureDrop at least 1 times per day **or** at least 60-70%) of the working time interacting with SecureDrop
 - have a mixed level of technical ability (i.e. we do not want **only** infosec or systems administration staff)
 - have varying number of years working for the organisations
 - **NOTE:** others?
