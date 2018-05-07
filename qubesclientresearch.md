@@ -20,7 +20,7 @@ The objectives are to:
 Due to the diverse nature of the SD userbase, it's preferable that we can recruit a broad cross-section of users.
 
 The main criteria for recruitment are that the participanting organisations:
-(*note* this needs more work)
+(**NOTE** this needs more work)
 
 - have geographically disperse offices (organisations should have at least 1 office in a different city)
 - work across different timezones
@@ -32,7 +32,7 @@ The main criteria for recruitment are that the participanting organisations:
 - have no/or small IT / editorial system support / digital teams
 - have large self-contained IT / editorial system support / digital teams
 
-(**note** Need to work out a sample rate)
+(**NOTE** Need to work out a sample rate)
 
 
 ## Research participants
