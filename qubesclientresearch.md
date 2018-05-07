@@ -1,12 +1,12 @@
  
- # Summary
+# Summary
  
- The purpose research is to understand how SecureDrop (SD) users handle submissions they've received via SecureDrop.
+The purpose research is to understand how SecureDrop (SD) users handle submissions they've received via SecureDrop.
  
 The research will cover from the point they receive the submissions to the point it is used in a story, or not used.
  
  
- ## Objectives
+## Objectives
  
  The objectives are to:
 
