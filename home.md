@@ -34,6 +34,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 - [Journalist interactions with the journalist interface](Journalist-interactions-with-the-journalist-interface)
 - [Interview outputs](interviewoutputs)
 - [User research evidence in feature requests](https://lab.securedrop.club/main/ux/wikis/User-research-evidence-in-feature-requests)
+- [Proposed user research plan for Qubes SD client design](qubesclientresearch)
 
 # Useful articles and links
 
