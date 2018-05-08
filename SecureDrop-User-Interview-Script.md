@@ -1,8 +1,8 @@
 # What is an Intercept Interview Script?
 
-Intercept Interviews are short, semi-structured, exploratory interviews (In the Internet Freedom community commonly called "Intercept Interviews") are useful ways of researching broad topics, 
+Intercept Interviews are short, semi-structured, exploratory interviews (In the Internet Freedom community commonly called "Intercept Interviews") are useful ways of researching broad topics,
 
-They provide you with basic understanding of what participants do, and establish opportunities for further dialogue with them. 
+They provide you with basic understanding of what participants do, and establish opportunities for further dialogue with them.
 
 These can then be used to carry out further, more focused research.
 
@@ -10,9 +10,9 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 
 ## Essential parts of the interview are:
 
-- Introduction (to explain to the participant who you are, why you are talking to them) 
-- Get consent (to establish trust with the participant) 
-- About the participant (to learn about the participant, and their organisation) 
+- Introduction (to explain to the participant who you are, why you are talking to them)
+- Get consent (to establish trust with the participant)
+- About the participant (to learn about the participant, and their organisation)
 - About SecureDrop, and Usage of SecureDrop (to learn about their uderstanding, and usage of SecureDrop)
 - Usability of SecureDrop (to learn about difficulties the user may have)
 
@@ -44,7 +44,7 @@ Do you have any questions before we begin?
 
 ## About the participant
 
-- Can you tell me your name, or an alias I can call you during this interview? 
+- Can you tell me your name, or an alias I can call you during this interview?
 - Can you tell me your occupation?
     - Alternative: or what do you spend your time doing most?
 - Do you work at an organisation?
@@ -82,7 +82,7 @@ Do you have any questions before we begin?
 
 Thanks very much [NAME/ALIAS] for your time and patience. As a little thank you, I'd like to give you this SecureDrop sticker.
 
-Would it be OK if I asked you for an email address so I can contact you about SecureDrop? 
+Would it be OK if I asked you for an email address so I can contact you about SecureDrop?
 
 If you'd like to use PGP encrypted email I will send you my PGP key.
 
