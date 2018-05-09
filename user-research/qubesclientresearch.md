@@ -1,15 +1,15 @@
 
- 
+
 ## Summary
- 
+
 The purpose research is to understand how SecureDrop (SD) users handle submissions they've received via SecureDrop.
- 
+
 The research will cover from the point they receive the submissions to the point it is used in a story, or not used.
 
-This research is to provide evidence for design descisions for the Qubes SD client.
- 
+This research is to provide evidence for design decisions for the Qubes SD client.
+
 ## Objectives
- 
+
 The objectives are to:
 
 1. develop an understanding of the workflows different types of SecureDrop users have
@@ -52,11 +52,11 @@ This research is focused on the workflow of the people who work with SecureDrop.
 
 (**NOTE:** This is a proposal)
 
-Confidentality of information and anonymity of participants will be provided by 1) providing participant organisation with signed confidentality agreement (**NOTE** them and researcher *or* FPF?), 2) removing information which can identify individuals, organisations, their location, or any specifics about computer networks, etc. 
+Confidentality of information and anonymity of participants will be provided by 1) providing participant organisation with signed confidentality agreement (**NOTE** them and researcher *or* FPF?), 2) removing information which can identify individuals, organisations, their location, or any specifics about computer networks, etc.
 
 
 ## Methodologies used
- 
+
 Depending on the location of the organisations that agree to take part in the research, this will be a mixture of remote and in-person research.
 
 ### Individual diary-studies
@@ -87,7 +87,7 @@ It will also allow the researcher to pick-up areas of interest they may not have
 
 
 ## Work plan
- 
+
 ### May 7 - 13
 
 - Finalise research plan
