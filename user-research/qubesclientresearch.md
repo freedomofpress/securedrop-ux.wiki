@@ -23,27 +23,51 @@ The objectives are to:
 Due to the diverse nature of the SD userbase, it's preferable that we can recruit a broad cross-section of users.
 
 The main criteria for recruitment are that the participanting organisations:
-(**NOTE** this needs more work)
 
 - have geographically disperse offices (organisations should have at least 1 office in a different city)
 - work across different timezones
 - cover stories of international significance
 - cover stories of national significance (not necessarily together with above)
-- work with both internal
+- work with both internal and external journalists
 - work with external journalists (not necessarily together with above)
 - varied volume of submissions (it is not important to if submissions are classed as actionable)
 - have no/or small IT / editorial system support / digital teams
 - have large self-contained IT / editorial system support / digital teams
 
-| header 1 | Number of participants |
+## Types of organisations who use SecureDrop
+
+#### Multinational
+
+These organisations have multiple physical locations, have offices in more than 1 country, they work across different timezones.
+
+Due to their international presence they cover both national and international stories. They will also work with external journalists on a regular basis, who have expertise on certain subject matters.
+
+They receive a large number of submissions - the majority are not actionable.
+
+Due to their size, they have editorial support teams - staff who provide support to journalists and editorial staff.
+
+These teams will be active users of SecureDrop. They will be the main user of SD.
+
+
+#### National
+
+These organisations may have multiple physical locations, have offices in more than 1 country, they work across different timezones.
+
+Despite their international, or regional coverage, they focus on nationally relevant subjects. They do not actively investigate internationally relevant stories, instead relying on syndicated coverage.
+
+They will also work with external journalists, however it is an exception rather than the norm. 
+
+They receive a large number of submissions - the majority are not actionable.
+
+They will have an investigative unit, or a small number of investigative journalists. These journalist will be active users of SecureDrop, without any information security or digital security expertise assigned to them.
+
+
+
+| Organisation type | Number of participants |
 | -------- | ---------------------- |
-| cell 1   |5|
-| cell 3   |2|
-| cell 3   |1|
-
-
-
-(**NOTE** Need to work out a sample rate)
+| International   |5|
+| National   |3|
+| Small   |2|
 
 
 ### Research participants
