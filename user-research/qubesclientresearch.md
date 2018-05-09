@@ -35,6 +35,15 @@ The main criteria for recruitment are that the participanting organisations:
 - have no/or small IT / editorial system support / digital teams
 - have large self-contained IT / editorial system support / digital teams
 
+```
+| header 1 | Number of participants |
+| -------- | ---------------------- |
+| cell 1   |          5             |
+| cell 3   |          2             |
+| cell 3   |          1             |
+```
+
+
 (**NOTE** Need to work out a sample rate)
 
 
