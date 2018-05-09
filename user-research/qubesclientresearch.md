@@ -28,9 +28,9 @@ The main criteria for recruitment are that the participanting organisations:
 - have geographically disperse offices (organisations should have at least 1 office in a different city)
 - work across different timezones
 - cover stories of international significance
-- cover stories of national significance (not necessairly together with above)
+- cover stories of national significance (not necessarily together with above)
 - work with both internal
-- work with external journalists (not necessairly together with above)
+- work with external journalists (not necessarily together with above)
 - varied volume of submissions (it is not important to if submissions are classed as actionable)
 - have no/or small IT / editorial system support / digital teams
 - have large self-contained IT / editorial system support / digital teams
@@ -42,7 +42,7 @@ The main criteria for recruitment are that the participanting organisations:
 
 This research is focused on the workflow of the people who work with SecureDrop. Therefore the people we need to recruit for this research:
 
-- spend a significant porportion of their time (they use SecureDrop at least 1 times per day **or** at least 60-70%) of the working time interacting with SecureDrop
+- spend a significant proportion of their time (they use SecureDrop at least 1 times per day **or** at least 60-70%) of the working time interacting with SecureDrop
 - have a mixed level of technical ability (i.e. we do not want **only** infosec or systems administration staff)
 - have varying number of years working for the organisations
 - **NOTE:** others?
