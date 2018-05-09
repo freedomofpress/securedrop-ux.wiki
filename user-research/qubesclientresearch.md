@@ -37,9 +37,9 @@ The main criteria for recruitment are that the participanting organisations:
 
 | header 1 | Number of participants |
 | -------- | ---------------------- |
-| cell 1   |          5             |
-| cell 3   |          2             |
-| cell 3   |          1             |
+| cell 1   |5|
+| cell 3   |2|
+| cell 3   |1|
 
 
 
