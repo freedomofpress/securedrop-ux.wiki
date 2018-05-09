@@ -36,6 +36,8 @@ The main criteria for recruitment are that the participanting organisations:
 
 ## Types of organisations who use SecureDrop
 
+NB: this section is based on assumption.
+
 #### Multinational
 
 These organisations have multiple physical locations, have offices in more than 1 country, they work across different timezones.
