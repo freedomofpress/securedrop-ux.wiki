@@ -4,6 +4,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 
 * Useful tool: [Meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)
 * [Meeting template](ux-meetings/template)
+* [14 May 2018](ux-meetings/20180514)
 * [7 May 2018](ux-meetings/20180507)
 * [30 April 2018](ux-meetings/20180430)
 * [23 April 2018](ux-meetings/20180423)
