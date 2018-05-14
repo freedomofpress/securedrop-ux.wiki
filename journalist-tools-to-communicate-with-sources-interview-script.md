@@ -51,8 +51,30 @@ Do you have any questions before we begin?
 - Do you work at an organisation?
     - What's it's name?
     - Alternative: what does the organisation do?
+- About your work environement:
+    - Are you free to choose topics to work on and work schedule?
+    - What are the main criteria of topic’s choice?
+    - Do you think that readers’ interests are really taken into account in the topic choice?
+    - Do you use google trends or other web analytic tools before starting a new topic?
 - Do you work with other journalists outside your organisation?
 - What country in the world do you work in?
+
+## About your vision of today’s journalism, its role and its main challenges
+
+- Could you define in several words what good journalism is?
+- Do you think that quality journalism is impossible without investigative journalism?
+- When you are seeking journalistic information (whether it be for professional or personal need), do you give priority to particular media outlets or else to particular authors that you regularly follow?
+- Whether journalists should necessarily provide, in addition to reliable information, their personal viewpoint on a topic/situation?
+- What are the main threats to ethical and quality journalism today?
+- According to you, why the problem of fake news has become so urgent and what are the best ways to fight against it?
+- Is it the fight of journalists alone or should it be a prospect that concerns a broader variety of actors (readers, educational institutions, regulators, etc)?
+
+## About your practices
+
+- When you start working on a new topic, how do you collect information?
+- How and where are you looking for the information sources?
+- How often do you mobilize your ancient sources of information?
+  Purpose: new source is necessary for each topic or else there is a relatively stable base which is mobilized for different investigations
 
 # About the tools
 - Can you tell me what tools you use when you communicate with your sources?
@@ -128,6 +150,7 @@ Do you have any questions before we begin?
     - Perfect Forward Secrecy
     - Encryption strength
     - Brute force attack
+- Whether and how the use of these tools can impact the quality of journalistic information?
 
 # Usage of the tools
 - Tell me about how you started to use these tools.
@@ -145,6 +168,12 @@ Do you have any questions before we begin?
     - Why do you want to change that?
 - Is there anything that works well with these tools?
     - Further prompt if necessary: tell me about that.
+
+# Conclusive remarks
+- What are the main risks and problems associated to investigative journalism?
+- What is the most costly (time, money, efforts, etc) part of investigative journalism?
+- Which ways of funding are feasible and appropriate for investigative journalism?
+- What's your opinion about the potential of crowdfunding in journalism?
 
 # Finishing
 
