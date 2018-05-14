@@ -4,9 +4,11 @@ XX:YY - ZZ:AA UTC/
 
 ## Attending
 
+-
 
 ## Place
-The Internet, probably jit.si
+
+https://meet.jit.si/QuickWizardsDanceHigh
 
 # Agenda
 
