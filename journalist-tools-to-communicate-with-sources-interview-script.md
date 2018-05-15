@@ -174,6 +174,8 @@ Do you have any questions before we begin?
 - What is the most costly (time, money, efforts, etc) part of investigative journalism?
 - Which ways of funding are feasible and appropriate for investigative journalism?
 - What's your opinion about the potential of crowdfunding in journalism?
+- Would you agree that interaction with readers is essential for the existence of ethical and quality journalism? Why/how?
+- Whether and how regulators could support the quality journalism development? 
 
 # Finishing
 
