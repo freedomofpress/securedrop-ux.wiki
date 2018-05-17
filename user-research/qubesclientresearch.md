@@ -15,21 +15,21 @@ The objectives are to:
 1. develop an understanding of the workflows different types of SecureDrop users have
 2. understand how SD users handle and work with the information after they've received it from sources
 3. document individual user workflow from the point the submission is received, to the point it begins to be used/or not in a story
-4. generate insights to inform the design of low-fidently prototypes for the Qubes workstation SD client application
-
+4. generate insights to inform the design of low-fidelity prototypes for the Qubes workstation SD client application
 
 ## Participating organisations
 
 Due to the diverse nature of the SD userbase, it's preferable that we can recruit a broad cross-section of users.
 
-The main criteria for recruitment are that the participanting organisations:
+From doing some basic desk research about the organisations, the researcher has identified some basic attributes. They:
 
 - have geographically disperse offices (organisations should have at least 1 office in a different city)
 - work across different timezones
 - cover stories of international significance
-- cover stories of national significance (not necessarily together with above)
-- work with both internal and external journalists
-- work with external journalists (not necessarily together with above)
+- cover stories of national significance, sometimes working with foreign journalists if there is an international aspect to the story
+- work with internal journalists exclusively
+- work with a mixture of internal and external journalists
+- work with external journalists exclusively
 - varied volume of submissions (it is not important to if submissions are classed as actionable)
 - have no/or small IT / editorial system support / digital teams
 - have large self-contained IT / editorial system support / digital teams
@@ -38,32 +38,41 @@ The main criteria for recruitment are that the participanting organisations:
 
 NB: this section is based on assumption.
 
-#### Multinational
+#### Large
 
 These organisations have multiple physical locations, have offices in more than 1 country, they work across different timezones.
 
 Due to their international presence they cover both national and international stories. They will also work with external journalists on a regular basis, who have expertise on certain subject matters.
 
-They receive a large number of submissions - the majority are not actionable.
-
-Due to their size, they have editorial support teams - staff who provide support to journalists and editorial staff.
-
-These teams will be active users of SecureDrop. They will be the main user of SD.
-
-
-#### National
-
-These organisations may have multiple physical locations, have offices in more than 1 country, they work across different timezones.
-
-Despite their international, or regional coverage, they focus on nationally relevant subjects. They do not actively investigate internationally relevant stories, instead relying on syndicated coverage.
-
-They will also work with external journalists, however it is an exception rather than the norm. 
+Due to the nature of their work, their geographical reach, they receive stories which have varying information security needs.
 
 They receive a large number of submissions - the majority are not actionable.
 
-They will have an investigative unit, or a small number of investigative journalists. These journalist will be active users of SecureDrop, without any information security or digital security expertise assigned to them.
+Due to their size, they have editorial support teams - staff who provide specialist information physical, and operational security support to journalists and editorial staff.
 
+These support teams will be main active users of SecureDrop.
 
+#### Medium
+
+Similar to the "large" organisations above, these organisations may have multiple physical locations, have offices in more than 1 country, they work across different timezones.
+
+Despite their international, or regional coverage, they focus on nationally relevant subjects.
+
+They will have correspondents in foreign countries. They will focus on nationally relevant stories with an international aspect.
+
+They do not actively investigate internationally relevant stories, instead relying on syndicated newswire providers.
+
+They will also work with external journalists, however it is an exception rather than the norm.
+
+They receive a large number of submissions - the majority are not actionable.
+
+They will have an investigative unit, or a small number of investigative journalists. These journalist will be active users of SecureDrop, possibly without any information security or digital security expertise assigned to them.
+
+#### Small
+
+These organisations will be more difficult to define. may be loosely coupled journalists,
+
+Despite their small size, they will often cover national and international stories, . Due to their size, they will work almost exclusively with external journalists, or 
 
 | Organisation type | Number of participants |
 | -------- | ---------------------- |
