@@ -1,0 +1,64 @@
+## About you
+
+- Can you tell me what is your name?
+- What's your background? Is it journalism, technology, or something else?
+- Can you tell me what your job title is?
+- How long have you been working in [news org]?
+ - (probe if background is different than job title) and where were you working before that?
+- Can you tell me what a typical day looks like for you?
+ - (probe):
+   - How many people are in their team?
+   - What type of people do you work with on a daily basis? e.g. Do you work with journalists, digital, security people, or just one type of people
+
+## About SecureDrop
+
+- In your words, what is SecureDrop?
+- Who in [news-org] uses SecureDrop?
+ - (probe) What kinds of people? Journalists? Lawyers? Digital/technology people?
+   - Why is that?
+
+## Usage of SecureDrop
+
+- How long have you been working with SecureDrop?
+- Tell me, what kinds of things do you do with SecureDrop?
+ - (probe)
+ - Are there other people that do those things as well?
+ - (probe if necessary) Why?
+- How many times do you check SecureDrop?
+ - (probe if necessary) Why?
+- What time of the day do you check SecureDrop?
+ - (probe if necessary) Why?
+- Tell me, how many submissions have you received through SecureDrop? Don't worry about if they were useful or not. An approximate total number is OK.
+- What are the alternatives for a source, or whistleblower have to send [news org] submissions?
+- What is the most popular method for sources to submit information to [news org]?
+
+- What other software do you need to use with SecureDrop?
+
+## SecureDrop workflow
+
+
+
+Now I'd like to focus on the last time you checked SecureDrop.
+
+Firstly - it's important that you don't tell me specific details about the particular submission - what it was about, who sent it.
+
+This information is confidential, and not important to this research.
+
+Instead, I'd like you to tell me as much detail as you can about each step you had to do.
+
+### Physical access
+
+- Tell me about what you have to do to get to the SecureDrop servers and workstations?
+-- (probe) is access to them restricted? (more than 1 person)
+ - (probe) what kind of people have access to them
+ - (probe) How long did it take you to get access to them?
+
+### Downloading files/messages
+
+- So, once you've gotten access to the SecureDrop workstation, what happens next?
+
+### Inventory of submissions
+
+- Once you've downloaded the files, what do you do next?
+ - (probe) for example, do you keep a record of submissions?
+ - (if yes) can you tell me about that?
