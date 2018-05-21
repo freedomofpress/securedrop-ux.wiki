@@ -1,6 +1,6 @@
 # Logistics
 ## Time
-XX:YY - ZZ:AA UTC/
+17:00-17:30 UTC
 
 ## Attending
 
