@@ -6,7 +6,8 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 ## Place
 https://meet.jit.si/QuickWizardsDanceHigh
 
-* [List of UX meeting notes](ux-meetings/home.md)
+## Previous UX meetings
+[List of UX meeting notes](ux-meetings/home.md)
 
 # UX Design research and decisions
 
