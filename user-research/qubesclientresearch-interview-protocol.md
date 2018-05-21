@@ -32,17 +32,16 @@
 - What are the alternatives for a source, or whistleblower have to send [news org] submissions?
 - What is the most popular method for sources to submit information to [news org]?
 
-- What other software do you need to use with SecureDrop?
 
 ## SecureDrop workflow
-
-
 
 Now I'd like to focus on the last time you checked SecureDrop.
 
 Firstly - it's important that you don't tell me specific details about the particular submission - what it was about, who sent it.
 
-This information is confidential, and not important to this research.
+This information is confidential to your organisation, and not important to this research.
+
+If by accident, you do tell me details about submissions, I will remove this from my notes.
 
 Instead, I'd like you to tell me as much detail as you can about each step you had to do.
 
@@ -50,15 +49,23 @@ Instead, I'd like you to tell me as much detail as you can about each step you h
 
 - Tell me about what you have to do to get to the SecureDrop servers and workstations?
 -- (probe) is access to them restricted? (more than 1 person)
- - (probe) what kind of people have access to them
+ - (probe) what kind of people have access to them?
  - (probe) How long did it take you to get access to them?
 
 ### Downloading files/messages
 
 - So, once you've gotten access to the SecureDrop workstation, what happens next?
+ - (probes)
+  - Do you download them or does someone else?
+  - Do you store them in the same room, or somewhere else?
+  - Do you decrypt them in the same room, or somewhere else?
 
 ### Inventory of submissions
 
 - Once you've downloaded the files, what do you do next?
  - (probe) for example, do you keep a record of submissions?
  - (if yes) can you tell me about that?
+
+
+
+ - What other software do you need to use with SecureDrop?
