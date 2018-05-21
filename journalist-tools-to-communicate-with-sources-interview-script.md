@@ -66,8 +66,9 @@ Do you have any questions before we begin?
 - When you are seeking journalistic information (whether it be for professional or personal need), do you give priority to particular media outlets or else to particular authors that you regularly follow?
 - Whether journalists should necessarily provide, in addition to reliable information, their personal viewpoint on a topic/situation?
 - What are the main threats to ethical and quality journalism today?
-- According to you, why the problem of fake news has become so urgent and what are the best ways to fight against it?
-- Is it the fight of journalists alone or should it be a prospect that concerns a broader variety of actors (readers, educational institutions, regulators, etc)?
+- According to you, why the problem of fake news has become so urgent?
+  - and what do you think should be done about fake news?
+  - Is it the fight of journalists alone or should it be a prospect that concerns a broader variety of actors (readers, educational institutions, regulators, etc)?
 
 ## About your practices
 
