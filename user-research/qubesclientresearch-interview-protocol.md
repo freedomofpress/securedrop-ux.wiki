@@ -68,6 +68,7 @@ Instead, I'd like you to tell me as much detail as you can about each step you h
  - How do you update the record?
  - (if yes) can you tell me about what that record looks like? Again, I'm interested in how that record looks, not the contents
 - Why do you do it like that?
+- How do you deal with the metadata, and redacting information in submissions you'd receive?
 
 ### Useful or not
 
