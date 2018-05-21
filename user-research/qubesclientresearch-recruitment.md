@@ -1,9 +1,3 @@
-Below is the current draft of the participant recruitment email for this piece of work.
-
-When/if it changes, I'll update it here.
-
--------
-
 Dear [ORG] SecureDrop team,
 
 We are working on a new prototype user interface for SecureDrop, based on Qubes OS. The outcome of this work will be to combine the Journalist Workstation and Secure Viewing Station, using virtualization instead of an air-gap to protect sensitive submissions.

@@ -58,14 +58,37 @@ Instead, I'd like you to tell me as much detail as you can about each step you h
  - (probes)
   - Do you download them or does someone else?
   - Do you store them in the same room, or somewhere else?
+- Once you've downloaded the files, what do you do next?
   - Do you decrypt them in the same room, or somewhere else?
 
 ### Inventory of submissions
 
 - Once you've downloaded the files, what do you do next?
  - (probe) for example, do you keep a record of submissions?
- - (if yes) can you tell me about that?
+ - How do you update the record?
+ - (if yes) can you tell me about what that record looks like? Again, I'm interested in how that record looks, not the contents
+- Why do you do it like that?
 
+### Useful or not
 
+- So, tell me about what happens next?
+ - (probe) How do you know if the submission is useful or not?
+ - What decisions do you make to decide if you're going to use it?
+- Where does this decision process happen? In SecureDrop? Outside it?
+- Where should this decision process happen?
 
- - What other software do you need to use with SecureDrop?
+### Getting the submission to Journalists
+
+- So, you've made the decision that the submission is useful, what happens next?
+ - (probe) how does the submission get to journalist?
+
+### General questions?
+
+- How long can this process take?
+ - Does every submission take the same amount of time?
+- How long can it take for a submission to become a story?
+ - (probe) Is there only 1 message, or does a story take more than 1 message?
+- What's wrong with this process?
+ - How could it be better?
+
+- What other software do you need to use with SecureDrop?
