@@ -1,10 +1,9 @@
 UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or [OSD](https://discourse.opensourcedesign.net/)
 
 # UX Meetings
-## Time
-17:00-17:30 UTC
-## Place
-https://meet.jit.si/QuickWizardsDanceHigh
+
+- Time: 17:00-17:30 UTC
+- Place: https://meet.jit.si/QuickWizardsDanceHigh
 
 ## Previous UX meetings
 [List of UX meeting notes](ux-meetings/home)
@@ -16,7 +15,6 @@ https://meet.jit.si/QuickWizardsDanceHigh
 - [IFF Interview affinity mapping workshop (Part 1)](ux-design-decisions/iff-interview-affinity-mapping)
 - [IFF Interview affinity mapping workshop (Part 2)](ux-design-decisions/iff-interview-affinity-mapping-2)
 
-
 # Research guidelines and participant recruitment
 
 - [User Research Guidelines](User-Research-Guidelines)
@@ -24,7 +22,6 @@ https://meet.jit.si/QuickWizardsDanceHigh
 - [Research recruitment email template](Research recruitment email template)
 - [Research recruitment message template](Research-recruitment-message-template)
 - [Research at Internet Freedom Festival 2018](Internet Freedom Festival 2018)
-
 
 # User Research
 
