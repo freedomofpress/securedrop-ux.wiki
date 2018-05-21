@@ -1,6 +1,7 @@
 # UX Meetings
 
-* [Useful tool - Meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)
+[Useful tool - Meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)
+
 * [Meeting template](ux-meetings/template)
 * [21 May 2018](ux-meetings/20180521)
 * [14 May 2018](ux-meetings/20180514)
