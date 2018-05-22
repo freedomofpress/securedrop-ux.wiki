@@ -11,7 +11,6 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 # UX Design research and decisions
 
 - [Tails SecureDrop GUI updater](ux-design-decisions/tails-ws-gui-updater)
-- [Security indicator on the source page](ux-design-decisions/security-indicator-on-the-source-page) and [Source security and anonymity assesment of a securedrop instance](source-security-and-anonymity-assesment-of-a-securedrop-instance): **discussion stage**
 - [IFF Interview affinity mapping workshop (Part 1)](ux-design-decisions/iff-interview-affinity-mapping)
 
 # Research guidelines and participant recruitment
