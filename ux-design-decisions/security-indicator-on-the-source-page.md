@@ -1,3 +1,5 @@
+# ABANDONNED BECAUSE OF LACK OF INTEREST
+
 # Description
 The note is to support the discussion about [the proposed feature](https://forum.securedrop.club/t/proposal-for-a-security-level-indicator-on-the-source-page/537)
 
