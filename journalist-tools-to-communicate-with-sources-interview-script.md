@@ -97,17 +97,17 @@ Do you have any questions before we begin?
     - Live system, tails
     - Airgap machine
     - If someone steals the disk from your computer (not the whole computer), can they read your files without your password?
-    - An encrypted disk
-    - A whistleblower system
+    - An encrypted disk versus a locked session
+    - A whistleblower communication system
     - Metadata
       - file metadata
       - mobile device metadata
       - computers metadata
-      - Cleaning metadata on files
+      - cleaning metadata on files
     - how is a USB storage key different from an SSD or a hard drive
     - E2E
     - passphrase vs password
-    - password strength
+    - passphrase strength
     - A cryptographic signature
     - A checksum
       - Checksum collision attack
@@ -117,10 +117,11 @@ Do you have any questions before we begin?
       - HTTPS compare HTTP
       - A referer in the context of visiting a web site
       - The logs of a website
-      - The logs  of a service
-    - IDS
+      - The logs of a service en ligne
+    - Intrusion Detection System
+    - GSM
     - GSM antenna
-    - Security update
+    - Security update pour un système d'exploitation
     - Device/machine compromission
     - Malware
     - Man in the middle
@@ -130,19 +131,19 @@ Do you have any questions before we begin?
       - Virtual machine
       - Self-hosted
     - Backup and restore
-    - Web Browser fingerprinting
+    - Fingerprinting of a Tor Browser
       - JavaScript
       - JavaScript virtual machine
       - What happens when a web page displays an advertisement? Where does the ad comes from? How is it chosen?
     - Online service fingerprinting
     - Internet filtering
     - Internet blocking or censorship
-    - What is a third party?
+    - What is a third party? And why it matters for security.
     - Which third party do you need to trust when using:
+      - Signal?
       - Tor?
       - HTTPS?
       - Encrypted Email?
-      - Signal?
       - Facebook?
       - Twitter?
       - Mastodon?
