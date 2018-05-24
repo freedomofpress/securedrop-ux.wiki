@@ -63,13 +63,11 @@ Do you have any questions before we begin?
 
 - Could you define in several words what good journalism is?
 - Do you think that quality journalism is impossible without investigative journalism?
+- What is the main feature(s) of investigative journalism in comparison to non investigative journalism? 
+-In the case of investigative journalism what is the "right" equilibrium between facts and opinions of different concerned parties? 
+- An investigative journalist working on a topic, does he also provide his own personal viewpoint on this topic? 
+- May there be any contradiction between journalistic objectivity and journalistic fairness?  
 - When you are seeking journalistic information (whether it be for professional or personal need), do you give priority to particular media outlets or else to particular authors that you regularly follow?
-- What is the main feature(s) of investigative journalism in comparison to non investigative journalism?
-- Whether journalists should necessarily provide, in addition to reliable information, their personal viewpoint on a topic/situation?
-- In the case of investigative journalism what is the “right” equilibrium between facts and opinions of different concerned parties?
-- An investigative journalist working on a topic, does he also provide his own personal viewpoint on this topic?
-- May there be any contradiction between journalistic objectivity and journalistic fairness?
-  - Prompt if unsure: definition of journalistic objectivity and journalistic fairness
 - What are the main threats to ethical and quality journalism today?
 - According to you, why the problem of fake news has become so urgent?
   - and what do you think should be done about fake news?
@@ -157,8 +155,7 @@ Do you have any questions before we begin?
     - Perfect Forward Secrecy
     - Encryption strength
     - Brute force attack
-
-- Does the use of these tools can help to resolve some problems and risks of investigative journalism?
+- Whether and how the use of these tools can impact the quality of journalistic information?
 
 # Usage of the tools
 - Tell me about how you started to use these tools.
