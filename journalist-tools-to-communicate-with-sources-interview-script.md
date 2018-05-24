@@ -175,7 +175,6 @@ Do you have any questions before we begin?
     - Further prompt if necessary: tell me about that.
 
 # Conclusive remarks
-- What are the main risks and problems associated to investigative journalism?
 - What is the most costly (time, money, efforts, etc) part of investigative journalism?
 - Which ways of funding are feasible and appropriate for investigative journalism?
 - What's your opinion about the potential of crowdfunding in journalism?
