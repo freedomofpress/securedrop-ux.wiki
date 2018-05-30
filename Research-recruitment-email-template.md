@@ -68,7 +68,7 @@ Sincerely,
 
 # Recruitment email for journalists with experience handling classified or confidential documents
 
-</pre>
+<pre>
 Subject: Improving the SecureDrop user experience
 
 Dear Journalist,
