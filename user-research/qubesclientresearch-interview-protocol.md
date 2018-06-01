@@ -21,17 +21,16 @@
 
 - How long have you been working with SecureDrop?
 - Tell me, what kinds of things do you do with SecureDrop?
- - (probe)
- - Are there other people that do those things as well?
+ - (probe) Are there other people that do those things as well?
  - (probe if necessary) Why?
 - How many times do you check SecureDrop?
  - (probe if necessary) Why?
 - What time of the day do you check SecureDrop?
  - (probe if necessary) Why?
 - Tell me, how many submissions have you received through SecureDrop? Don't worry about if they were useful or not. An approximate total number is OK.
+- How many documents, files do sources submit?
 - What are the alternatives for a source, or whistleblower have to send [news org] submissions?
 - What is the most popular method for sources to submit information to [news org]?
-
 
 ## SecureDrop workflow
 
@@ -48,7 +47,7 @@ Instead, I'd like you to tell me as much detail as you can about each step you h
 ### Physical access
 
 - Tell me about what you have to do to get to the SecureDrop servers and workstations?
--- (probe) is access to them restricted? (more than 1 person)
+ - (probe) is access to them restricted? (more than 1 person)
  - (probe) what kind of people have access to them?
  - (probe) How long did it take you to get access to them?
 
@@ -69,6 +68,8 @@ Instead, I'd like you to tell me as much detail as you can about each step you h
  - (if yes) can you tell me about what that record looks like? Again, I'm interested in how that record looks, not the contents
 - Why do you do it like that?
 - How do you deal with the metadata, and redacting information in submissions you'd receive?
+- What concerns do your journalists have about publishing?
+ - Do you publish documents? Why?
 
 ### Useful or not
 
@@ -91,5 +92,5 @@ Instead, I'd like you to tell me as much detail as you can about each step you h
  - (probe) Is there only 1 message, or does a story take more than 1 message?
 - What's wrong with this process?
  - How could it be better?
-
 - What other software do you need to use with SecureDrop?
+- Are there any issues sources have had with Securedrop?
