@@ -39,3 +39,4 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 - [User Experience without user research is not User Experience](https://www.nngroup.com/articles/ux-without-user-research/)
 - [Software tools for user centred design](Useful Software Tools)
 - [Organisations that have SecureDrop instances](https://securedrop.org/directory)
+- [How to do a research interview](https://www.youtube.com/watch?v=9t-_hYjAKww) (video)
