@@ -28,6 +28,11 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 - [User research evidence in feature requests](https://lab.securedrop.club/main/ux/wikis/User-research-evidence-in-feature-requests)
 - [Proposed user research plan for Qubes SD client design](user-research/qubesclientresearch) and [interview protocol](user-research/qubesclientresearch-interview-protocol)
 
+# Usability testing
+
+- [Enough usability test discussion](https://forum.securedrop.club/t/enough-usability-test/833)
+- [Rocket Surgery Made Easy by Steve Krug: Usability Demo](https://youtu.be/QckIzHC99Xc) (video)
+
 # Useful articles and links
 
 - Intercept interview scripts
