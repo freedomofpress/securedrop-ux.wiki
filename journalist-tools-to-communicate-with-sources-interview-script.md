@@ -69,16 +69,12 @@ Do you have any questions before we begin?
 - May there be any contradiction between journalistic objectivity and journalistic fairness?  
 - When you are seeking journalistic information (whether it be for professional or personal need), do you give priority to particular media outlets or else to particular authors that you regularly follow?
 - What are the main threats to ethical and quality journalism today?
-- According to you, why the problem of fake news has become so urgent?
-  - and what do you think should be done about fake news?
-  - Is it the fight of journalists alone or should it be a prospect that concerns a broader variety of actors (readers, educational institutions, regulators, etc)?
 
 ## About your practices
 
 - When you start working on a new topic, how do you collect information?
 - How and where are you looking for the information sources?
-- How often do you mobilize your ancient sources of information?
-  Purpose: new source is necessary for each topic or else there is a relatively stable base which is mobilized for different investigations
+
 
 # About the tools
 - Can you tell me what tools you use when you communicate with your sources?
@@ -178,8 +174,7 @@ Do you have any questions before we begin?
 - What is the most costly (time, money, efforts, etc) part of investigative journalism?
 - Which ways of funding are feasible and appropriate for investigative journalism?
 - What's your opinion about the potential of crowdfunding in journalism?
-- Would you agree that interaction with readers is essential for the existence of ethical and quality journalism? Why/how?
-- Whether and how regulators could support the quality journalism development? 
+
 
 # Finishing
 
