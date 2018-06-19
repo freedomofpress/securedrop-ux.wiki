@@ -1,20 +1,17 @@
-# What is an Intercept Interview Script?
+# What is this Interview Script for?
 
-Intercept Interviews are short, semi-structured, exploratory interviews (In the Internet Freedom community commonly called "Intercept Interviews") are useful ways of researching broad topics, 
+It is a 30 to 60 minutes Interview to provide you with basic understanding of what investigatives journalists do and how they related to technology when communicating with their sources. It may also be an opportunity for further dialogue with them. These can then be used to carry out further, more focused research.
 
-They provide you with basic understanding of what participants do, and establish opportunities for further dialogue with them. 
-
-These can then be used to carry out further, more focused research.
-
-They should not be very long, taking no more 15-30 minutes. This interview script will focus on SecureDrop.
+The questions marked with (60) can be skipped to keep the interview shorter than 60 minutes.
 
 ## Essential parts of the interview are:
 
 - Introduction (to explain to the participant who you are, why you are talking to them)
-- Security concepts (to find what people know (e.g. if someone uses encrypted email... we cannot assume they know what a public key is, if they use protonmail for instance) and get a glimpse of their mental model people have for a given concept. It will bring us closer to the mental model of journalists with regard to security tools).
 - Get consent (to establish trust with the participant) 
 - About the participant (to learn about the participant, and their organisation) 
 - About the tools, and Usage of the tools (to learn about their uderstanding)
+- Security concepts (to find what people know (e.g. if someone uses encrypted email... we cannot assume they know what a public key is, if they use protonmail for instance) and get a glimpse of their mental model people have for a given concept. It will bring us closer to the mental model of journalists with regard to security tools).
+- Conclusion questions
 
 # Tools needed
 
@@ -28,17 +25,16 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 Hello there, my name is [interviewer]. I am a contributor to Securedrop. Thank you for agreeing to speak with me. I'd like to speak to you about the tools you use when you communicate with your sources.
 
 ## Get consent for recording the audio of the session
-(This is only needed if you're actually able to record the interview)
 
 I would like to ask you for your permission to record our discussion today. Recording allows me to focus my attention on you. I will use this recording to make notes of our discussion today. Once I've made the notes, I will delete the recording.
 
 May I record our discussion?
 
-## Get consent for questions and making notes public
+## Get consent for questions and sharing notes
 
 You can answer my questions to the extent that you feel comfortable. You're free to choose not to answer a question, or to stop the interview at any moment. OK?
 
-We want to keep information from interiews publicly available for project contributors. With all our interview we remove personally identifiable information, like names, organisations, countries. We will send you the notes for review and wait for your approval to publish them. It would be perfectly ok for you to decide at that time that you don't want them public after all.
+We want to keep information from interiews available for the SecureDrop UX team members. With all our interview we can remove personally identifiable information, like names, organisations, countries. We will send you the notes for review and wait for your approval to share them. It would be perfectly ok for you to decide at that time that you don't want them shared with anyone after all.
 
 Do you have any questions before we begin?
 
