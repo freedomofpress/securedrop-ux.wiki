@@ -15,7 +15,6 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 - Get consent (to establish trust with the participant) 
 - About the participant (to learn about the participant, and their organisation) 
 - About the tools, and Usage of the tools (to learn about their uderstanding)
-- Usability of SecureDrop (to learn about difficulties the user may have)
 
 # Tools needed
 
