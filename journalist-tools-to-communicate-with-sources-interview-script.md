@@ -151,8 +151,7 @@ Do you have any questions before we begin?
 - Tell me about how you started to use these tools. (60)
     - Further prompt if necessary: why did you start using it?
     - Who helped you get started?
-- How often do you use it?
-    - When was the last time you used it? Tell me about that time.
+- When was the last time you used them? Tell me about that time, describe what you did.
     - Further prompt if necessary: what were you trying to do? (60)
 - Do you work with other journalists who use the same tools? (60)
 - If you have questions about the tools, who answers them?
