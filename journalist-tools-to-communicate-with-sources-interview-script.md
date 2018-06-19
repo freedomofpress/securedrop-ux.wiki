@@ -48,33 +48,32 @@ Do you have any questions before we begin?
     - Alternative: what does the organisation do?
 - About your work environement:
     - Are you free to choose topics to work on and work schedule?
-    - What are the main criteria of topic’s choice?
+    - What are the main criteria of topic’s choice? (60)
     - Do you think that readers’ interests are really taken into account in the topic choice?
-    - Do you use google trends or other web analytic tools before starting a new topic?
-- Do you work with other journalists outside your organisation?
-- What country in the world do you work in?
+    - Do you use google trends or other web analytic tools before starting a new topic? (60)
+- Do you work with other journalists outside your organisation? (60)
+- What country in the world do you work in? (60)
 
 ## About your vision of today’s journalism, its role and its main challenges
 
 - Could you define in several words what good journalism is?
 - Do you think that quality journalism is impossible without investigative journalism?
-- What is the main feature(s) of investigative journalism in comparison to non investigative journalism? 
--In the case of investigative journalism what is the "right" equilibrium between facts and opinions of different concerned parties? 
-- An investigative journalist working on a topic, does he also provide his own personal viewpoint on this topic? 
-- May there be any contradiction between journalistic objectivity and journalistic fairness?  
-- When you are seeking journalistic information (whether it be for professional or personal need), do you give priority to particular media outlets or else to particular authors that you regularly follow?
+- What is the main feature(s) of investigative journalism in comparison to non investigative journalism? (60)
+- In the case of investigative journalism what is the "right" equilibrium between facts and opinions of different concerned parties? (60)
+- An investigative journalist working on a topic, does he also provide his own personal viewpoint on this topic?  (60)
+- May there be any contradiction between journalistic objectivity and journalistic fairness? (60)
+- When you are seeking journalistic information (whether it be for professional or personal need), do you give priority to particular media outlets or else to particular authors that you regularly follow? (60)
 - What are the main threats to ethical and quality journalism today?
 
 ## About your practices
 
 - When you start working on a new topic, how do you collect information?
-- How and where are you looking for the information sources?
-
+- How and where are you looking for the information sources? (60)
 
 # About the tools
 - Can you tell me what tools you use when you communicate with your sources?
     - Further prompt if necessary: Describe what is does/what does it allow you to do?
-- Where did you hear about these tools?
+- Where did you hear about these tools? (60)
     - Further prompt if necessary: When was that?
 - Could you explain, in your own words, the following concepts. When the interviewee knows the concept, ask for a tool that implements the concept and ask them to explain how it can help protect privacy and/or security. Pick at most five concepts and stop after two concepts are cannot be explained. For those unexplained concepts, give a very short explanation of what it is:
     - Encrypted e-mail
@@ -146,29 +145,29 @@ Do you have any questions before we begin?
     - Perfect Forward Secrecy
     - Encryption strength
     - Brute force attack
-- Whether and how the use of these tools can impact the quality of journalistic information?
+- Whether and how the use of these tools can impact the quality of journalistic information? (60)
 
 # Usage of the tools
-- Tell me about how you started to use these tools.
+- Tell me about how you started to use these tools. (60)
     - Further prompt if necessary: why did you start using it?
     - Who helped you get started?
 - How often do you use it?
     - When was the last time you used it? Tell me about that time.
-    - Further prompt if necessary: what were you trying to do?
-- Do you work with other journalists who use the same tools?
+    - Further prompt if necessary: what were you trying to do? (60)
+- Do you work with other journalists who use the same tools? (60)
 - If you have questions about the tools, who answers them?
     - Do you help anyone with their tools?
 
 # Usability of the tools
 - Imagine you have a magic wand. You can use it to change anything in one tool you use. What would that be?
     - Why do you want to change that?
-- Is there anything that works well with these tools?
+- Is there anything that works well with these tools? (60)
     - Further prompt if necessary: tell me about that.
 
 # Conclusive remarks
-- What is the most costly (time, money, efforts, etc) part of investigative journalism?
+- What is the most costly (time, money, efforts, etc) part of investigative journalism? (60)
 - Which ways of funding are feasible and appropriate for investigative journalism?
-- What's your opinion about the potential of crowdfunding in journalism?
+- What's your opinion about the potential of crowdfunding in journalism? (60)
 
 
 # Finishing
