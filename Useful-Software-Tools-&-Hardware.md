@@ -7,7 +7,9 @@ Android has a useful, simple audio recording application built-in since Android 
 
 ## Audio recorder
 
-You can also purchase an audio recorder for little money (£€30-40).
+* an audio recorder for little money (£€30-40).
+* a Galaxy Samsung SIII with the default recorder app from lineageos
+* [TP8 Telephone Pick-Up](https://www.olympus-europa.com/site/en/a/audio_accessories/accessories_professional_dictation/microphones/tp8_telephone_pickup_pro/index.html) to record interviews done via mobile (software solutions are flaky or proprietary)
 
 ## Audio recorder on GNU/Linux
 
