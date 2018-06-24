@@ -42,41 +42,93 @@ We want to keep information from interiews publicly available for project contri
 
 Do you have any questions before we begin?
 
-## About the participant
+## About you
 
-- Can you tell me your name, or an alias I can call you during this interview?
-- Can you tell me your occupation?
-    - Alternative: or what do you spend your time doing most?
-- Do you work at an organisation?
-    - What's it's name?
-    - Alternative: what does the organisation do?
-- Do you work with other journalists outside your organisation?
-- What country in the world do you work in?
+- Can you tell me what is your name?
+- What's your background? Is it journalism, technology, or something else?
+- Can you tell me what your job title is?
+- How long have you been working in [news org]?
+ - (probe if background is different than job title) and where were you working before that?
+- Can you tell me what a typical day looks like for you?
+ - (probe):
+   - How many people are in their team?
+   - What type of people do you work with on a daily basis? e.g. Do you work with journalists, digital, security people, or just one type of people
 
-# About SecureDrop
-- In your own words, can you tell me what SecureDrop is?
-    - Further prompt if necessary: Describe what is does/what does it allow you to do?
-- Where did you hear about SecureDrop?
-    - Further prompt if necessary: When was that?
+## About SecureDrop
 
-# Usage of SecureDrop
-- Tell me about how you started to use SecureDrop.
-    - Further prompt if necessary: why did you start using it?
-    - Who helped you get started?
-- How often do you use it?
-    - When was the last time you used it? Tell me about that time.
-    - Further prompt if necessary: what were you trying to do?
-- Describe how you use SecureDrop
-    - (Aspects to cover) Getting documents, Tails updates, Documents organization, Backups
-- Do you work with other journalists on your SecureDrop work?
-- If you have questions about SecureDrop, who answers them?
-    - Do you help anyone with SecureDrop?
+- In your words, what is SecureDrop?
+- What kinds of people in [news-org] uses SecureDrop?
+ - (probe) What kinds of people? Journalists? Lawyers? Digital/technology people?
 
-# Usability of SecureDrop
-- Imagine you have a magic wand. You can use it to change anything in SecureDrop. What would that be?
-    - Why do you want to change that?
-- Is there anything that works well in SecureDrop?
-    - Further prompt if necessary: tell me about that.
+## Usage of SecureDrop
+
+- How long have you been working with SecureDrop?
+- Tell me, what kinds of things do you do with SecureDrop?
+ - (probe) Are there other people that do those things as well?
+ - (probe if necessary) Why?
+- How many times do you check SecureDrop?
+ - (probe if necessary) Why?
+- What time of the day do you check SecureDrop?
+ - (probe if necessary) Why?
+- Tell me, how many submissions have you received through SecureDrop? Don't worry about if they were useful or not. An approximate total number is OK (1, 10, 100, 1000, more)
+- How many documents, files do typical sources submit?
+- What are the alternatives for a source, or whistleblower have to send [news org] submissions?
+- What is the most popular method for sources to submit information to [news org]?
+
+## SecureDrop workflow
+
+Now I'd like to focus on the last time you checked SecureDrop. Firstly - it's important that you don't tell me specific details about the particular submission - what it was about, who sent it. This information is confidential to your organisation, and not important to this research. If by accident, you do tell me details about submissions, I will remove this from my notes. Instead, I'd like you to tell me as much detail as you can about each step you had to do.
+
+### Physical access
+
+- Tell me about what you have to do to get to the SecureDrop servers and workstations?
+ - (probe) is access to them restricted? (more than 1 person)
+ - (probe) what kind of people have access to them?
+ - (probe) How long did it take you to get access to them?
+
+### Downloading files/messages
+
+- So, once you've gotten access to the SecureDrop workstation, what happens next?
+ - (probes)
+  - Do you download them or does someone else?
+  - Do you store them in the same room, or somewhere else?
+- Once you've downloaded the files, what do you do next?
+  - Do you decrypt them in the same room, or somewhere else?
+
+### Inventory of submissions
+
+- Once you've downloaded the files, what do you do next?
+ - (probe) for example, do you keep a record of submissions?
+ - How do you update the record?
+ - (if yes) can you tell me about what that record looks like? Again, I'm interested in how that record looks, not the contents
+- Why do you do it like that?
+- How do you deal with the metadata, and redacting information in submissions you'd receive?
+- What concerns do your journalists have about publishing?
+ - Do you publish documents? Why?
+
+### Useful or not
+
+- So, tell me about what happens next?
+ - (probe) How do you know if the submission is useful or not?
+ - What decisions do you make to decide if you're going to use it?
+- Where does this decision process happen? In SecureDrop? Outside it?
+- Where should this decision process happen?
+
+### Getting the submission to Journalists
+
+- So, you've made the decision that the submission is useful, what happens next?
+ - (probe) how does the submission get to journalist?
+
+### General questions?
+
+- How long can this process take?
+ - Does every submission take the same amount of time?
+- How long can it take for a submission to become a story?
+ - (probe) Is there only 1 message, or does a story take more than 1 message?
+- What's wrong with this process?
+ - How could it be better?
+- What other software do you need to use with SecureDrop?
+- Are there any issues sources have had with Securedrop?
 
 # Finishing
 
