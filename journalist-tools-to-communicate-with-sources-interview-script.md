@@ -71,6 +71,7 @@ Do you have any questions before we begin?
 - How and where are you looking for the information sources? (60)
 
 # About the tools
+
 - Can you tell me what tools you use when you communicate with your sources?
     - Further prompt if necessary: Describe what is does/what does it allow you to do?
 - Where did you hear about these tools? (60)
