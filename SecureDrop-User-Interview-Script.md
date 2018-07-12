@@ -70,7 +70,7 @@ Do you have any questions before we begin?
  - (probe if necessary) Why?
 - What time of the day do you check SecureDrop?
  - (probe if necessary) Why?
-- Tell me, how many submissions have you received through SecureDrop? Don't worry about if they were useful or not. An approximate total number is OK (1, 10, 100, 1000, more)
+- Tell me, how many submissions have you received through SecureDrop per week? Don't worry about if they were useful or not. An approximate total number is OK (1, 10, 100, 1000, more)
 - How many documents, files do typical sources submit?
 - What are the alternatives for a source, or whistleblower have to send [news org] submissions?
 - What is the most popular method for sources to submit information to [news org]?
@@ -106,11 +106,12 @@ Now I'd like to focus on the last time you checked SecureDrop. Firstly - it's im
 - What concerns do your journalists have about publishing?
  - Do you publish documents? Why?
 
-### Useful or not
+### Useful or not, Sensitive or not
 
 - So, tell me about what happens next?
  - (probe) How do you know if the submission is useful or not?
  - What decisions do you make to decide if you're going to use it?
+- How do you decide on the sensitivity of a document?
 - Where does this decision process happen? In SecureDrop? Outside it?
 - Where should this decision process happen?
 
