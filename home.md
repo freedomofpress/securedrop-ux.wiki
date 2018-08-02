@@ -2,7 +2,7 @@ UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or 
 
 # UX Meetings
 
-- Time: 17:00-17:30 UTC every Monday
+- Time: 16:00-16:30 UTC every Thursday
 - Place: https://meet.jit.si/QuickWizardsDanceHigh
 - Agenda: [at the top of the list of meeting notes](ux-meetings/home)
 
