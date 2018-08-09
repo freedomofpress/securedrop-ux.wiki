@@ -3,6 +3,7 @@
 [Useful tool - Meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)
 
 * [Meeting template](ux-meetings/template)
+* [9 August 2019](ux-meetings-20180809)
 * [2 August 2018](ux-meetings-20180802)
 * [26 July 2018](ux-meetings-20180726)
 * [19 July 2018](ux-meetings-20180719)
