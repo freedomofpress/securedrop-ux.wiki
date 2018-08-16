@@ -1,13 +1,21 @@
-UX discussions in the [SecureDrop forum](https://forum.securedrop.club/c/ux) or [OSD](https://discourse.opensourcedesign.net/)
+Welcome to the SecureDrop User Experience wiki. This is a place for the SecureDrop UX team (an open community effort) to collaborate.
+
+***Please never post information about specific SecureDrop users to this public wiki.***
+
+# Discussions
+
+Discussions take place in the [SecureDrop forums](https://forum.securedrop.club/c/ux) and, more broadly, in the [Open Source Design forums](https://discourse.opensourcedesign.net/).
 
 # UX Meetings
 
-- Time: 16:00-16:30 UTC every Thursday
+Public meetings are scheduled weekly. You don't need to be a member of the UX team to participate.
+
+- Time: [16:00-16:30 UTC (9 AM PDT)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15) every Thursday
 - Place: https://meet.jit.si/QuickWizardsDanceHigh
-- Agenda: [at the top of the list of meeting notes](ux-meetings/home)
+- Agenda: [at the top of the list of meeting notes](ux-meetings)
 
 ## Previous UX meetings
-[List of UX meeting notes](ux-meetings/home)
+[List of UX meeting notes](ux-meetings)
 
 # UX Design research and decisions
 
