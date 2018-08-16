@@ -52,5 +52,5 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 * User testing scripts
 ** [[updater-gui-user-testing|Updater GUI]]
 * [https://www.nngroup.com/articles/ux-without-user-research/ User Experience without user research is not User Experience]
-* [[Useful Software Tools|Software tools for user centred design]]
+* [[Useful Software Tools & Hardware|Software tools for user centred design]]
 * [https://securedrop.org/directory/ Organizations that have SecureDrop instances ]
