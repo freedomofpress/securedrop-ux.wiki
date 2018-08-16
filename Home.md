@@ -12,7 +12,7 @@ Public meetings are scheduled weekly. You don't need to be a member of the UX te
 
 - Time: [16:00-16:30 UTC (9 AM PDT)](https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15) every Thursday
 - Place: https://meet.jit.si/QuickWizardsDanceHigh
-- Agenda: [at the top of the list of meeting notes](ux-meetings)
+- Agenda: [ux-meetings](ux-meetings)
 
 ## Previous UX meetings
 [List of UX meeting notes](ux-meetings)
