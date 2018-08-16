@@ -1,0 +1,56 @@
+Welcome to the SecureDrop User Experience wiki. This is a place for the SecureDrop UX team (an open community effort) to collaborate.
+
+'''''Please never post information about specific SecureDrop users to this public wiki.'''''
+
+= Discussions =
+
+Discussions take place in the [https://forum.securedrop.club/c/ux SecureDrop forums] and, more broadly, in the [https://discourse.opensourcedesign.net/ Open Source Design forums].
+
+= UX Meetings =
+
+Public meetings are scheduled weekly. You don’t need to be a member of the UX team to participate.
+
+* Time: [https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15 16:00-16:30 UTC (9 AM PDT)] every Thursday
+* Place: https://meet.jit.si/QuickWizardsDanceHigh
+* Agenda: [[Meetings]] (top of page)
+
+== Previous UX meetings ==
+
+[[Meetings]]
+
+= UX Design research and decisions =
+
+* [[tails-ws-gui-updater|Tails SecureDrop GUI updater]]
+* [[iff-interview-affinity-mapping|IFF Interview affinity mapping workshop (Part 1)]]
+
+= Research guidelines and participant recruitment =
+
+* [[User-Research-Guidelines|User Research Guidelines]]
+* [[User-Research-Confidentiality-Agreement|Research Confidentiality Agreement]]
+* [[Research recruitment email template|Research recruitment email template]]
+* [[Research-recruitment-message-template|Research recruitment message template]]
+* [[Internet Freedom Festival 2018|Research at Internet Freedom Festival 2018]]
+
+= User Research =
+
+* [[Journalist-interactions-with-the-journalist-interface|Journalist interactions with the journalist interface]]
+* [[interviewoutputs|Interview outputs]]
+* [https://lab.securedrop.club/main/ux/wikis/User-research-evidence-in-feature-requests User research evidence in feature requests]
+* [[qubesclientresearch|Proposed user research plan for Qubes SD client design]] and [[qubesclientresearch-interview-protocol|interview protocol]]
+
+= Usability Testing =
+
+* [https://forum.securedrop.club/t/enough-usability-test/833 Enough usability test discussion]
+* [https://youtu.be/QckIzHC99Xc Rocket Surgery Made Easy by Steve Krug: Usability Demo] (video)
+
+= Useful articles and links =
+
+* Intercept interview scripts
+** [https://lab.securedrop.club/main/ux/wikis/SecureDrop-User-Interview-Script SecureDrop user interview]
+** [https://lab.securedrop.club/main/ux/wikis/SecureDrop-Contributor-Interview-Script SecureDrop contributor interview]
+** [https://lab.securedrop.club/main/ux/wikis/journalist-tools-to-communicate-with-sources-interview-script Journalist tools to communicate with sources interview]
+* User testing scripts
+** [[updater-gui-user-testing|Updater GUI]]
+* [https://www.nngroup.com/articles/ux-without-user-research/ User Experience without user research is not User Experience]
+* [[Useful Software Tools|Software tools for user centred design]]
+* [https://securedrop.org/directory/ Organizations that have SecureDrop instances ]
