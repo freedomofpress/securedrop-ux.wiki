@@ -1,4 +1,4 @@
-(Script modified from: https://lab.securedrop.club/main/ux/wikis/SecureDrop-User-Interview-Script)
+(Script modified from: https://github.com/freedomofpress/securedrop-ux/wiki/SecureDrop-User-Interview-Script)
 
 Hi $USER, thanks for making the time to talk to us today.
 
