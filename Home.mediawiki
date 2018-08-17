@@ -16,7 +16,7 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 
 == Previous UX meetings ==
 
-[[Meetings]]
+* [[Meetings]]
 
 = UX Design research and decisions =
 
