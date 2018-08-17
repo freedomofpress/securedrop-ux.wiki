@@ -45,9 +45,9 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 = Useful articles and links =
 
 * Intercept interview scripts
-** [https://lab.securedrop.club/main/ux/wikis/SecureDrop-User-Interview-Script SecureDrop user interview]
-** [https://lab.securedrop.club/main/ux/wikis/SecureDrop-Contributor-Interview-Script SecureDrop contributor interview]
-** [https://lab.securedrop.club/main/ux/wikis/journalist-tools-to-communicate-with-sources-interview-script Journalist tools to communicate with sources interview]
+** [[SecureDrop-User-Interview-Script|SecureDrop user interview]
+** [[SecureDrop-Contributor-Interview-Script|SecureDrop contributor interview]
+** [[journalist-tools-to-communicate-with-sources-interview-script|Journalist tools to communicate with sources interview]
 * User testing scripts
 ** [[updater-gui-user-testing|Updater GUI]]
 * [https://www.nngroup.com/articles/ux-without-user-research/ User Experience without user research is not User Experience]
