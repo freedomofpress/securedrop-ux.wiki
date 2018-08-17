@@ -34,7 +34,7 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 = User Research =
 
 * [[Journalist-interactions-with-the-journalist-interface|Journalist interactions with the journalist interface]]
-* [https://lab.securedrop.club/main/ux/wikis/User-research-evidence-in-feature-requests User research evidence in feature requests]
+* [[User-research-evidence-in-feature-requests|User research evidence in feature requests]]
 * [[qubesclientresearch|Proposed user research plan for Qubes SD client design]] and [[qubesclientresearch-interview-protocol|interview protocol]]
 
 = Usability Testing =
