@@ -7,49 +7,29 @@ Welcome to the SecureDrop User Experience wiki. This is a place for the SecureDr
 Discussions take place in the [https://forum.securedrop.club/c/ux SecureDrop forums] and, more broadly, in the [https://discourse.opensourcedesign.net/ Open Source Design forums].
 
 = UX Meetings =
-
 Public meetings are scheduled weekly. You don’t need to be a member of the UX team to participate.
 
 * Time: [https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15 16:00-16:30 UTC (9 AM PDT)] every Thursday
 * Place: https://meet.jit.si/QuickWizardsDanceHigh
-* Agenda: [[Meetings]] (top of page)
+* [[Meetings|Meeting agenda (top of page) & archive of past meetings ]] 
 
-== Previous UX meetings ==
-
-* [[Meetings]]
-
-= UX Design research and decisions =
-
-* [[tails-ws-gui-updater|Tails SecureDrop GUI updater]]
-* [[iff-interview-affinity-mapping|IFF Interview affinity mapping workshop (Part 1)]]
-
-= Research guidelines and participant recruitment =
-
+== UX Research ==
+We welcome one and all to contribute to helping us learn more about SecureDrop's users.
+The [[PUBLIC-SecureDrop-User-Research|User Research]] page contains a host of resources, including:
 * [[User-Research-Guidelines|User Research Guidelines]]
 * [[User-Research-Confidentiality-Agreement|Research Confidentiality Agreement]]
 * [[Research recruitment email template|Research recruitment email template]]
 * [[Research-recruitment-message-template|Research recruitment message template]]
 * [[Internet Freedom Festival 2018|Research at Internet Freedom Festival 2018]]
+** [[iff-interview-affinity-mapping|IFF Interview affinity mapping workshop (Part 1)]]
 
-= User Research =
-
+== Current & recent research projects ==
+* [[Internet Freedom Festival 2018|Research at Internet Freedom Festival 2018]]
+* [[tails-ws-gui-updater|Tails SecureDrop GUI updater]]
 * [[Journalist-interactions-with-the-journalist-interface|Journalist interactions with the journalist interface]]
-* [[User-research-evidence-in-feature-requests|User research evidence in feature requests]]
-* [[qubesclientresearch|Proposed user research plan for Qubes SD client design]] and [[qubesclientresearch-interview-protocol|interview protocol]]
 
-= Usability Testing =
 
-* [https://forum.securedrop.club/t/enough-usability-test/833 Enough usability test discussion]
-* [https://youtu.be/QckIzHC99Xc Rocket Surgery Made Easy by Steve Krug: Usability Demo] (video)
-
-= Useful articles and links =
-
-* Intercept interview scripts
-** [[SecureDrop-User-Interview-Script|SecureDrop user interview]]
-** [[SecureDrop-Contributor-Interview-Script|SecureDrop contributor interview]]
-** [[journalist-tools-to-communicate-with-sources-interview-script|Journalist tools to communicate with sources interview]]
-* User testing scripts
-** [[updater-gui-user-testing|Updater GUI]]
-* [https://www.nngroup.com/articles/ux-without-user-research/ User Experience without user research is not User Experience]
-* [[Useful Software Tools & Hardware|Software tools for user centred design]]
-* [https://securedrop.org/directory/ Organizations that have SecureDrop instances ]
+= UX design projects =
+Design on the SecureDrop web interface and the Journalist experience, is ongoing]]. We encourage new folks interested in contributing to this work, to join one of our weekly calls and to browse the [[https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3AUX SecureDrop Issues flagged as UX]]. Below are pages for specific efforts happening, outside the usual ongoing work:
+* [[SecureDrop Styleguide]]
+* [[Qubes Journalist Workstation]]
