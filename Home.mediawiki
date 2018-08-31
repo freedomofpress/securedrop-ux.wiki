@@ -14,7 +14,7 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 * [[Meetings|Meeting agenda (top of page) & archive of past meetings ]] 
 
 = User Research =
-We welcome one and all to contribute in helping us learn more about how SecureDrop is used by humans. Our efforts include user interviews, usability testing of rough prototypes, usability testing of existing builds, and card-sort exercises. We hope to expand this repertoire, and should you have thoughts on how—please come to a meeting and introduce yourself!
+We welcome one and all to contribute in helping us learn more about how SecureDrop is used. Our efforts include user interviews, usability testing of rough prototypes, usability testing of existing builds, and card-sort exercises. We hope to expand this repertoire, and should you have thoughts on how—please come to a meeting and introduce yourself!
 The [[PUBLIC-SecureDrop-User-Research|User Research]] page contains a host of resources, including:
 * [[User-Research-Guidelines|User Research Guidelines]]
 * [[User-Research-Confidentiality-Agreement|Research Confidentiality Agreement]]
