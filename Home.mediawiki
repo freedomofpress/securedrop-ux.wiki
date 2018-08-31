@@ -14,7 +14,7 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 * [[Meetings|Meeting agenda (top of page) & archive of past meetings ]] 
 
 = User Research =
-We welcome one and all to contribute to helping us learn more about SecureDrop's users. Our efforts include user interviews, usability testing of rough prototypes, usability testing of existing builds, and card-sort exercises. We hope to expand this repertoire, and should you have thoughts on how—please come to a meeting and introduce yourself!
+We welcome one and all to contribute in helping us learn more about how SecureDrop is used by humans. Our efforts include user interviews, usability testing of rough prototypes, usability testing of existing builds, and card-sort exercises. We hope to expand this repertoire, and should you have thoughts on how—please come to a meeting and introduce yourself!
 The [[PUBLIC-SecureDrop-User-Research|User Research]] page contains a host of resources, including:
 * [[User-Research-Guidelines|User Research Guidelines]]
 * [[User-Research-Confidentiality-Agreement|Research Confidentiality Agreement]]
@@ -30,6 +30,6 @@ The [[PUBLIC-SecureDrop-User-Research|User Research]] page contains a host of re
 
 
 = Design projects =
-Design on the SecureDrop web interface and the Journalist experience, is ongoing. We encourage new folks interested in contributing to this work, to join one of our weekly calls and to browse the [[https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3AUX SecureDrop Issues flagged as UX]]. Below are pages for specific efforts happening, outside the usual ongoing work:
+Design on the SecureDrop web interface and the Journalist experience, is ongoing. We encourage new folks interested in contributing to this work, to join one of our weekly calls and to browse the [https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3AUX SecureDrop Issues flagged as UX]. Below are pages for specific efforts happening, outside the usual ongoing work:
 * [[SecureDrop Styleguide]]
 * [[Qubes Journalist Workstation]]
