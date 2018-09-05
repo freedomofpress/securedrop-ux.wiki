@@ -3,6 +3,7 @@
 
 ## Attending
 @ninavizz
+@redshiftzero
 
 ## Place
 
