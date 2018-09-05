@@ -1,15 +1,19 @@
+## Time
 16:00-16:30 UTC
-Attending
+
+## Attending
 @ninavizz
 
-Place
+## Place
 
 https://meet.jit.si/QuickWizardsDanceHigh
-Agenda
 
-Please add things you'd like to discuss, to the below agenda -
+# Agenda
+Please list below things you'd like to discuss
+- UX Research synthesis update from Nina
+- 
+-
+-
+-
 
-    1
-    2
-    3
-    n
+# Notes
