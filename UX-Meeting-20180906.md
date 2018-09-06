@@ -20,3 +20,11 @@ Please list below things you'd like to discuss
 *
 
 # Notes
+* Nina, Saptak, Jen in attendance
+* Nina presented/reviewed Spreadsheet
+  * Compilation of structured data-points from 14 transcripts
+  * Note that most interviews did follow a consistent structure, but that many also veered-off into probing unique curiosities that arose with each participant (which almost always happens), and that spreadsheet did not summarize any of those points—unless more than 1 participant touched on something.
+* Nina presented/reviewed Report
+  * Jen suggested presenting at a Code Review meeting, once Report is finalized & tight. Nina excitedly agreed.
+  * Jen question: Logging spreadsheets, what's that about? Made comment in GDoc. Nina explained; noted idea to be included in a wireframe iteration at some point. Mutual agreement that it could be a nifty post-Alpha feature to consider. 
+  * Jen question: Bit with multi-Diceware name conversation merging. Made comment in GDoc. Nina explained; noted idea's inclusion in recent wireframe seketches as Conversation Merge feature. Likewise mutual agreement, potentially nifty post-Alpha feature.
