@@ -1,35 +1,40 @@
-Welcome to the SecureDrop User Experience wiki. This is a place for the SecureDrop UX team (an open community effort) to collaborate.
+Welcome to the SecureDrop User Experience wiki! This wiki is a place for active or interested contributors to SecureDrop's UX efforts to collaborate, as well as a resource for other SecureDrop contributors to learn more about the human needs SecureDrop has been (and is actively being) shaped to serve. 
+
+Open, community-based software projects developing tools for humans real needs, need user-centered research and design. All humans are works in progress, and this project is no different. Compelled to contribute? Read-on, and please do! 
 
 '''''Please never post information about specific SecureDrop users to this public wiki.'''''
 
 = Discussions =
 
-Discussions take place in the [https://forum.securedrop.club/c/ux SecureDrop forums] and, more broadly, in the [https://discourse.opensourcedesign.net/ Open Source Design forums].
+Online discussions take place in the [https://forum.securedrop.club/c/ux SecureDrop forums]. Many SecureDrop contributors are also active in the [https://discourse.opensourcedesign.net/ Open Source Design forums]. 
 
 == UX Meetings ==
 Public meetings are scheduled weekly. You don’t need to be a member of the UX team to participate.
-
 * Time: [https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15 16:00-16:30 UTC (9 AM PDT)] every Thursday
 * Place: https://meet.jit.si/QuickWizardsDanceHigh
 * [[Meetings|Meeting agenda (top of page) & archive of past meetings ]] 
 
 = User Research =
-We welcome one and all to contribute in helping us learn more about how SecureDrop is used. Our efforts include user interviews, usability testing of rough prototypes, usability testing of existing builds, and card-sort exercises. We hope to expand this repertoire, and should you have thoughts on how—please come to a meeting and introduce yourself!
-The [[PUBLIC-SecureDrop-User-Research|User Research]] page contains a host of resources, including:
-* [[User-Research-Guidelines|User Research Guidelines]]
-* [[User-Research-Confidentiality-Agreement|Research Confidentiality Agreement]]
-* [[Research recruitment email template|Research recruitment email template]]
-* [[Research-recruitment-message-template|Research recruitment message template]]
-* [[Internet Freedom Festival 2018|Research at Internet Freedom Festival 2018]]
-** [[iff-interview-affinity-mapping|IFF Interview affinity mapping workshop (Part 1)]]
+As a project brought to life by a community of generous volunteers, publicly available evidence of user needs to guide decision-making in all areas of the product, is vital. 
 
-== Current & recent research projects ==
+We welcome one and all to contribute in helping us learn more about the needs of journalists, whistle-blowers, IT folks managing or installing SecureDrop instances, and how SecureDrop impacts the work of each. Our work includes user interviews, usability testing of rough prototypes, usability testing of existing builds. Thoughts on how to expand, improve, or contribute to our work? Please come to a meeting, introduce yourself, and share away!
+
+The SecureDrop [[PUBLIC-SecureDrop-User-Research|User Research]] page contains:
+* Newsroom profiles and journey maps documenting SecureDrop workflows
+* Personas of Source and Journalist users ''In progress and in need of work''
+* Findings and support materials from past studies
+* Pages for current research projects
+* Our running "Things we want to learn about" list
+* SecureDrop user research toolkit
+
+== Recent research projects ==
+* [[Newsroom & Journalist needs discovery]]
+* [[Journalist-interactions-with-the-journalist-interface|Feedback on early concepts for the Qubes Journalist Workstation]]
 * [[Internet Freedom Festival 2018|Research at Internet Freedom Festival 2018]]
 * [[tails-ws-gui-updater|Tails SecureDrop GUI updater]]
-* [[Journalist-interactions-with-the-journalist-interface|Journalist interactions with the journalist interface]]
 
 
 = Design projects =
-Design on the SecureDrop web interface and the Journalist experience, is ongoing. We encourage new folks interested in contributing to this work, to join one of our weekly calls and to browse the [https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3AUX SecureDrop Issues flagged as UX]. Below are pages for specific efforts happening, outside the usual ongoing work:
+Design on today's SecureDrop ''Source'' web interface the ''Journalist'' web interface, are ongoing. We encourage new folks interested in contributing to this work to browse the [https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3AUX SecureDrop Issues flagged as UX], and to join one of our weekly calls. Below are pages for specific efforts happening, outside the usual ongoing work:
 * [[SecureDrop Styleguide]]
 * [[Qubes Journalist Workstation]]
