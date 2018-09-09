@@ -1,0 +1,29 @@
+'''Problem:''' Current web Journalist experience is cumbersome. The Rube Goldberg-esque experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks additionally burdens users with TAILS usability issues, which have proven to not be trivial. Time-on-task for each new check of SD by journalists is so intense, that smaller newsrooms are also burdened with the inability to frequently-enough communicate with Sources to retain Source engagement.
+
+'''Solution:''' A unified GUI experience for Journalist users that relieves today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow today's encryption/decryption methods require. 
+
+The Qubes OS provides the technical architecture that will make much of this possible. Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of more common email and messaging clients. Pain-points and opportunity areas we'll be addressing in design/planning solutions, have been outlined in the [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM Findings Report] compiled from 2018's Journalist Discovery interviews. 
+
+Additional problem/solution inputs are from:
+* [https://github.com/freedomofpress/securedrop-workstation/issues/89 GitHub Issue discussion] re: Qubes GUI opportunities
+
+==13 Sept: Research & Design Review==
+'''Scheduled. Will post materials here, before review.'''
+
+==06 Sept: Wireframes Review==
+Nina presented [https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOfQg this PDF] and reviewed in person with Eric. 
+'''Assumptions:'''
+* Wireframes outline ideas for envisioned functional experience; not yet broken-out by release feasibility (so yes, assuming a few things shown are not MVP priority).
+* Decryption/Encryption specifics and launch flow, unknown at time of drafting.
+* Inclusion of '''taggging''' functionality in today or the future, unknown (was in discussion when I was last involved in the project in 2017).
+
+'''Feedback Notes:'''
+* ''Triage'' a nice idea, but likely a cognitive burden for 90% of newsroom customers who don't have the volume to merit its value.
+* ''Trash'' flow interesting, possible solution to issues already in discussion re: cold storage.
+* Read/Unread bolding paradigm potentially confusing if applied to full team vs individual user
+* Timestamp only on latest correspondence, as security measure
+* 
+<div class="toccolours mw-collapsible mw-collapsed">
+Detailed notes from review in this box
+<div class="mw-collapsible-content">Yet to do...{{Lorem}}</div>
+</div>
