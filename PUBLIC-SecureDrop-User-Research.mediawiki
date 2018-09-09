@@ -1,8 +1,24 @@
 = Recent research projects =
+* 'Qubes Journalist Workstation: Early Concepts'
+In August 2018, Bernard and Erik collaborated to seek feedback from Journalists on a rough-prototype and a high-fidelity mockup to validate the new direction sought for an all-new Journalist workstation.
+**[[qubesclientresearch|Proposed user research plan for Qubes SD client design]] 
+**[[qubesclientresearch-interview-protocol|interview protocol]]
+**Findings Report (tbd)
+
+* 'User Needs Interviews: Journalists'
+Throughout early 2018, a number of interviews were crowdsourced with journalists volunteer researchers were able to connect with. Many of these happened at the Internet Freedom Festival, some happened over the phone, and others happened in person with Journalists in a variety of locations.
+** Compiled Data
+** Findings Report (in-progress, est. completion 13 Sept)
+
+* 'Journalist & Newsroom Interviews re: SecureDrop Workflows'
+In July 2018 Bernard conducted interviews with journalists at 3 newsrooms to learn more about their existing workflows, and current experiences using SecureDrop.
+** Newsroom Workflow Maps (in-progress, link tbd; est. completion 13 Sept)
+** Findings Report (in-progress, link tbd; est. completion 13 Sept)
+
+* 'Team Affinity Mapping Exercise'
+Following the Journalist interviews at IFF, a remote affinity mapping exercise was conducted among participating researchers. The goal of this exercise was to test this synthesis method for collecting actionable research results, and to get everyone together to discuss how the crowdsourced research endeavor went.
+** [[iff-interview-affinity-mapping|Affinity mapping workshop results]]
 * [[tails-ws-gui-updater|Tails SecureDrop GUI updater]]
-* [[iff-interview-affinity-mapping|IFF Interview affinity mapping workshop (Part 1)]]
-* [[Journalist-interactions-with-the-journalist-interface|Journalist interactions with the journalist interface (web)]]
-* [[qubesclientresearch|Proposed user research plan for Qubes SD client design]] and [[qubesclientresearch-interview-protocol|interview protocol]]
 
 = Research guidelines and participant recruitment =
 * [[User-Research-Guidelines|User Research Guidelines]]
