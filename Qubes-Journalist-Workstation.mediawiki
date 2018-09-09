@@ -3,8 +3,8 @@ The cumbersome experience is confusing and time-involved. Dependence on the TAIL
 
 Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to cause source disengagement; time-on-task for journalists within all news orgs, should also be improved.
 
-===Solution: Unified GUI experience for Journalists, to 1) eliminate today's dependence on multiple software and hardware interactions, and 2) provide Journalists a more natural experience for browsing decrypted correspondence.=== 
-Qubes' VM provisioning will relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. 
+===Solution: Unified client-based GUI experience for Journalists===
+...to 1) eliminate today's dependence on multiple software and hardware interactions, and 2) provide Journalists a more natural experience for browsing decrypted correspondence. VM provisioning available in the Qubes OS can relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. 
 
 Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. 
 
