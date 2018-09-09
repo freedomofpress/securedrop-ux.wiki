@@ -1,14 +1,14 @@
 ===Problem: Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch.===
-The cumbersome experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks additionally burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from '''''all''''' users, for provided security benefits. 
+The cumbersome experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from '''''all''''' users, for provided security benefits. 
 
-Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to cause source disengagement, because time-involved checks cannot be done frequently enough abreast other priorities.
+Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to cause source disengagement; time-on-task for journalists within all news orgs, should also be improved.
 
-===Solution: Unified GUI experience for Journalists, to 1) Eliminate today's dependence on multiple software and hardware interactions, and 2) Provide Journalists a more natural experience for browsing decrypted correspondence.===
-Qubes' VM provisioning will relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. 
+===Solution: Unified GUI experience for Journalists, to 1) eliminate today's dependence on multiple software and hardware interactions, and 2) provide Journalists a more natural experience for browsing decrypted correspondence.=== Qubes' VM provisioning will relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. 
 
 Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. 
 
-Pain-points and opportunity areas we'll be addressing in design/planning solutions, have been outlined in the [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM Findings Report] compiled from 2018's Journalist Discovery interviews. 
+===Solution Inputs===
+Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in the [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM findings report] from ''2018's Journalist Discovery interviews'', the findings report (link tbd) and workflow diagrams (link tbd) from ''2018's Newsroom Discovery interviews'', and loose findings (link tbd) from ''August 2018's Preliminary Journalist Workstation usability study''.
 
 Additional problem/solution inputs are from:
 * [https://github.com/freedomofpress/securedrop-workstation/issues/89 GitHub Issue discussion] re: Qubes GUI opportunities
