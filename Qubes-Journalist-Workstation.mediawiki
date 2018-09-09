@@ -1,8 +1,8 @@
-===Problem: Current web Journalist experience is cumbersome. The Rube Goldberg-esque experience is confusing and time-involved.===
-Dependence on the TAILS OS for USB sticks additionally burdens users with TAILS usability issues, which have proven to not be trivial. Time-on-task for each new check of SD by journalists is so intense, that smaller newsrooms are also burdened with the inability to frequently-enough communicate with Sources to retain Source engagement.
+===Problem: Current web-based Journalist experience is a Rube Goldberg adventure.===
+The cumbersome experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks additionally burdens users with TAILS usability issues, which have proven to not be trivial. Time-on-task for each new check of SD by journalists is so intense, that smaller newsrooms are also burdened with the inability to frequently-enough communicate with Sources to retain Source engagement.
 
-===Solution: A unified GUI experience for Journalist users, that via the QubesOS will eliminate today's dependence on multiple hardware interactions without compromise of security protections.==
-Qubes' VM provisioning will relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. Pain-points and opportunity areas we'll be addressing in design/planning solutions, have been outlined in the [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM Findings Report] compiled from 2018's Journalist Discovery interviews.=== 
+===Solution: A unified GUI experience for Journalist users that will eliminate today's dependence on multiple hardware interactions and utilize more natural interaction patterns.===
+Qubes' VM provisioning will relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. Pain-points and opportunity areas we'll be addressing in design/planning solutions, have been outlined in the [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM Findings Report] compiled from 2018's Journalist Discovery interviews. 
 
 Additional problem/solution inputs are from:
 * [https://github.com/freedomofpress/securedrop-workstation/issues/89 GitHub Issue discussion] re: Qubes GUI opportunities
@@ -22,8 +22,3 @@ Nina presented [https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOf
 * ''Trash'' flow interesting, possible solution to issues already in discussion re: cold storage.
 * Read/Unread bolding paradigm potentially confusing if applied to full team vs individual user
 * Timestamp only on latest correspondence, as security measure
-* 
-<div class="toccolours mw-collapsible mw-collapsed">
-Detailed notes from review, in this box
-<div class="mw-collapsible-content">Yet to do...</div>
-</div>
