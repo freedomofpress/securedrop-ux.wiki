@@ -25,6 +25,7 @@ Additional inputs are from:
 Nina presented [https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOfQg this PDF] and reviewed in person with Eric. 
 
 '''Assumptions:'''
+* Icons all rough/PoC only; no visual-design (typography, color, iconography) reflected in wireframes.
 * Wireframes outline ideas for envisioned functional experience; not yet broken-out by release feasibility (so yes, assuming a few things shown are not MVP priority).
 * Decryption/Encryption specifics and launch flow, unknown at time of drafting.
 * Inclusion of ''taggging'' functionality in today or the future, unknown (was in discussion when I was last involved in the project in 2017).
