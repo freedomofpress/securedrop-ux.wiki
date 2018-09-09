@@ -1,10 +1,8 @@
 = Recent research projects =
 * [[tails-ws-gui-updater|Tails SecureDrop GUI updater]]
 * [[iff-interview-affinity-mapping|IFF Interview affinity mapping workshop (Part 1)]]
-* [[Journalist-interactions-with-the-journalist-interface|Journalist interactions with the journalist interface]]
-* [[User-research-evidence-in-feature-requests|User research evidence in feature requests]]
+* [[Journalist-interactions-with-the-journalist-interface|Journalist interactions with the journalist interface (web)]]
 * [[qubesclientresearch|Proposed user research plan for Qubes SD client design]] and [[qubesclientresearch-interview-protocol|interview protocol]]
-* [https://forum.securedrop.club/t/enough-usability-test/833 Enough usability test discussion]
 
 = Research guidelines and participant recruitment =
 * [[User-Research-Guidelines|User Research Guidelines]]
@@ -25,3 +23,4 @@
 * [https://www.nngroup.com/articles/ux-without-user-research/ User Experience without user research is not User Experience]
 * [[Useful Software Tools & Hardware|Software tools for user centered design]]
 * [https://securedrop.org/directory/ Organizations that have SecureDrop instances ]
+* [[User-research-evidence-in-feature-requests|Loic: User research evidence in feature requests]]
