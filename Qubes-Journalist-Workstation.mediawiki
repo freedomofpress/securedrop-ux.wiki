@@ -17,7 +17,8 @@ Nina presented [https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOf
 * Decryption/Encryption specifics and launch flow, unknown at time of drafting.
 * Inclusion of ''taggging'' functionality in today or the future, unknown (was in discussion when I was last involved in the project in 2017).
 
-'''Feedback Notes:'''
+'''Feedback Highlights:'''
+Full notes from review, tbd [here].
 * ''Triage'' a nice idea, but likely a cognitive burden for 90% of newsroom customers who don't have the volume to merit its value.
 * ''Trash'' flow interesting, possible solution to issues already in discussion re: cold storage.
 * Read/Unread bolding paradigm potentially confusing if applied to full team vs individual user
