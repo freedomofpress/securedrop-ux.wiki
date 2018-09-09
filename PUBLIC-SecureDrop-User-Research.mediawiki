@@ -1,5 +1,5 @@
 = Recent research projects =
-''Qubes Journalist Workstation: Early Concepts''
+=====Qubes Journalist Workstation: Early Concepts=====
 In August 2018, Bernard and Erik collaborated to seek feedback from Journalists on a rough-prototype and a high-fidelity mockup to validate the new direction sought for an all-new Journalist workstation.
 *[[qubesclientresearch|Proposed user research plan for Qubes SD client design]] 
 *[[qubesclientresearch-interview-protocol|interview protocol]]
