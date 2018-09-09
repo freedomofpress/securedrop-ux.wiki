@@ -4,7 +4,7 @@ Multi-touchpoint experience is confusing and time-involved. Dependence on the TA
 Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to cause source disengagement; time-on-task for journalists within all news orgs, should also be improved.
 
 ===Solution: Unified client-based GUI experience for Journalists===
-...to 1) eliminate today's dependence on multiple software and hardware interactions, and 2) provide Journalists a more natural experience for browsing decrypted correspondence. VM provisioning available in the Qubes OS can relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. 
+...to 1) eliminate today's dependence on multiple hardware touchpoints and software context-shifts for simple task completion, and 2) to provide Journalists a more natural experience for browsing/reading correspondence abreast encryption/decryption needs. VM provisioning available in the Qubes OS can relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. 
 
 Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. 
 
