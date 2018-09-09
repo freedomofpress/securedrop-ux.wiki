@@ -1,17 +1,17 @@
-= Research guidelines and participant recruitment =
-* [[User-Research-Guidelines|User Research Guidelines]]
-* [[User-Research-Confidentiality-Agreement|Research Confidentiality Agreement]]
-* [[Research recruitment email template|Research recruitment email template]]
-* [[Research-recruitment-message-template|Research recruitment message template]]
-* [[Internet Freedom Festival 2018|Research at Internet Freedom Festival 2018]]
-
-= Current research projects =
+= Recent research projects =
 * [[tails-ws-gui-updater|Tails SecureDrop GUI updater]]
 * [[iff-interview-affinity-mapping|IFF Interview affinity mapping workshop (Part 1)]]
 * [[Journalist-interactions-with-the-journalist-interface|Journalist interactions with the journalist interface]]
 * [[User-research-evidence-in-feature-requests|User research evidence in feature requests]]
 * [[qubesclientresearch|Proposed user research plan for Qubes SD client design]] and [[qubesclientresearch-interview-protocol|interview protocol]]
 * [https://forum.securedrop.club/t/enough-usability-test/833 Enough usability test discussion]
+
+= Research guidelines and participant recruitment =
+* [[User-Research-Guidelines|User Research Guidelines]]
+* [[User-Research-Confidentiality-Agreement|Research Confidentiality Agreement]]
+* [[Research recruitment email template|Research recruitment email template]]
+* [[Research-recruitment-message-template|Research recruitment message template]]
+* [[Internet Freedom Festival 2018|Research at Internet Freedom Festival 2018]]
 
 = Useful articles and links =
 * [https://www.nngroup.com/articles/how-many-test-users/ How many users to include in a study?]
