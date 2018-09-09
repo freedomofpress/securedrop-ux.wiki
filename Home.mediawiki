@@ -1,6 +1,6 @@
-Welcome to the SecureDrop User Experience wiki! This wiki is a place for active or interested contributors to SecureDrop's UX efforts to collaborate, as well as a resource for other SecureDrop contributors to learn more about the human needs SecureDrop has been (and is actively being) shaped to serve. 
+Welcome to the SecureDrop User Experience wiki! This wiki is a place for active or interested contributors to SecureDrop's UX efforts to collaborate, as well as a resource for '''''all''''' contributors to learn more about the human needs SecureDrop has been (and is actively being) shaped to serve. 
 
-Open, community-based software projects developing tools for humans real needs, need user-centered research and design. All humans are works in progress, and this project is no different. Compelled to contribute? Read-on, and please do! 
+Open, community-based software projects developing tools for humans real needs, need user-centered research and design. Compelled to contribute? Read-on, and please do! 
 
 '''''Please never post information about specific SecureDrop users to this public wiki.'''''
 
