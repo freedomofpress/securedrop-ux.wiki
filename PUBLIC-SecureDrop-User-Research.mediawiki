@@ -1,9 +1,9 @@
 = Recent research projects =
 ====Qubes Journalist Workstation: Early Concepts====
 In August 2018, Bernard and Erik collaborated to seek feedback from Journalists on a rough-prototype and a high-fidelity mockup to validate the new direction sought for an all-new Journalist workstation.
-* [[qubesclientresearch|Proposed user research plan for Qubes SD client design]] 
-* [[qubesclientresearch-interview-protocol|interview protocol]]
-* Findings Report (tbd)
+* [[qubesclientresearch|Early user research plan for Qubes SD client design]] 
+* [https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563 Actual user research plan/synthesis]
+* Findings Report (maybe)
 
 ====User Needs Interviews: Journalists====
 Throughout early 2018, a number of interviews were crowdsourced with journalists volunteer researchers were able to connect with. [[Internet Freedom Festival 2018|Many of these]] happened at the Internet Freedom Festival, some happened over the phone, and others happened in person with Journalists in a variety of locations.
