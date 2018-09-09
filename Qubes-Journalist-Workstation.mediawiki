@@ -24,4 +24,4 @@ Full notes from review, tbd [[here]].
 * ''Trash'' flow interesting, possible solution to issues already in discussion re: cold storage.
 * Read/Unread bolding paradigm potentially confusing if applied to full team vs individual user
 * Timestamp only on latest correspondence, as security measure
-* Qubes having been introduced to Nina, now, will include that in next iteration.
+* Things needing consideration: server-sync, offline/online viewing, initial Qubes decryption flow.
