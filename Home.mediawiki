@@ -27,14 +27,11 @@ The SecureDrop [[PUBLIC-SecureDrop-User-Research|User Research]] page contains:
 * Our running "Things we want to learn about" list
 * SecureDrop user research toolkit
 
-== Recent research projects ==
-* [[Newsroom & Journalist needs discovery]]
-* [[Journalist-interactions-with-the-journalist-interface|Feedback on early concepts for the Qubes Journalist Workstation]]
-* [[Internet Freedom Festival 2018|Research at Internet Freedom Festival 2018]]
-* [[tails-ws-gui-updater|Tails SecureDrop GUI updater]]
-
-
 = Design projects =
 Design on today's SecureDrop ''Source'' web interface the ''Journalist'' web interface, are ongoing. We encourage new folks interested in contributing to this work to browse the [https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3AUX SecureDrop Issues flagged as UX], and to join one of our weekly calls. Below are pages for specific efforts happening, outside the usual ongoing work:
 * [[SecureDrop Styleguide]]
 * [[Qubes Journalist Workstation]]
+
+= Etc =
+Below is a smattering of other pages that discuss combined design/research efforts from the past
+* [[Journalist-interactions-with-the-journalist-interface|Journalist Interface (web) History]]
