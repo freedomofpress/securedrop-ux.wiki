@@ -11,8 +11,8 @@ Through Qubes users will also be able to view a fully decrypted "InBox," further
 ===Solution Inputs===
 Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
 * The [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM findings report] from '''2018's Journalist Discovery interviews'''
-* The [http://# findings report] and [http://# workflow diagrams] from '''2018's Newsroom Discovery interviews'''
-* [http://# Loose findings] from '''August 2018's Preliminary Journalist Workstation usability study'''.
+* The [[findings report]] and [[workflow diagrams]] from '''2018's Newsroom Discovery interviews'''
+* [[Loose findings]] from '''August 2018's Preliminary Journalist Workstation usability study'''.
 
 Additional inputs are from:
 * [https://github.com/freedomofpress/securedrop-workstation/issues/89 GitHub Issue discussion] re: Qubes GUI opportunities
