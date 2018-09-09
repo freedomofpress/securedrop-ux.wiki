@@ -10,13 +10,11 @@ Throughout early 2018, a number of interviews were crowdsourced with journalists
 * [https://docs.google.com/spreadsheets/d/15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y/edit?usp=sharing Compiled Data]
 * [https://docs.google.com/document/d/1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM/edit?usp=sharing Findings Report] (in-progress, est. completion 13 Sept)
 
-——
 ====Journalist & Newsroom Interviews re: SecureDrop Workflows====
 In July 2018 Bernard conducted interviews with journalists at 3 newsrooms to learn more about their existing workflows, and current experiences using SecureDrop.
 * Newsroom Workflow Maps (in-progress, link tbd; est. completion 13 Sept)
 * Findings Report (in-progress, link tbd; est. completion 13 Sept)
 
-——
 ====Team Affinity Mapping Exercise====
 Following the Journalist interviews at IFF, a remote affinity mapping exercise was conducted among participating researchers. The goal of this exercise was to test this synthesis method for collecting actionable research results, and to get everyone together to discuss how the crowdsourced research endeavor went.
 * [[iff-interview-affinity-mapping|Affinity mapping workshop results]]
