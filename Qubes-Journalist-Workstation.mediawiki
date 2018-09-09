@@ -1,5 +1,5 @@
 ===Problem: Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch.===
-The cumbersome experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from '''''all''''' users, for provided security benefits. 
+Multi-touchpoint experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from '''''all''''' users for best-in-breed security benefits. 
 
 Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to cause source disengagement; time-on-task for journalists within all news orgs, should also be improved.
 
