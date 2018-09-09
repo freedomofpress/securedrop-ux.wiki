@@ -1,18 +1,19 @@
-==Problem: Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch.==
+===Problem: Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch.===
 The cumbersome experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks additionally burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from '''''all''''' users, for provided security benefits. Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to cause source disengagement, because time-involved checks cannot be done frequently enough abreast other priorities.
 
-==Solution: Unified GUI experience for Journalists, to 1) Eliminate today's dependence on multiple software and hardware interactions, and 2) Provide Journalists a more natural experience for browsing decrypted correspondence.==
+===Solution: Unified GUI experience for Journalists, to 1) Eliminate today's dependence on multiple software and hardware interactions, and 2) Provide Journalists a more natural experience for browsing decrypted correspondence.===
 Qubes' VM provisioning will relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. Pain-points and opportunity areas we'll be addressing in design/planning solutions, have been outlined in the [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM Findings Report] compiled from 2018's Journalist Discovery interviews. 
 
 Additional problem/solution inputs are from:
 * [https://github.com/freedomofpress/securedrop-workstation/issues/89 GitHub Issue discussion] re: Qubes GUI opportunities
 ----
 
-===13 Sept: Research & Design Review===
+====13 Sept: Research & Design Review====
 ''Scheduled. Will post materials here, before review.''
 
-===06 Sept: Wireframes Review===
+====06 Sept: Wireframes Review====
 Nina presented [https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOfQg this PDF] and reviewed in person with Eric. 
+
 '''Assumptions:'''
 * Wireframes outline ideas for envisioned functional experience; not yet broken-out by release feasibility (so yes, assuming a few things shown are not MVP priority).
 * Decryption/Encryption specifics and launch flow, unknown at time of drafting.
