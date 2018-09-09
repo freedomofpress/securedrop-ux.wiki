@@ -9,9 +9,12 @@ Qubes' VM provisioning will relive today's discombobulation caused from multiple
 Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. 
 
 ===Solution Inputs===
-Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in the [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM findings report] from '''2018's Journalist Discovery interviews''', the [http://# findings report] and [http://# workflow diagrams] from '''2018's Newsroom Discovery interviews''', and [http://# loose findings] from '''August 2018's Preliminary Journalist Workstation usability study'''.
+Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
+* The [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM findings report] from '''2018's Journalist Discovery interviews'''
+* The [http://# findings report] and [http://# workflow diagrams] from '''2018's Newsroom Discovery interviews'''
+* [http://# Loose findings] from '''August 2018's Preliminary Journalist Workstation usability study'''.
 
-Additional problem/solution inputs are from:
+Additional inputs are from:
 * [https://github.com/freedomofpress/securedrop-workstation/issues/89 GitHub Issue discussion] re: Qubes GUI opportunities
 ----
 
