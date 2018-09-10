@@ -4,8 +4,16 @@ This is a punchlist to track things we'd like to learn about in future user stud
 ==Sources (general)==
 —tbd—
 
-==Journalists (general)==
-* Quant study of all SD users, to survey for: 
+==Newsroom people (general)==
+* Feedback form to learn about new customers...
+** How did installation go?
+** Who's an admin, and what's their background?
+** What are expectations of using the SD product?
+*** Frequency to check/receive leads
+*** Source engagement
+** What are domain areas of newsroom interest (from standard whistleblower domains)?
+
+* Quantitative study of all Journalist SD users, to survey for: 
 ** Base demographic data (age, location, education, career tenure)
 ** Standard daily toolset (analog/digital)
 ** Toolset for secure document sharing or communication 
@@ -15,7 +23,8 @@ This is a punchlist to track things we'd like to learn about in future user stud
 ** Base knowledge of InfoSec things (What's GPG, what's TOR, etc.)
 
 ==Journalist Workstation UI particulars==
-* Things to include in future Qual studies
+* Really need to do base Quantitative study to get a better sense of who our users are. 
+* Things to include in future Qualitative studies
 ** What are user expectations when selecting "Export"? Does the user expect a file will be automatically deleted, or just made into a portable format while also left on the server?
 ** Read/Not-Read bolding and other paradigms potentially used in the JW UI
 ** Delete flow
