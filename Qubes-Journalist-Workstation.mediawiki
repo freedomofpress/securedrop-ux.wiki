@@ -15,6 +15,7 @@ Evidence-based pain-points and user centered opportunity areas to address in sol
 * [[Loose findings]] from '''August 2018's Preliminary Journalist Workstation usability study'''.
 
 Additional inputs are from:
+* Erik/Jen's preliminary [https://drive.google.com/open?id=1DQEQp-0e6zN-pCPa0qqY-MGtmpc2SN5mzUsR4nEkpCQ User Stories spreadsheet]
 * [https://github.com/freedomofpress/securedrop-workstation/issues/89 GitHub Issue discussion] re: Qubes GUI opportunities
 ----
 
