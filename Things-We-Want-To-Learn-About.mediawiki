@@ -25,6 +25,7 @@ This is a punchlist to track things we'd like to learn about in future user stud
 ==Journalist Workstation UI particulars==
 * Really need to do base Quantitative study to get a better sense of who our users are. 
 * Things to include in future Qualitative studies
+** General measure of comfort with Qubes OS
 ** What are user expectations when selecting "Export"? Does the user expect a file will be automatically deleted, or just made into a portable format while also left on the server?
 ** Read/Not-Read bolding and other paradigms potentially used in the JW UI
 ** Delete flow
