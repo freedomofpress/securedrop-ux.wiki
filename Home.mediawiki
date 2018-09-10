@@ -15,15 +15,17 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 * [[Meetings|Meeting agenda (top of page) & archive of past meetings ]] 
 
 = User Research =
-As a project brought to life by a community of generous volunteers, publicly available evidence of user needs is vital to guide decision-making in all areas of the product. 
+As a project brought to life by a community of generous volunteers, publicly available and easy to consume evidence of user needs as uncovered through human-centered research, is vital. 
 
 We welcome one and all to contribute in helping us learn more about the needs of journalists, whistle-blowers, IT folks managing or installing SecureDrop instances, and how SecureDrop impacts the work of each. 
 
 The SecureDrop [[PUBLIC-SecureDrop-User-Research|User Research]] page includles:
-* Newsroom profiles and journey maps documenting SecureDrop workflows
-* In-progress ''Source'' and ''Journalist'' persona things
-* Findings and support materials from past studies
+* Newsroom profiles and journey maps documenting SecureDrop workflows (yet to link)
+* In-progress ''Source'' and ''Journalist'' persona things (yet to link)
 * Pages for current research projects
+* Findings and support materials from past studies
+** ''Findings'' outputs prioritize brevity and actionability to encourage knowledgesharing.
+** Any whitepapers that may result from SD product research will be clearly differentiated.
 * Our running "Things we want to learn about" list
 * SecureDrop user research toolkit
 
