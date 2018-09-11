@@ -3,10 +3,12 @@ Multi-touchpoint experience is confusing and time-involved. Dependence on the TA
 
 Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to cause source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive.
 
-===Solution: Unified client-based GUI experience for Journalists===
-...to 1) eliminate today's dependence on multiple hardware touchpoints and software context-shifts for simple task completion, and 2) to provide Journalists a more natural experience for browsing/reading correspondence abreast encryption/decryption needs. VM provisioning available in the Qubes OS can relive today's discombobulation caused from multiple boot & storage USB sticks, 2-3 separate laptops, and the break in a user's task-flow that today's encryption/decryption methods require. 
+===Solution: Unified client-based GUI experience in Qubes OS, as alternative resource for Journalists===
+...to 1) eliminate today's dependence on multiple hardware touchpoints and software context-shifts for simple task completion, and 2) to provide Journalists a more natural experience for browsing/reading correspondence abreast encryption/decryption needs.  
 
-Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. 
+Solution dependent on Qubes OS that overcomes today's hardware/software security requirements with multiple VMs on one laptop. Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. 
+
+Today's web UI will continue to exist, through at least the end of 2019.
 
 ===Solution Inputs===
 Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
