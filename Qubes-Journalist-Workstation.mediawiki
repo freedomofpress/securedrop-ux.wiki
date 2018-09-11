@@ -27,7 +27,7 @@ Additional inputs are from:
 * Interactive wireframes ''tbd''
 
 ==06 Sept: Wireframes Review==
-Nina presented [https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOfQg this PDF] and reviewed in person with Eric. 
+Nina presented [https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOfQg this PDF] and reviewed in person with Erik. 
 
 '''Assumptions:'''
 * Icons all rough/PoC only; no visual-design (typography, color, iconography) reflected in wireframes.
