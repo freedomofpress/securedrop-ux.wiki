@@ -40,3 +40,4 @@ Full notes from review, tbd [[here]].
 * Read/Unread bolding paradigm potentially confusing if applied to full team vs individual user
 * Timestamp only on latest correspondence, as security measure
 * Things needing consideration: server-sync, offline/online viewing, initial Qubes decryption flow.
+* Erik shares hypothesis that today's spreadsheet logs a likely process hack to assist journalists track who communicated about what, given inability to see anything from Sources today via decryption/encryption flows; interested to probe on in further research.
