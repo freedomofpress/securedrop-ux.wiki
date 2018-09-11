@@ -29,7 +29,6 @@ Additional inputs are from:
 ==11 Sept: Qubes Workflow Review==
 Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's intro to Qubes and the Alpha vision.
 * Qubes/Client [https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z Workflow Diagram]
-* Interactive wireframes ''tbd''
 '''Feedback Highlights:'''
 * Co-branding = nope; Source interface only, contextually relevant there
 * Discussion re: user password management. To avoid "Post-It On Monitor" user hacks to poor usability w/ stringent security mandates, I'd like to recommend a password manager and 1-2 analog alternatives (and why they're recommended) as part of the install and/or training documentation.
