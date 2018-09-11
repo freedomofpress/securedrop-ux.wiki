@@ -20,9 +20,9 @@ Additional inputs are from:
 ----
 
 ==13 Sept: Research & Design Review==
-Qubes/Client [https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z Workflow Diagram]
-Interactive wireframes ''tbd''
-''Scheduled. Will post materials here, before review.''
+''Scheduled. Will post updated materials here, before review.''
+* Qubes/Client [https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z Workflow Diagram]
+* Interactive wireframes ''tbd''
 
 ==06 Sept: Wireframes Review==
 Nina presented [https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOfQg this PDF] and reviewed in person with Eric. 
