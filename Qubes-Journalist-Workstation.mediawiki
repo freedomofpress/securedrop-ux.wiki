@@ -22,9 +22,8 @@ Additional inputs are from:
 ----
 
 ==13 Sept: Research & Design Review==
-''Scheduled. Will post updated materials here, before review.''
-* UPDATED Qubes/Client workflow diagram ''tbd''
-* Interactive wireframes ''tbd''
+* Research = Evidence: [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM Findings Report] and [https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y Data Synthesis]
+* [https://invis.io/27O1AEPXTGA Interactive wireframes] 
 
 ==11 Sept: Qubes Workflow Review==
 Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's intro to Qubes and the Alpha vision.
