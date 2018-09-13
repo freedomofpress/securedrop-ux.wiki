@@ -28,6 +28,7 @@ Additional inputs are from:
 * [https://invis.io/27O1AEPXTGA Interactive wireframes] 
 
 ==11 Sept: Qubes Workflow Review==
+''NOTE: Yet to update the below w/ Erik's postmortem feedback after consulting with Jen''
 Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's intro to Qubes and the Alpha vision.
 * Qubes/Client [https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z Workflow Diagram]
 '''Feedback Highlights:'''
