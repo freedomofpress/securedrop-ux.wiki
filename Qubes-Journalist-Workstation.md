@@ -28,9 +28,9 @@ Team generated docs to track feature prioritization and general discussion/ideat
 * Research = Evidence = Informed Decisions. Quick-read findings = come one, come all! :)
   * [Findings Report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM)  
   * [Data Synthesis](https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y)
-* [Interactive wireframes](https://invis.io/27O1AEPXTGA Interactive wireframes) 
+* [Interactive wireframes](https://invis.io/27O1AEPXTGA) 
 
-<span style="background-color:#EEEEEE; left-padding:10px;">
+<span style="background-color:#ffffcc">
 <details> 
 <summary>Feedback Notes</summary>
 tbd
