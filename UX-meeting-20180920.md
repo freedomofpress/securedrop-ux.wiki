@@ -4,7 +4,7 @@
 
 ## Attending
 
-Nina, you?
+@ninavizz
 
 ## Place
 
@@ -12,7 +12,7 @@ https://meet.jit.si/QuickWizardsDanceHigh
 
 # Agenda
 
-What should we discuss? -
+What should we discuss? 
 - 1
 - 2
 - 3
