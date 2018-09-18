@@ -36,29 +36,22 @@ Team generated docs to track feature prioritization and general discussion/ideat
 > <summary>Feedback Notes</summary>
 > **Team Preso**
 > <ul>
-
 > <li>Qubes OS change proposals <ul>
-
 >  <li>Grub menu—Erik clarifies it should only take 4 seconds to boot. 
 >  <li>Nina requests all things not branded "Qubes" to be hidden—and if not, to be presented in a more expected fashion to users (so visually, less afterhought-y)
 >  <li>Ideally, if Grub to exist on user machine, should be hidden (users will not understand what Grub is, even if it takes only 4seconds)
 >  <li>Erik: We can propose, unlikely Qubes team will implement most
 > <li>PIN & Password things <ul>
-
 >  <li>Kill PIN, doesn't seem to offer much value  <ul>
-
 >   <li>Nina: Put-in, to at least include in a use log who's been viewing the SD offline
 >   <li>Erik: Users could at least enter their username, there? Yet Another PIN feels excessive (Jen agrees on the latter).
 >   <li>Erik adds that any user who loggs into this machine at this point, has full administrative access (NA: really?!)
 >   <li>N&E to take offline
 > <li>Read/Unread <ul>
-
 >  <li>Erik asks about vertical bar "intended to be a counter?"  <ul>
-
 >   <li>Counter could be whom *exactly* has viewed this
 >   <li>Erik: seeing whom specifically has read something, could offer legit more value than fuzzy-logic of bar brightness? Re: "Seen By" pattern such as in Facebook.
 > <li>Trash flow 
-
 > <ul>
 >  <li>Erik introduces, qualifies concept as shown is a "shared trash"
 >  <li>Jen says it makes sense and seems "very useful," especially for distributed teams
@@ -66,9 +59,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 >  <li>Jen: Auto-delete after 14 days a good call
 >  <li>Erik: As I recall, spreadsheets used to track who's checked SD and who uses with what submission… benefits of additional logging and what may be missing from this set of wireframes? Here you see view of what everyone's saying—makes it much easier to see what everyone's working on.</li> 
 > </ul>
-
 > <li>Mikael or Kev—interested in "Editor" role, asks if it implies assignment editor role to assign journalists to pursue sources 
-
 > <ul>
 >  <li>Nina: Clarifies "Editor" as simply a super-user permissioning thing to restrict access to whom can immediately Destroy (vs trash) things, create new users, etc.
 >  <li>Mikael or Kev: ok, that sounds cool
@@ -76,23 +67,17 @@ Team generated docs to track feature prioritization and general discussion/ideat
 >  <li>Nina: mentions tagging as interesting opportunity explored some time ago; explains value as outlined in 2yr/ago wireframes.
 >  <li>Jen: Yep, Tags could be useful
 > </ul>
-
 > <li>Jen: Spreadsheet also used to track who is working on stories that have not onboarded to SD but also working on documents, and agrees that "Seen By" is also useful. Tags could also be useful. 
-
 > <ul>
 >  <li>Jen: Private notes among Journalists—like stickies on shared meatspace documents—could also be useful/fun to think about. "I shared this with Charles in the newsroom, he'll be looking at them?  
-
 > <li>Mikael or Kev: Like a website's chat interface between different journalists?   
-
 > <li>Yeah, that's like what it could look like.
 > <li>Conor: Even something as simple as a scratch-pad that anybody could post to and identifies username. Something that all journalists have read/write or append-only access to. Could accommodate (same spreadsheet workflow) w/o jarring security reqs
 >   <li>Erik: A per-device notepad that's in this client could be valuable as a first feature.
 >   <li>Nina: Cites customer support-chat flyout-tab chat pane as an option?</li>  
 > </ul>
-
 > <li>Erik: Terminology audit in the Source interface would be valuable; too many concepts/functionality bits referenced by different language across U
 > <li>Josh: I'm interested in the research, and in the Qubes usability stuff. Qubes was created for super technical people, and we're creating something here for non-technical users.
-
 > <ul>
 >  <li>Erik: We can remove entire boot menu from Qubes because it was just on my machine
 >  <li>We should set-up mtng w/ Qubes folks. I only expect that a few might get done, but that'd be better than zero. Maybe there's an existing library that can bundle-up notifications? What easy wins might there be, what can be put into a long-term backlog?
@@ -100,18 +85,13 @@ Team generated docs to track feature prioritization and general discussion/ideat
 >  <li>Erik: We could get you (Nina) a Qubes workstation to play with?</li> 
 > </ul>
 > </ul>
-
-
+>
 > **Follow-up 1:1 with Erik:**
-
 > <ul>
-
 > <li>FYI: wireframes "look" like a webapp, not QT app <ul>
-
 >  <li>Discussed w/ Nick in AM meeting
 >  <li>QT looks more like Windows 3.1; good to sync w/ Nick to familiarize myself more with OEM GUI offerings with QT toolkit.
 > <li>Things to "Must" for Alpha 
-
 > <ul>
 >  <li>Login
 >  <li>Trash concept
@@ -121,7 +101,6 @@ Team generated docs to track feature prioritization and general discussion/ideat
 >  <li>Multi-select (should or must)
 > </ul>
 > <li>Things to remove for Alpha 
-
 > <ul>
 >  <li>Search concept (note: not even search by username?)
 >  <li>"Reset Source"
@@ -132,21 +111,17 @@ Team generated docs to track feature prioritization and general discussion/ideat
 >  <li>Excerpt length widget
 >  <li>Merge feature too complicated for first release
 > </ul>
-
 > <li>Decision for 0.1 Alpha on 1UPL vs MUPL tbd; technical research to do 
-
 > <ul>
 >  <li>Assume that for now it will be more than one user per laptop
 >  <li>For offline mode don't show anything user specific? 
 > </ul>
 > <li>Me: Would it help to track all these features on the Stories spreadsheet? 
-
 > <ul>
 >  <li>Erik: Sure, that'd be great—just let's
 >  <li>As you have time available we should wireframe advanced functionality
 > </ul>
 > <li>Flows good to wireframe next: 
-
 > <ul>
 >  <li>What does opening a doc look like?
 >  <li>What does exporting a document look like?
@@ -156,12 +131,10 @@ Team generated docs to track feature prioritization and general discussion/ideat
 >   <li>Probably, yes, to "Destroy" but nothing else?
 > </ul></ul>
 > <li>Styling of QT styles "nice to have" for auditor, but generally irrelevant to them—usability affordances, excepted. 
-
 > <ul>
 >  <li>If we have time before then, it'd be great to do styles—but they're so not a priority.</li> </ul>
 > </ul>
-
-> </details>
+></details>
 
 ***
 #### 11 Sept: Qubes Workflow Review
