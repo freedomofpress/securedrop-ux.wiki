@@ -1,15 +1,16 @@
 ===Problem: Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch.===
 Multi-touchpoint experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from '''''all''''' users for best-in-breed security benefits. 
 
+Your markdown heading here
+<details>
+  <summary>
+    Show details
+  </summary>
+  Your markdown content here
+</details>
+
 Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to cause source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive.
 
-{| class="mw-collapsible mw-collapsed wikitable"
-! The header || remains visible
-|-
-| This  content || is hidden
-|-
-| at first || load time
-|}
 
 ===Solution: Unified client-based GUI experience in Qubes OS, as alternative resource for Journalists===
 ...to 1) eliminate today's dependence on multiple hardware touchpoints and software context-shifts for simple task completion, and 2) to provide Journalists a more natural experience for browsing/reading correspondence abreast encryption/decryption needs.  
