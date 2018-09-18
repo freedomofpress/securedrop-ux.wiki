@@ -42,41 +42,41 @@ Team generated docs to track feature prioritization and general discussion/ideat
 Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's intro to Qubes and the Alpha vision.
 * Qubes/Client [Workflow Diagram](https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z)
 
-<details>
-<summary>Feedback Notes</summary>
-<h4>Feedback Highlights:</h4>
-<ul>
-<li>Co-branding = nope; Source interface only, contextually relevant there
-<li>Discussion re: user password management. To avoid "Post-It On Monitor" user hacks to poor usability w/ stringent security mandates, I'd like to recommend a password manager and 1-2 analog alternatives (and why they're recommended) as part of the install and/or training documentation.
-<li>Step #3
-<ul>
-  <li>Window branding is Qubes (Erik sent screenshot); password characters show as bullets
-  <li>1 text entry field, a progress bar, no button.
-  <li>Some confusing text as attribution to Qubes tech partner; wd like to suggest a recommendation for them to consider as an alternative, citing prob/solution rationale.
-  <li>Boot/progress bar continues regardless of when user does Auth-01
-</ul>
-<li>Step #4
-<ul>
-  <li> No actual button, user expected to just hit return. Would also like to include recommended messaging or button option in communication with Qubes team.
-  <li> Nope, Qubes has been booting the whole time
-</ul>
-<li>Step #5
-<ul>
-  <li>Erik timed, ~15sec boot time
-  <li>Tasks should all be invisible on properly setup machine
-</ul>
-<li>Step #6
-<ul>
-  <li>Also Qubes branded dialog; password characters shown as bullets
-  <li>No 2FA
-</ul>
-<li>Step #8 
-<ul>
-  <li>"No VMs Running" not entirely true, but to the technically-oblivious details unimportant
-  <li>Yep, SD icon on desktop can automagically execute expected SD load steps
-  <li>Step #9; discussion ensued re: issues around multi-user/single-laptop client and assumptions around how a "Load client with decrypted data from last session" could work. Also discussed issues wrt needing internet connectivity to do SD app authentication; current assumption from Erik/Jen = flow would only have app needing to auth with server to download/decrypt. Can't store SD server password, locally. Tabled discussion for later, Erik to followup with Jen... meanwhile, Nina wireframing how a few different options can work, in click-thrus to review on Thursday.
-</ul>
-</details>
+> <details>
+> <summary>Feedback Notes</summary>
+> <h4>Feedback Highlights:</h4>
+> <ul>
+> <li>Co-branding = nope; Source interface only, contextually relevant there
+> <li>Discussion re: user password management. To avoid "Post-It On Monitor" user hacks to poor usability w/ stringent security mandates, I'd like to recommend a password manager and 1-2 analog alternatives (and why they're recommended) as part of the install and/or training documentation.
+> <li>Step #3
+> <ul>
+>   <li>Window branding is Qubes (Erik sent screenshot); password characters show as bullets
+>   <li>1 text entry field, a progress bar, no button.
+>   <li>Some confusing text as attribution to Qubes tech partner; wd like to suggest a recommendation for them to consider as an alternative, citing prob/solution rationale.
+>   <li>Boot/progress bar continues regardless of when user does Auth-01
+> </ul>
+> <li>Step #4
+> <ul>
+>   <li> No actual button, user expected to just hit return. Would also like to include recommended messaging or button option in communication with Qubes team.
+>   <li> Nope, Qubes has been booting the whole time
+> </ul>
+> <li>Step #5
+> <ul>
+>   <li>Erik timed, ~15sec boot time
+>   <li>Tasks should all be invisible on properly setup machine
+> </ul>
+> <li>Step #6
+> <ul>
+>   <li>Also Qubes branded dialog; password characters shown as bullets
+>   <li>No 2FA
+> </ul>
+> <li>Step #8 
+> <ul>
+>   <li>"No VMs Running" not entirely true, but to the technically-oblivious details unimportant
+>   <li>Yep, SD icon on desktop can automagically execute expected SD load steps
+>   <li>Step #9; discussion ensued re: issues around multi-user/single-laptop client and assumptions around how a "Load client with decrypted data from last session" could work. Also discussed issues wrt needing internet connectivity to do SD app authentication; current assumption from Erik/Jen = flow would only have app needing to auth with server to download/decrypt. Can't store SD server password, locally. Tabled discussion for later, Erik to followup with Jen... meanwhile, Nina wireframing how a few different options can work, in click-thrus to review on Thursday.
+> </ul>
+> </details>
 
 ***
 #### 06 Sept: Wireframes Review
