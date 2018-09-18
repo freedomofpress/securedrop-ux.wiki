@@ -48,9 +48,9 @@ Team generated docs to track feature prioritization and general discussion/ideat
 
 > <details> 
 > <summary>Feedback Notes</summary>
-> <h4>...from morning(PST) UX Meeting</h4>
-> <ul><li><a href="https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20180913">UX Meeting Notes</a>
-> <h4>...from afternoon(PST) FOP Team Preso</h4>
+> <h4>...from morning UX Meeting</h4>
+> <ul><li><a href="https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20180913">UX Meeting Notes</a></ul>
+> <h4>...from afternoon FOP Team Preso</h4>
 > <ul>
 > <li>Qubes OS change proposals <ul>
 >  <li>Grub menu—Erik clarifies it should only take 4 seconds to boot. 
