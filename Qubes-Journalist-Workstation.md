@@ -1,5 +1,5 @@
 ## Problem 
-##### Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch.
+#### Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch.
 Multi-touchpoint experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from '''''all''''' users for best-in-breed security benefits. 
 <details>
   <summary>
@@ -21,7 +21,7 @@ Today's web UI will continue to exist, through at least the end of 2019.
 
 ## Solution Inputs
 Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
-* The [findings report] (https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *__2018's Journalist Discovery interviews__*
+* The [findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *__2018's Journalist Discovery interviews__*
 * The [[findings report]] and [[workflow diagrams]] from '''2018's Newsroom Discovery interviews'''
 * [[Loose findings]] from '''August 2018's Preliminary Journalist Workstation usability study'''.
 
@@ -47,9 +47,11 @@ Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's 
 * Qubes/Client [https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z Workflow Diagram]
 <details>
 <summary>Feedback Notes</summary>
-###### Feedback Highlights:
-* Co-branding = nope; Source interface only, contextually relevant there
-* Discussion re: user password management. To avoid "Post-It On Monitor" user hacks to poor usability w/ stringent security mandates, I'd like to recommend a password manager and 1-2 analog alternatives (and why they're recommended) as part of the install and/or training documentation.
+<h4>Feedback Highlights:</h4>
+<ul>
+<li>Co-branding = nope; Source interface only, contextually relevant there
+<li>Discussion re: user password management. To avoid "Post-It On Monitor" user hacks to poor usability w/ stringent security mandates, I'd like to recommend a password manager and 1-2 analog alternatives (and why they're recommended) as part of the install and/or training documentation.
+</ul>
 * Step #3
 ** Window branding is Qubes (Erik sent screenshot); password characters show as bullets
 ** 1 text entry field, a progress bar, no button.
