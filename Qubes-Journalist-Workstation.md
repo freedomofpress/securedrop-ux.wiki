@@ -1,4 +1,5 @@
-## Problem: Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch.
+## Problem: 
+_Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch._
 Multi-touchpoint experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from '''''all''''' users for best-in-breed security benefits. 
 <details>
   <summary>
@@ -8,7 +9,8 @@ Multi-touchpoint experience is confusing and time-involved. Dependence on the TA
 </details>
 
 
-## Solution: Unified client-based GUI experience in Qubes OS, as alternative resource for Journalists
+## Solution: 
+_Unified client-based GUI experience in Qubes OS, as alternative resource for Journalists_
 By eliminating today's dependence on multiple hardware touchpoints and software context-shifts for simple task completion, journalists will be offered a more natural experience for browsing/reading correspondence abreast encryption/decryption needs.  
 <details>
   <summary>Qubes!</summary>
@@ -19,7 +21,7 @@ Today's web UI will continue to exist, through at least the end of 2019.
 
 ## Solution Inputs
 Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
-* The [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM findings report] from '''2018's Journalist Discovery interviews'''
+* The [findings report] (https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *__2018's Journalist Discovery interviews__*
 * The [[findings report]] and [[workflow diagrams]] from '''2018's Newsroom Discovery interviews'''
 * [[Loose findings]] from '''August 2018's Preliminary Journalist Workstation usability study'''.
 
@@ -29,7 +31,7 @@ Evidence-based pain-points and user centered opportunity areas to address in sol
 * Not so much an "input" but more a "reference," a [https://drive.google.com/open?id=1zElTMzOmw6hBjUKt9RoS1zokQZpLRh-b collection of static screenshots] of existing and speculated messaging apps. Good to see how different variations on a theme can be executed, and more efficient than experimenting with a thousand things other people have already done.
 ----
 
-### 13 Sept: Research & Design Review ###
+#### 13 Sept: Research & Design Review 
 * Research = Evidence = Informed Decisions. Quick-read findings = come one, come all! :)
 ** [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM Findings Report]  
 ** [https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y Data Synthesis]
@@ -39,8 +41,8 @@ Evidence-based pain-points and user centered opportunity areas to address in sol
 tbd
 </details>
 
-### 11 Sept: Qubes Workflow Review
-''NOTE: Yet to update the below w/ Erik's postmortem feedback after consulting with Jen''
+#### 11 Sept: Qubes Workflow Review
+_NOTE: Yet to update the below w/ Erik's postmortem feedback after consulting with Jen_
 Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's intro to Qubes and the Alpha vision.
 * Qubes/Client [https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z Workflow Diagram]
 <details>
