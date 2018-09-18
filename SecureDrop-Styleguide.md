@@ -1,0 +1,1 @@
+This is a page where progress, TBDs, etc., can be logged and collaboration details kept, on the SecureDrop styleguide Ura Design is working on. :)
