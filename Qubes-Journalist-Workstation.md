@@ -19,10 +19,10 @@ The Qubes OS that overcomes today's hardware/software security requirements with
 * August 2018: Preliminary research
 * September 2018: Nick & Nina onboarded, began Alpha 0.1 UX & QT build
 * Targeting...
-** Nov 01: Code freeze, to deploy Aplha 0.1 for auditor review
-** Dec 31: Alpha 0.2 MVP complete
-** Feb 2019: Pilot testing
-** June 2019: 1.0 Beta release
+  * Nov 01: Code freeze, to deploy Aplha 0.1 for auditor review
+  * Dec 31: Alpha 0.2 MVP complete
+  * Feb 2019: Pilot testing
+  * June 2019: 1.0 Beta release
 
 ## Input Sources
 Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
