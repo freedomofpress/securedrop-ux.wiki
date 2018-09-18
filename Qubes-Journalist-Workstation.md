@@ -1,6 +1,6 @@
 ## Problem 
-#### Current web-based Journalist experience is overly complicated and time-intensive.
-Multi-touchpoint experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
+#### Current web-based Journalist experience is cumbersome and time-intensive.
+Multi-device (6!) experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
 
 Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to influence source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive. Current architectyure's encryption needs additionally block viewing of contextually relevant metadata, hypothesized to force the creation a manual-spreadsheet "log" to overcome.
 
@@ -18,12 +18,14 @@ The Qubes OS that overcomes today's hardware/software security requirements with
 Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
 * The [findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *__2018's Journalist Discovery interviews__*
 * Findings report (tbd) and workflow diagrams (tbd) from *__2018's Newsroom Discovery interviews__*
-* Loose findings (tbd) from *__August 2018's Preliminary Journalist Workstation usability study__*.
+* [Loose findings & interactive wireframes](https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563) from *__August 2018's Preliminary Journalist Workstation usability study__*.
 
 Team generated docs to track feature prioritization and general discussion/ideation:
 * Erik/Jen's preliminary [User Stories spreadsheet](https://drive.google.com/open?id=1DQEQp-0e6zN-pCPa0qqY-MGtmpc2SN5mzUsR4nEkpCQ).
-* [GitHub Issue discussion](https://github.com/freedomofpress/securedrop-workstation/issues/89) re: Qubes GUI opportunities
+* Early (Apr 2018) [GitHub Issue discussion](https://github.com/freedomofpress/securedrop-workstation/issues/89) re: Qubes GUI opportunities, w/ Jen mockups
 * As general *reference* a [collection of static screenshots](https://drive.google.com/open?id=1zElTMzOmw6hBjUKt9RoS1zokQZpLRh-b) of existing and speculated messaging apps. Good to see how different variations on a theme can be executed, and more efficient than experimenting with a thousand things other people have already done.
+* Nina's [Feb 2017 wireframes](https://drive.google.com/open?id=1kYw-iSDdFKUpmR4oCRWRgN2jmfPFi7j2) for web UI that show assignment and tagging concepts
+
 ***
 
 #### 13 Sept: Research & Design Review 
