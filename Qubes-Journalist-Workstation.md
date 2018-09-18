@@ -1,5 +1,5 @@
 ## Problem: 
-_Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch._
+######Current web-based Journalist experience is a cognitive Rube Goldberg gravel-patch.
 Multi-touchpoint experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from '''''all''''' users for best-in-breed security benefits. 
 <details>
   <summary>
