@@ -14,6 +14,16 @@ Documents will be a click away from being viewed in a [Qubes' Dispoable VM windo
 The Qubes OS that overcomes today's hardware/software security requirements with multiple VMs on one laptop. Through Qubes users will also be able to view a fully decrypted "InBox," further normalizing their experience with Source correspondence against existing mental models of common email and messaging UI paradigms. 
 </details>
 
+## Timeline
+* Feb 2018: Ideation & research began(ish)
+* August 2018: Preliminary research
+* September 2018: Nick & Nina onboarded, began Alpha 0.1 UX & QT build
+* Targeting...
+** Nov 01: Code freeze, to deploy Aplha 0.1 for auditor review
+** Dec 31: Alpha 0.2 MVP complete
+** Feb 2019: Pilot testing
+** June 2019: 1.0 Beta release
+
 ## Input Sources
 Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
 * The [findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *__2018's Journalist Discovery interviews__*
@@ -189,13 +199,14 @@ Nina presented [this PDF](https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBN
 * Decryption/Encryption specifics and launch flow, unknown at time of drafting.
 * Inclusion of _taggging_ functionality in today or the future, unknown (was in discussion when I was last involved in the project in 2017).
 
-<details>
-<summary>Feedback Highlights</summary>
-<ul>
-<li>_Triage_ a nice idea, but likely a cognitive burden for 90% of newsroom customers who don't have the volume to merit its value.
-<li>_Trash_ flow interesting, possible solution to issues already in discussion re: cold storage.
-<li>Read/Unread bolding paradigm potentially confusing if applied to full team vs individual user
-<li>Timestamp only on latest correspondence, as security measure
-<li>Things needing consideration: server-sync, offline/online viewing, initial Qubes decryption flow.
-<li>Erik shares hypothesis that today's spreadsheet logs a likely process hack to assist journalists track who communicated about what, given inability to see anything from Sources today via decryption/encryption flows; interested to probe on in further research.
-<ul>
+> <details>
+> <summary>Feedback Highlights</summary>
+> <ul>
+> <li>_Triage_ a nice idea, but likely a cognitive burden for 90% of newsroom customers who don't have the volume to merit its value.
+> <li>_Trash_ flow interesting, possible solution to issues already in discussion re: cold storage.
+> <li>Read/Unread bolding paradigm potentially confusing if applied to full team vs individual user
+> <li>Timestamp only on latest correspondence, as security measure
+> <li>Things needing consideration: server-sync, offline/online viewing, initial Qubes decryption flow.
+> <li>Erik shares hypothesis that today's spreadsheet logs a likely process hack to assist journalists track who communicated about what, given inability to see anything from Sources today via decryption/encryption flows; interested to probe on in further research.
+> <ul>
+> </details>
