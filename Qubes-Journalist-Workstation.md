@@ -30,12 +30,10 @@ Team generated docs to track feature prioritization and general discussion/ideat
   * [Data Synthesis](https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y)
 * [Interactive wireframes](https://invis.io/27O1AEPXTGA) 
 
-<span style="background-color:#ffffcc">
 <details> 
 <summary>Feedback Notes</summary>
 tbd
 </details>
-</span>
 
 ***
 #### 11 Sept: Qubes Workflow Review
