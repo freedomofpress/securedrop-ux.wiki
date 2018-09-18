@@ -5,7 +5,7 @@ Multi-touchpoint experience is confusing and time-involved. Dependence on the TA
 Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to influence source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive. Current architectyure's encryption needs additionally block viewing of contextually relevant metadata, hypothesized to force the creation a manual-spreadsheet "log" to overcome.
 
 ## Solution 
-#### Unified client-based GUI experience in [Qubes OS](https://www.qubes-os.org/getting-started/), as alternative resource for Journalists
+#### Unified client-based GUI experience in [Qubes OS](https://www.qubes-os.org/getting-started/) that will require only one laptop—no separate boot USBs—as an alternative resource for newsrooms & ournalists.
 Through use of the QubesOS and its Virtual Machine goodness, today's dependence on multiple hardware touchpoints and software context-shifts each unique task will be eliminated to offer a more natural correspondence experience for our non-technical end users. Within a VM journalists will be able browse, read, and manage Source submissions in a client app that matches common mental models for messaging. 
 
 Documents will be a click away from being viewed in a [Qubes' Dispoable VM window](https://www.qubes-os.org/doc/dispvm/), and the "Open Document" interaction pattern will seamlessly decrypt docs—additionally relieving that cognitive burden from users. Today's web UI will continue to exist, through at least the end of 2019. Should users desire to keep maintaining a spreadsheet log, that can also be done through a different VM on the same laptop, and with cut-and-paste.
@@ -32,10 +32,10 @@ Team generated docs to track feature prioritization and general discussion/ideat
   * [Data Synthesis](https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y)
 * [Interactive wireframes](https://invis.io/27O1AEPXTGA) 
 
-<details> 
-<summary>Feedback Notes</summary>
-tbd
-</details>
+> <details> 
+> <summary>Feedback Notes</summary>
+> tbd
+> </details>
 
 ***
 #### 11 Sept: Qubes Workflow Review
