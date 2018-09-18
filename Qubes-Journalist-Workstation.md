@@ -34,7 +34,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 
 > <details> 
 > <summary>Feedback Notes</summary>
-> **Team Preso**
+> <h4>Team Preso</h4>
 > <ul>
 > <li>Qubes OS change proposals <ul>
 >  <li>Grub menu—Erik clarifies it should only take 4 seconds to boot. 
@@ -86,7 +86,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 > </ul>
 > </ul>
 >
-> **Follow-up 1:1 with Erik:**
+> <h4>Follow-up 1:1 with Erik:</h4>
 > <ul>
 > <li>FYI: wireframes "look" like a webapp, not QT app <ul>
 >  <li>Discussed w/ Nick in AM meeting
