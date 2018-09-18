@@ -25,17 +25,21 @@ Team generated docs to track feature prioritization and general discussion/ideat
 ***
 
 #### 13 Sept: Research & Design Review 
-<details> 
-<summary>Feedback Notes</summary>
-tbd
-</details>
 * Research = Evidence = Informed Decisions. Quick-read findings = come one, come all! :)
   * [Findings Report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM)  
   * [Data Synthesis](https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y)
 * [Interactive wireframes](https://invis.io/27O1AEPXTGA) 
 
+<details> 
+<summary>Feedback Notes</summary>
+tbd
+</details>
+
 ***
 #### 11 Sept: Qubes Workflow Review
+Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's intro to Qubes and the Alpha vision.
+* Qubes/Client [Workflow Diagram](https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z)
+
 <details>
 <summary>Feedback Notes</summary>
 <h4>Feedback Highlights:</h4>
@@ -71,9 +75,6 @@ tbd
   <li>Step #9; discussion ensued re: issues around multi-user/single-laptop client and assumptions around how a "Load client with decrypted data from last session" could work. Also discussed issues wrt needing internet connectivity to do SD app authentication; current assumption from Erik/Jen = flow would only have app needing to auth with server to download/decrypt. Can't store SD server password, locally. Tabled discussion for later, Erik to followup with Jen... meanwhile, Nina wireframing how a few different options can work, in click-thrus to review on Thursday.
 </ul>
 </details>
-
-Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's intro to Qubes and the Alpha vision.
-* Qubes/Client [Workflow Diagram](https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z)
 
 ***
 #### 06 Sept: Wireframes Review
