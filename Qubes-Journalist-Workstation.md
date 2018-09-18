@@ -17,7 +17,8 @@ Evidence-based pain-points and user centered opportunity areas to address in sol
 * The [findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *__2018's Journalist Discovery interviews__*
 * Findings report (tbd) and workflow diagrams (tbd) from *__2018's Newsroom Discovery interviews__*
 * Loose findings (tbd) from *__August 2018's Preliminary Journalist Workstation usability study__*.
-—
+
+Team generated docs to track feature prioritization and general discussion/ideation:
 * Erik/Jen's preliminary [User Stories spreadsheet](https://drive.google.com/open?id=1DQEQp-0e6zN-pCPa0qqY-MGtmpc2SN5mzUsR4nEkpCQ).
 * [GitHub Issue discussion](https://github.com/freedomofpress/securedrop-workstation/issues/89) re: Qubes GUI opportunities
 * As general *reference* a [collection of static screenshots](https://drive.google.com/open?id=1zElTMzOmw6hBjUKt9RoS1zokQZpLRh-b) of existing and speculated messaging apps. Good to see how different variations on a theme can be executed, and more efficient than experimenting with a thousand things other people have already done.
@@ -33,6 +34,7 @@ Evidence-based pain-points and user centered opportunity areas to address in sol
 tbd
 </details>
 
+--
 #### 11 Sept: Qubes Workflow Review
 Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's intro to Qubes and the Alpha vision.
 * Qubes/Client [Workflow Diagram](https://drive.google.com/open?id=11VlZG1hcpzq5I8t-DpjxqpBcGCwIIz0Z)
@@ -72,21 +74,23 @@ Nina/Erik quickie call to validate Nina's takeaway assumptions from last week's 
 </ul>
 </details>
 
+--
+####06 Sept: Wireframes Review
+Nina presented [this PDF](https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOfQg) and reviewed in person with Eric. 
 
-==06 Sept: Wireframes Review==
-Nina presented [https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBNqRLmCS1nOfQg this PDF] and reviewed in person with Eric. 
-
-'''Assumptions:'''
+**Assumptions:**
 * Icons all rough/PoC only; no visual-design (typography, color, iconography) reflected in wireframes.
 * Wireframes outline ideas for envisioned functional experience; not yet broken-out by release feasibility (so yes, assuming a few things shown are not MVP priority).
 * Decryption/Encryption specifics and launch flow, unknown at time of drafting.
 * Inclusion of ''taggging'' functionality in today or the future, unknown (was in discussion when I was last involved in the project in 2017).
 
-'''Feedback Highlights:'''
-Full notes from review, tbd [[here]].
-* ''Triage'' a nice idea, but likely a cognitive burden for 90% of newsroom customers who don't have the volume to merit its value.
-* ''Trash'' flow interesting, possible solution to issues already in discussion re: cold storage.
-* Read/Unread bolding paradigm potentially confusing if applied to full team vs individual user
-* Timestamp only on latest correspondence, as security measure
-* Things needing consideration: server-sync, offline/online viewing, initial Qubes decryption flow.
-* Erik shares hypothesis that today's spreadsheet logs a likely process hack to assist journalists track who communicated about what, given inability to see anything from Sources today via decryption/encryption flows; interested to probe on in further research.
+<details>
+<summary>Feedback Highlights</summary>
+<ul>
+<li>*Triage* a nice idea, but likely a cognitive burden for 90% of newsroom customers who don't have the volume to merit its value.
+<li>*Trash* flow interesting, possible solution to issues already in discussion re: cold storage.
+<li>Read/Unread bolding paradigm potentially confusing if applied to full team vs individual user
+<li>Timestamp only on latest correspondence, as security measure
+<li>Things needing consideration: server-sync, offline/online viewing, initial Qubes decryption flow.
+<li>Erik shares hypothesis that today's spreadsheet logs a likely process hack to assist journalists track who communicated about what, given inability to see anything from Sources today via decryption/encryption flows; interested to probe on in further research.
+<ul>
