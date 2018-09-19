@@ -57,7 +57,9 @@ Team generated docs to track feature prioritization and general discussion/ideat
 >    </ul>
 >  <li>Wireframes: split into 2 separate directions  <ul>
 >   <li>"Post Alpha" for exploring all the neat ideas
->   <li>0.1 Alpha, to reflect what is needed for the Auditor release.</ul>
+>    <ul><li>Keep all the things shown today, and as time permits iterate on neat things; otherwise, not a priority</ul>
+>   <li>0.1 Alpha, to reflect what is needed for the Auditor release.
+     <ul><li>Strip all the not-to-include things, and focus on this for iteration and dev.</ul></ul>
 >  <li>Wireframe iterations (spelled-out, below)
 >  <li>Wireframe advanced flows for 0.1 Alpha  <ul>
 >   <li>What does opening a doc look like?
