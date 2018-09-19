@@ -109,7 +109,6 @@ post-MVP
 </p>
 </details>
 
-***
 
 > <details> 
 > <summary>Feedback Notes</summary>
