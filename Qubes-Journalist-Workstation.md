@@ -45,7 +45,8 @@ Team generated docs to track feature prioritization and general discussion/ideat
   * [Findings Report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM)  
   * [Data Synthesis](https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y)
 * [Interactive wireframes](https://invis.io/27O1AEPXTGA) 
-* <details><Summary>Action Items</Summary>
+
+<details><Summary>Action Items</Summary>
 <b>Next Steps </b>
 <ol>
  <li>Coordinate with Nick on QT GUI things
@@ -107,7 +108,7 @@ post-MVP
    <li>Middle-ground option, good to explore for MVP</ul></ul>
 </p>
 </details>
-
+---
 > <details> 
 > <summary>Feedback Notes</summary>
 > <h4>...from morning UX Meeting</h4>
