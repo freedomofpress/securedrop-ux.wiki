@@ -53,6 +53,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 >  <li>Put new stories into spreadsheet, as they correspond with the below feature/functionality things
 >  <li>Content Audit  <ul>
 >   <li>Shd be done of Source interface, asap; too much conflicting terminology
+>   <li>Have ready for Thursday's UX meeting, that Anxhelo has RSVP'd to via Ellio 
 >    </ul>
 >  <li>Wireframes: split into 2 separate directions  <ul>
 >   <li>"Post Alpha" for exploring all the neat ideas
