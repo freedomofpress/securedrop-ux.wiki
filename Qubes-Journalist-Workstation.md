@@ -45,9 +45,9 @@ Team generated docs to track feature prioritization and general discussion/ideat
   * [Findings Report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM)  
   * [Data Synthesis](https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y)
 * [Interactive wireframes](https://invis.io/27O1AEPXTGA) 
-<details><Summary>Action Items</Summary>
-
+* <details><Summary>Action Items</Summary>
 <b>Next Steps </b>
+<ol>
  <li>Coordinate with Nick on QT GUI things
  <li>Content Audit  <ul>
   <li>Shd be done of Source interface, asap; too much conflicting terminology
@@ -68,8 +68,10 @@ Team generated docs to track feature prioritization and general discussion/ideat
   <li>Explore filing UX issues in GitHub?   <ul>
    <li>Who's David? Jen said he'd done this and found success </ul></ul>
  <li>GUI/VisDe: not an immediate priority, but some guidance to/with Nick is
+</ol>
 <p>
-<strong>Interface/feature iteration decisions</strong>  
+<strong>Interface/feature iteration decisions</strong> 
+<ul> 
   <li>Assume 1 laptop, many users, for now; team has research to do, yet to
 decide
   <li>Alpha MUST   <ul>
@@ -103,6 +105,7 @@ Admins as "Could" for 0.1 Alpha, as command-line can do that?</ul>
    <li>Robust chat-like stuff with @user notifications, good to explore for
 post-MVP
    <li>Middle-ground option, good to explore for MVP</ul></ul>
+</p>
 </details>
 
 > <details> 
