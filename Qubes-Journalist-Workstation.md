@@ -50,6 +50,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 > <br/><b>Next Steps </b>
 > <ol>
 >  <li>Coordinate with Nick on QT GUI things
+>  <li>Put new stories into spreadsheet, as they correspond with the below feature/functionality things
 >  <li>Content Audit  <ul>
 >   <li>Shd be done of Source interface, asap; too much conflicting terminology
 >    </ul>
