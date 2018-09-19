@@ -47,7 +47,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 * [Interactive wireframes](https://invis.io/27O1AEPXTGA) 
 
 > <details><Summary>Action Items</Summary>
-> <br/><br/><b>Next Steps </b>
+> <br/><b>Next Steps </b>
 > <ol>
 >  <li>Coordinate with Nick on QT GUI things
 >  <li>Content Audit  <ul>
