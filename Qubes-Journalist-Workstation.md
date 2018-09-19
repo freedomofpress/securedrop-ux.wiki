@@ -38,14 +38,79 @@ Team generated docs to track feature prioritization and general discussion/ideat
 * As general *reference* a [collection of static screenshots](https://drive.google.com/open?id=1zElTMzOmw6hBjUKt9RoS1zokQZpLRh-b) of existing and speculated messaging apps. Good to see how different variations on a theme can be executed, and more efficient than experimenting with a thousand things other people have already done.
 * Nina's [Feb 2017 wireframes](https://drive.google.com/open?id=1kYw-iSDdFKUpmR4oCRWRgN2jmfPFi7j2) for web UI that show assignment and tagging concepts
 
-***
+# Design Things
 
 #### 13 Sept: Research & Design Review 
 * Research = Evidence = Informed Decisions. Quick-read findings = come one, come all! :)
   * [Findings Report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM)  
   * [Data Synthesis](https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y)
 * [Interactive wireframes](https://invis.io/27O1AEPXTGA) 
-
+<details><Summary>Action Items</Summary>
+<ul>
+<li>Next Steps <ul>
+ <li>Coordinate with Nick on QT GUI things
+ <li>Content Audit  <ul>
+  <li>Shd be done of Source interface, asap; too much conflicting terminology
+ <li>Wireframes: split into 2 separate directions  <ul>
+  <li>"Post Alpha" for exploring all the neat ideas
+  <li>0.1 Alpha, to reflect what is needed for the Auditor release.
+ <li>Wireframe iterations (spelled-out, below)
+ <li>Wireframe advanced flows for 0.1 Alpha  <ul>
+  <li>What does opening a doc look like?
+  <li>What does exporting a document look like?
+  <li>What do delete flows look like?
+  <li>Modals: will we ever force users into a modal?   <ul>
+   <li>Probably, yes, to "Destroy" but nothing else?
+ <li>Qubes stuff: not an immediate priority  <ul>
+  <li>Yes, meeting with their team at some point wd be great
+  <li>Should prepare things for said meeting
+  <li>Explore filing UX issues in GitHub?   <ul>
+   <li>Who's David? Jen said he'd done this and found success
+ <li>GUI/VisDe: not an immediate priority, but some guidance to/with Nick is
+blah </li> </ul>
+</li> </ul>
+</li> </ul>
+</li> </ul>
+</li> </ul>
+</li> </ul>
+</li> </ul>
+</li> </ul>
+ <ul>
+ <li><strong>Interface/feature iteration details</strong>  <ul>
+  <li>Assume 1 laptop, many users, for now; team has research to do, yet to
+decide
+  <li>Alpha MUST   <ul>
+   <li>Login
+   <li>Trash concept
+   <li>Offline mode (Should)
+   <li>Star (grr!)
+   <li>Export functionality
+   <li>Multi-select (should or must)
+  <li>Alpha WON'T   <ul>
+   <li>Search concept (note: not even search by username?)
+   <li>"Reset Source"
+   <li>Team read/unread (seen by)
+   <li>Que (vs send) concept (we should send real-time, no need to sync)
+   <li>Onion share
+   <li>No response to Source in offline mode; just show "must be online to
+compose response" message (or keep blank, or something)
+   <li>Excerpt length widget
+   <li>Merge feature too complicated for first release
+  <li>No PIN at offline login   <ul>
+   <li>Possibly username, ok
+  <li>"Team Read/Unread" for MVP   <ul>
+   <li>"Seen By" will be useful; team read/unread bar, shd be tested
+  <li>"Trash/Destroy" functionality for 0.1 Alpha   <ul>
+   <li>Will put super-user role and duration-to-destroy preference setting for
+Admins as "Could" for 0.1 Alpha, as command-line can do that?
+  <li>Tagging and Source or task assignment a-la GitHub   <ul>
+   <li>Not action-items for now, shelved for later iteration
+  <li>Private notes among journalists or a common "Scratchpad"   <ul>
+   <li>Will explore a very rudimentary "Newsroom Stratchpad" for 0.1 Alpha
+   <li>Robust chat-like stuff with @user notifications, good to explore for
+post-MVP
+   <li>Middle-ground option, good to explore for MVP
+</details>
 > <details> 
 > <summary>Feedback Notes</summary>
 > <h4>...from morning UX Meeting</h4>
