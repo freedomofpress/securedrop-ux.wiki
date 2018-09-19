@@ -47,7 +47,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 * [Interactive wireframes](https://invis.io/27O1AEPXTGA) 
 
 <details><Summary>Action Items</Summary>
-<b>Next Steps </b>
+<hr><b>Next Steps </b>
 <ol>
  <li>Coordinate with Nick on QT GUI things
  <li>Content Audit  <ul>
@@ -108,7 +108,9 @@ post-MVP
    <li>Middle-ground option, good to explore for MVP</ul></ul>
 </p>
 </details>
----
+
+***
+
 > <details> 
 > <summary>Feedback Notes</summary>
 > <h4>...from morning UX Meeting</h4>
