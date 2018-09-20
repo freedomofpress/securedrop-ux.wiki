@@ -1,7 +1,8 @@
 = UX Meetings =
-Interested in attending a meeting you don't yet see a page for? Go ahead and create that new page using our template, add yourself as an RSVP'd attendee, and if you're new add an introduction to the team as an agenda item! 
+Interested in attending a meeting you don't yet see a page for? Go ahead and create that new page using [[Meeting template|our template]], add yourself as an RSVP'd attendee, and if you're new add an introduction to the team as an agenda item! 
 
 If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
+
 [https://www.timeanddate.com/worldclock/meeting.html Useful tool - Meeting planner across timezones!]
 
 * [[Meeting template]]
