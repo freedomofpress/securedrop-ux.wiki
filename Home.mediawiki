@@ -3,7 +3,7 @@ Welcome to the SecureDrop User Experience wiki! This wiki is a place for active 
 '''''Please never post information about specific SecureDrop users to this public wiki.'''''
 
 = Community =
-Open, community-based software projects developing tools for humans real needs, need user-centered research and design. Compelled to contribute? Read-on, and [[http://#.html|please do!]]  
+Open, community-based software projects developing tools for humans real needs, need user-centered research and design. Compelled to contribute? Read-on, and [[Volunteer-Survey|please do!]]  
 
 * Online discussions take place in the [https://forum.securedrop.club/c/ux SecureDrop forums]. 
 * Many SecureDrop contributors are also active in the [https://discourse.opensourcedesign.net/ Open Source Design forums]. 
@@ -16,9 +16,11 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 
 = User Research =
 As a project brought to life by a community of generous volunteers, publicly available and easy to consume evidence of user needs as uncovered through human-centered research, is vital.
- 
+
 == Call For Global Facilitators ==
-We [[http://#.html|welcome one and all]] to contribute in helping us learn more about the needs of journalists, whistle-blowers, IT folks managing or installing SecureDrop instances, and how SecureDrop impacts the work of each. It is especially helpful for SecureDrop's volunteer UX community and for the folks at Freedom of The Press Foundation to know global location and language fluency details, from volunteers interested in facilitating in-person research. Should you feel inclined to participate, please [[http://#.html|add yourself]] to our list of UX community volunteers—and specify your interest in research facilitation.
+We [[Volunteer-Survey|welcome one and all]] to contribute in helping us learn more about the needs of journalists, whistle-blowers, IT folks managing or installing SecureDrop instances, and how SecureDrop impacts the work of each. It is especially helpful for SecureDrop's volunteer UX community and for the folks at Freedom of The Press Foundation to know global location and language fluency details, from volunteers interested in facilitating in-person research. 
+
+Should you feel inclined to participate, please [[Volunteer-Survey|add yourself]] to our list of UX community volunteers—and specify your interest in research facilitation.
 
 The SecureDrop [[PUBLIC-SecureDrop-User-Research|User Research]] page includles:
 * Newsroom profiles and journey maps documenting SecureDrop workflows (yet to link)
