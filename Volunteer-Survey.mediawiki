@@ -12,6 +12,7 @@ In your email, please include the following details as brief bullets for our pro
 ** Verbal fluency
 ** Written fluency
 * Specialized education (college and such)
+** Self-taught or formally trained in design, research, cognitive science, HRI, or computer science?
 * Day-job/fulltime skills
 ** Examples: Full-time product designer, communications/marketing designer, design-interested developer, pizza kitchen cook, technical writer, UI copywriter, cognitive sciences student, HCI researcher, etc.
 * Skill details
