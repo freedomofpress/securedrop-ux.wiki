@@ -22,5 +22,5 @@ In your email, please include the following details as brief bullets for our pro
 ** Specialty highlights: ARIA expertise, l10n, wrote book on conducting card-sorts, experience with elderly users, etc.
 ** Portfolio or website to share?
 * Relevant experience (paid or volunteer) contributing to other FOSS, security-centric, human rights, or general pro-bono projects (it's more than ok, if not!)?
-** Github repo, website, or community pages to share?
-* What are you interested in contributing to for SecureDrop? Facilitation of research projects, UX design, copy writing, or all of the above?
+** Github repo, website, or related community pages to share?
+* Do you have specific contribution interests? 
