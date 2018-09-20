@@ -21,6 +21,7 @@ This is a punchlist to track things we'd like to learn about in future user stud
 ** Toolset for encrypted communications or document-sharing
 ** Base knowledge of digital things (What kind of phone, how many hours online, doing what, home automation, etc.)
 ** Base knowledge of InfoSec things (What's GPG, what's TOR, etc.)
+** How many journalists use assistive technologies?
 
 ==Journalist Workstation UI particulars==
 * Really need to do base Quantitative study to get a better sense of who our users are. 
