@@ -2,10 +2,12 @@ A proper survey is a TBD project. :)
 
 In the meantime, please send a note to securedrop@freedom.press with "Design Volunteer," "Research Volunteer," or "Design AND Research Volunteer" in the subject line.
 
-In your email, please include the following details as brief bullets for our project manager to put into a spreadsheet. Social introductions and more details about yourself, we'd love to hear all about in one of our [[Meetings|weekly ux team meetings]]. If you'd like to RSVP to a forthcoming meeting, please also include that in your introduction email—and we'll look forward to meeting you!
+In your email, please include the following details as brief bullets for our project manager to put into a spreadsheet. There are no right or wrong answers, this information just helps us keep track of everyone. Social introductions and more details about yourself, we'd love to hear all about in one of our [[Meetings|weekly ux team meetings]]. If you'd like to RSVP to a forthcoming meeting, please also include that in your introduction email—and we'll look forward to meeting you!
 
 == About Yourself ==
-* Location (Country, state, city)
+* Name (how you like to be called)
+* Location (country, state, city)
+* Twitter, Gitter, or other online community presence?
 * Language(s)
 ** Verbal fluency
 ** Written fluency
@@ -15,6 +17,8 @@ In your email, please include the following details as brief bullets for our pro
 * Skill details
 ** Craft/practice skills: Visual design (product), expert; interaction design (product), strong; service design, novice; communications and branding design, 3yrs; research facilitation, interested in learning; CSS, can get by; statistical analysis, former career; research planning/recruiting, past job; graphic design, studied in college; etc.
 ** Tool skills: Framer, Sketch, Invision, Axure, hand-coded prototyping, paper prototyping, etc.
+** Specialty highlights: ARIA expertise, l10n, wrote book on conducting card-sorts, experience with elderly users, etc.
 ** Portfolio or website to share?
-* Relevant experience (paid or volunteer) contributing to FOSS, security-centric, human rights, or other pro-bono projects?
+* Relevant experience (paid or volunteer) contributing to other FOSS, security-centric, human rights, or general pro-bono projects (it's more than ok, if not!)?
+** Github repo, website, or community pages to share?
 * What are you interested in contributing to for SecureDrop? Facilitation of research projects, UX design, copy writing, or all of the above?
