@@ -5,7 +5,7 @@ In the meantime, please send a note to securedrop@freedom.press with "Design Vol
 In your email, please include the following details as brief bullets for our project manager to put into a spreadsheet. There are no right or wrong answers, this information just helps us keep track of everyone. Social introductions and more details about yourself, we'd love to hear all about in one of our [[Meetings|weekly ux team meetings]]. If you'd like to RSVP to a forthcoming meeting, please also include that in your introduction email—and we'll look forward to meeting you!
 
 == About Yourself ==
-* Name (how you like to be called)
+* Name (how you like to be called) and pronouns
 * Location (country, state, city)
 * Twitter, Gitter, or other online community presence?
 * Language(s)
