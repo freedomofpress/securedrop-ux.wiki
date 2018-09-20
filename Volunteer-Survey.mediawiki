@@ -4,7 +4,7 @@ In the meantime, please send a note to securedrop@freedom.press with "Design Vol
 
 In your email, please include the following details as brief bullets for our project manager to put into a spreadsheet. There are no right or wrong answers, this information just helps us keep track of everyone. 
 
-Social introductions and more details about yourself, we'd love to hear all about in one of our [[Meetings|weekly ux team meetings]]. If you'd like to RSVP to a forthcoming meeting, please also include that in your introduction email—and review our [[https://github.com/freedomofpress/securedrop/blob/develop/CODE_OF_CONDUCT.md|Code of Conduct]], before you begin participating in meetings or online forums. We look forward to working with you!
+Social introductions and more details about yourself, we'd love to hear all about in one of our [[Meetings|weekly ux team meetings]]. If you'd like to RSVP to a forthcoming meeting, please also include that in your introduction email—and review our [[Code of Conduct|https://github.com/freedomofpress/securedrop/blob/develop/CODE_OF_CONDUCT.md]], before you begin participating in meetings or online forums. We look forward to working with you!
 
 == About Yourself ==
 * Name (how you like to be called) and pronouns
