@@ -123,6 +123,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 > <li>Qubes OS change proposals <ul>
 >  <li>Grub menu—Erik clarifies it should only take 4 seconds to boot. 
 >  <li>Nina requests all things not branded "Qubes" to be hidden—and if not, to be presented in a more expected fashion to users (so visually, less afterhought-y)
+> <ul><li>Note: Issue is not with aesthetics, issue is with confusing users not accustomed to working with experimental/open-source projects intended for dev audiences. OMGWTF fatigue needs to be reduced as much as possible, given security-sensitive nature of work.</ul>
 >  <li>Ideally, if Grub to exist on user machine, should be hidden (users will not understand what Grub is, even if it takes only 4seconds)
 >  <li>Erik: We can propose, unlikely Qubes team will implement most
 > <li>PIN & Password things <ul>
