@@ -4,7 +4,7 @@
 
 ## Attending
 
-@ninavizz, Anxhelo
+@ninavizz, Anxhelo, huertanix
 
 ## Place
 
@@ -14,6 +14,6 @@ https://meet.jit.si/QuickWizardsDanceHigh
 
 What should we discuss? 
 - Styleguide: general progress, tone-of-voice stuff
-- 2
+- What is the best process to collect and share user feedback from the FPF training team's SecureDrop trainings with for-reals SecureDrop users?
 - 3
 - n
