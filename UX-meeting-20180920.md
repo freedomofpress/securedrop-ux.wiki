@@ -30,4 +30,7 @@ What should we discuss?
    * Review updated Voice/Tone page
      * Nina: Could be edited to pare-down volume of text, a bit?
      * Nina: Would be nice to add a 'do' and 'don't' section, as Google does in their Material Styleguide
+       * For this, would be great to make updated text recommendations for Journalist or Admin web interface, and to reverse-engineer some "don't" examples from text in the Source interface that's been carefully developed.
+       * Nina is already doing a content audit, FYI.
+       * Nina also flagged need to reconcile all content inconsistencies between Journalist/Admin Web UIs and the new Workstation UX, before January/February pilot begins, as separate but possibly related thing.
 * Research things David had hoped to present, punted to next week, via #OhInterwebs issues
