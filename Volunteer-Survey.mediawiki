@@ -1,0 +1,17 @@
+A proper survey is a TBD project. :)
+
+In the meantime, please send a note to securedrop@freedom.press with "Design Volunteer," "Research Volunteer," or "Design AND Research Volunteer" in the subject line.
+
+In your email, please include the following details as brief bullets for our project manager to put into a spreadsheet. Social introductions and more details about yourself, we'd love to hear all about in one of our [[weekly ux team meetings]].
+
+== About Yourself ==
+* Location (Country, state, city)
+* Language(s)
+** Verbal fluency
+** Written fluency
+* Specialized education (college and such)
+* Day-job/fulltime skills
+** Full-time designer, design-interested developer, pizza kitchen cook?
+* Additional relevant skills
+** Visual design, strong; interaction design, moderate; service design, novice; research facilitation, interested in learning; CSS, can get by; statistical analysis, strong, etc.
+* What are you interested in contributing to? Facilitation of research projects, UX design, copy writing, or all of the above?
