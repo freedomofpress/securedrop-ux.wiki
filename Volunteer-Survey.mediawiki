@@ -13,5 +13,5 @@ In your email, please include the following details as brief bullets for our pro
 * Day-job/fulltime skills
 ** Examples: Full-time designer, design-interested developer, pizza kitchen cook, technical writer, UI copywriter, cognitive sciences student, HCI researcher, etc.
 * Additional relevant skills
-** Examples: Visual design, strong; interaction design, moderate; service design, novice; research facilitation, interested in learning; CSS, can get by; statistical analysis, strong, etc.
+** Examples: Visual design, strong; interaction design, moderate; service design, novice; research facilitation, interested in learning; CSS, can get by; statistical analysis, strong; research planning/recruiting, strong; etc.
 * What are you interested in contributing to? Facilitation of research projects, UX design, copy writing, or all of the above?
