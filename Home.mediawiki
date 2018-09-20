@@ -4,7 +4,7 @@ Open, community-based software projects developing tools for humans real needs, 
 
 '''''Please never post information about specific SecureDrop users to this public wiki.'''''
 
-= Discussions =
+= Community =
 
 Online discussions take place in the [https://forum.securedrop.club/c/ux SecureDrop forums]. Many SecureDrop contributors are also active in the [https://discourse.opensourcedesign.net/ Open Source Design forums]. 
 
@@ -37,7 +37,4 @@ Design on today's SecureDrop ''Source'' web interface the ''Journalist'' web int
 == Resources ==
 * [https://drive.google.com/open?id=1BEyN9rR-0U4MAIM36A6lAgAeXH7l2rqv Screenshots] from the current Journalist and Source UI
 * [[Content Inventory]] detailing use of language, buttons, links, iconography, and any images in the UI
-
-= Etc =
-Below is a smattering of other pages that discuss combined design/research efforts from the past
-* [[Journalist-interactions-with-the-journalist-interface|Journalist Interface (web) History]]
+* A smattering of other pages that discuss combined design/research efforts from the past [[Journalist-interactions-with-the-journalist-interface|Journalist Interface (web) ux work]]
