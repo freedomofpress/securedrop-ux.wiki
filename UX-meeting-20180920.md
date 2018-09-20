@@ -31,7 +31,7 @@ What should we discuss?
     * Saptak: Could we get code snippets for CSS, etc., also shared as codeblocks in the Styleguide?
    * Reviewing updated **Voice/Tone** page
      * Nina: An introduction that presents to contributors who our users are, should be included. As with all text, it should be prioritize brevity and clarity. 
-       * User profiles (as precursor to proper personas) have yet to be done, and are mid-process—Nina will email things to Ura, once they're more together. Nina' waiting to meet with Bernard, Harlo, and David, to tighten these up. 
+       * (afternote): User profiles (as precursor to proper personas) have yet to be done, and are mid-process. Nina will email things to Ura, once they're more together; eta, not for another week or two. Nina' waiting to meet with Bernard, Harlo, and David, to tighten these up. 
      * Nina: Should be edited to pare-down volume of text to read more quickly
      * Nina: Would be nice to add a *do* and *don't* section, as Google [does in their Material Styleguide](https://webcache.googleusercontent.com/search?q=cache:-SrUMzYyoBAJ:https://material.io/design/communication/writing.html+&cd=2&hl=en&ct=clnk&gl=us&client=firefox-b-1)
        * (afterthought): Would be nice to also include the "Write simply and directly" bit from the aforelinked styleguide. 
