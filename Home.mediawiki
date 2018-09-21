@@ -37,7 +37,7 @@ Have a particular thing in mind you feel could benefit from some UxR love? Great
 * SecureDrop [[UxR-Resources|user research toolkit]]
 
 == Call For Global Facilitators ==
-We [[Volunteer-Survey|welcome one and all]] to contribute in helping us learn more about the needs of journalists, whistle-blowers, IT folks managing or installing SecureDrop instances, and how SecureDrop impacts the work of each. We especially need research facilitation help in countries outside the United States and Western Europe, fluent in both English and regional languages.
+We [[Volunteer-Survey|welcome one and all]] to contribute in helping us learn more about the needs of journalists, whistle-blowers, IT folks managing or installing SecureDrop instances, and how SecureDrop impacts the work of each. '''We especially need research facilitation help in countries outside the United States and Western Europe, fluent in both English and the local languages.''' Countries in the Middle East, Russia, Asia, Africa, and South America, are of especially high importance to secure volunteer resources in. 
 
 Should you feel inclined to participate, please [[Volunteer-Survey|add yourself]] to our list of UX community volunteers—and specify your interest in research facilitation.
 
