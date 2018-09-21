@@ -1,0 +1,26 @@
+= Research guidelines and participant recruitment =
+* [[User-Research-Guidelines|User Research Guidelines]]
+* [[User-Research-Confidentiality-Agreement|Research Confidentiality Agreement]]
+* [[Research recruitment email template|Research recruitment email template]]
+* [[Research-recruitment-message-template|Research recruitment message template]]
+* Suggested [https://drive.google.com/open?id=1TTteAIH-Mu5xD7WS5y-CivJo9O27BB2iV00Sq-ds7oQ Redaction Guidelines] 
+**''Reminder:'' No transcripts, no matter the depth of their redaction, may ever be shared to this Public Wiki. Only reports of compiled data or composite insights. The shared guidelines are for transcripts we each keep for our own use after a participant session, or to privately share when collaborating on synthesis efforts. 
+
+====Team Affinity Mapping Exercise====
+Following the Journalist interviews at IFF, a remote affinity mapping exercise was conducted among participating researchers. The goal of this exercise was to test this synthesis method for collecting actionable research results, and to get everyone together to discuss how the crowdsourced research endeavor went.
+* [[iff-interview-affinity-mapping|Affinity mapping workshop results]]
+* [[tails-ws-gui-updater|Tails SecureDrop GUI updater]]
+
+= Useful articles and links =
+* [https://www.nngroup.com/articles/how-many-test-users/ How many users to include in a study?]
+* [https://youtu.be/QckIzHC99Xc Rocket Surgery Made Easy by Steve Krug: Usability Demo] (video)
+* Intercept interview scripts
+** [[SecureDrop-User-Interview-Script|SecureDrop user interview]]
+** [[SecureDrop-Contributor-Interview-Script|SecureDrop contributor interview]]
+** [[journalist-tools-to-communicate-with-sources-interview-script|Journalist tools to communicate with sources interview]]
+* User testing scripts
+** [[updater-gui-user-testing|Updater GUI]]
+* [https://www.nngroup.com/articles/ux-without-user-research/ User Experience without user research is not User Experience]
+* [[Useful Software Tools & Hardware|Software tools for user centered design]]
+* [https://securedrop.org/directory/ Organizations that have SecureDrop instances ]
+* [[User-research-evidence-in-feature-requests|Loic: User research evidence in feature requests]]
