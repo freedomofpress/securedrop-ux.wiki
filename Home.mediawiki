@@ -1,6 +1,4 @@
-Welcome to the SecureDrop User Experience wiki! This wiki is a place for active or interested contributors to SecureDrop's UX efforts to collaborate, as well as a resource for '''''all''''' contributors to learn more about the human needs SecureDrop has been (and is actively being) shaped to serve. 
-
-'''''Please never post information about specific SecureDrop users to this public wiki.'''''
+Once more, but with feeling: '''Please never post information about specific SecureDrop users to this public wiki.'''
 
 = Community =
 Open, community-based software projects developing tools for humans real needs, need user-centered research and design. Compelled to contribute? Read-on, and [[Volunteer-Survey|please do!]]  
@@ -17,26 +15,38 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 = User Research =
 As a project brought to life by a community of generous volunteers, publicly available and easy to consume evidence of user needs as uncovered through human-centered research, is vital.
 
+Have a particular thing in mind you feel could benefit from some UxR love? Great! Please add it to our [Things We Want To Learn About] page (aka: our User Research backlog).
+
+== Projects ==
+''—There are no current research endeavors happening at this time—''
+* '''2018 Journalist Interviews''' 
+** Findings and data synthesis
+** Planning and preparation pages
+* '''2018 Newsroom Workflow study'''
+** Findings, workflow diagrams, and data synthesis ''all tbd''
+** Planning and preparation pages ''all tbd''
+* '''2018 Qubes Workstation User Testing'''
+** Round 1
+
+== Resources ==
+* In-progress ''Source'' and ''Journalist'' persona things (yet to link)
+* Newsroom profiles and journey maps documenting SecureDrop workflows (yet to link)
+* SecureDrop user research toolkit
+
 == Call For Global Facilitators ==
-We [[Volunteer-Survey|welcome one and all]] to contribute in helping us learn more about the needs of journalists, whistle-blowers, IT folks managing or installing SecureDrop instances, and how SecureDrop impacts the work of each. It is especially helpful for SecureDrop's volunteer UX community and for the folks at Freedom of The Press Foundation to know global location and language fluency details, from volunteers interested in facilitating in-person research. 
+We [[Volunteer-Survey|welcome one and all]] to contribute in helping us learn more about the needs of journalists, whistle-blowers, IT folks managing or installing SecureDrop instances, and how SecureDrop impacts the work of each. We especially need research facilitation help in countries outside the United States and Western Europe, fluent in both English and regional languages.
 
 Should you feel inclined to participate, please [[Volunteer-Survey|add yourself]] to our list of UX community volunteers—and specify your interest in research facilitation.
 
 The SecureDrop [[PUBLIC-SecureDrop-User-Research|User Research]] page includles:
-* Newsroom profiles and journey maps documenting SecureDrop workflows (yet to link)
-* In-progress ''Source'' and ''Journalist'' persona things (yet to link)
-* Pages for current research projects
-* Findings and support materials from past studies
-** ''Findings'' outputs prioritize brevity and actionability to encourage knowledgesharing.
-** Any whitepapers that may result from SD product research will be clearly differentiated.
-* Our running "Things we want to learn about" list
-* SecureDrop user research toolkit
+
 
 = Experience Design =
 == Projects ==
 Design on today's SecureDrop ''Source'' web interface the ''Journalist'' web interface, are ongoing. We encourage new folks interested in contributing to this work to browse the [https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3AUX SecureDrop Issues flagged as UX], and to join one of our weekly calls. Below are pages for specific efforts happening, outside the usual ongoing work:
-* [[SecureDrop Styleguide]]
+* [[https://uracreative.github.io/securedrop-styleguide/ SecureDrop Styleguide]]
 * [[Qubes Journalist Workstation]]
+
 == Resources ==
 * [https://drive.google.com/open?id=1BEyN9rR-0U4MAIM36A6lAgAeXH7l2rqv Screenshots] from the current Journalist and Source UI
 * [[Content Inventory]] detailing use of language, buttons, links, iconography, and any images in the UI
