@@ -3,7 +3,7 @@ Have an idea for a project—or, has a project been discussed and agreed-to by t
 ## Example
 - Create a GUI for Aaron and Kevin's Dead Drop idea
   - **Problem:** Journalists and Sources need a secure way to facilitate anonymous communications and materials submission.
-  - **Solution:** Aaron and Kevin created this awesome new system called Dead Drop; it just currently depends on Command Line functionality, which is unusable to most of the people who need the utility.
+  - **Solution:** Aaron and Kevin created this awesome new system called Dead Drop; with a usable GUI, it will meet the above described need.
   - **Need:** Sources put their personal safety and/or professional livelihood at risk, by sharing sensitive material with Journalists—yet when major organizations fail to hold themselves accountable to behave ethically, Journalism is the only path towards justice. Aaron and Kevin solved for the basic need, with DeadDrop... but it requires technical knowledge to use, that none of the users who'd benefit, have. Sources and Journalists aren't developers, and need a usable GUI to step them through the process, while also informing them at a cursory level around INFOSEC concepts important for them to be aware of to comply with OpSec 101.
 
 ## Backlog Items
