@@ -2,7 +2,16 @@ This is a punchlist to track things we'd like to learn about in future user stud
 
 =Things we want to learn, about...=
 ==Sources (general)==
-—tbd—
+* Complete [[Source Personas]]
+* '''User testing for behavioral compliance and general comprehension'''
+** ''Get Codename'' screen
+*** Do they understand the concepts presented on the screen?
+*** What do they do with the codename: attempt memorization, write it down, blow it off, something else?
+** TOR messaging
+** Compose messages & upload things
+*** GPG messaging
+** Receive replies and/or share more
+*** "Delete messages to protect yr privacy" messaging
 
 ==Newsroom people (general)==
 * Feedback form to learn about new customers...
