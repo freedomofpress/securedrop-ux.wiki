@@ -44,8 +44,8 @@ Interested? Please [[Volunteer-Survey|add yourself]] to our list of UX community
 
 = Experience Design =
 == Projects ==
-Design on today's SecureDrop ''Source'' web interface the ''Journalist'' web interface, are ongoing. We encourage new folks interested in contributing to this work to browse the [https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3AUX SecureDrop Issues flagged as UX], and to join one of our weekly calls. Below are pages for specific efforts happening, outside the usual ongoing work:
-* [[Design-Projects-Backlog|UxD Projects Backlog]]: Projects on the radar that have yet to be vetted, or have been vetted yet aren't on the roadmap.
+Design on today's SecureDrop ''Source'' web interface the ''Journalist'' web interface, are ongoing. We encourage new folks interested in contributing to this work to browse the [https://github.com/freedomofpress/securedrop/issues?q=is%3Aissue+is%3Aopen+label%3AUX SecureDrop Issues flagged as UX]. Below are pages for specific efforts happening, outside the usual ongoing work:
+* [[Design-Projects-Backlog|UxD Projects Backlog]]: Projects on the radar that have yet to be vetted, or have been vetted but aren't yet on the roadmap.
 * '''[https://docs.google.com/spreadsheets/d/1POYRsmSyHIuf7F6Wx2sXP3Y-Szrg4ECCsXRV_b2HZo4/edit?usp=sharing Inventory of written content]''' to make nomenclature consistent across all SecureDrop touchpoints
 * '''[https://uracreative.github.io/securedrop-styleguide/ SecureDrop Styleguide]'''
 ** Currently being worked on by our friends at [https://ura.design/ Ura Design], with funding support from [https://www.opentech.fund/ OpenTechFund]
@@ -53,5 +53,4 @@ Design on today's SecureDrop ''Source'' web interface the ''Journalist'' web int
 
 == Resources ==
 * [https://drive.google.com/open?id=1BEyN9rR-0U4MAIM36A6lAgAeXH7l2rqv Screenshots] from the current Journalist and Source UI
-* [[Content Inventory]] detailing use of language, buttons, links, iconography, and any images in the UI
 * A smattering of other pages that discuss combined design/research efforts from the past [[Journalist-interactions-with-the-journalist-interface|Journalist Interface (web) ux work]]
