@@ -2,7 +2,7 @@ Have an idea for something that could benefit from a proper design effort? Jot i
 
 ## Example
 - Create a GUI for Aaron and Kevin's DeadDrop idea
-  - **Problem:** Aaron and Kevin just created this awesome new system called DeadDrop to meet that need, but it's only accessible through a command-line interface. 
+  - **Problem:** Aaron and Kevin just created this awesome new system called DeadDrop to meet an important communication need for investigative journalists, but it's only accessible through a command-line interface. 
   - **Solution:** Create a GUI that would allow sources and journalists from a range of technical abilities, to use DeadDrop.
   - **Need:** Sources put their personal safety and/or professional livelihood at risk by sharing sensitive material with Journalists. No system exists that can allow for communication reciprocity with total Source anonymity and privacy maintained, which makes reporting on high-impact stories almost impossible. Aaron and Kevin solved for the basic need, with DeadDrop. DeadDrop requires technical knowledge to use, however, that none of the users who'd benefit from it, have. Sources and Journalists aren't developers. They need a usable GUI to step them through the process, with content to guide them through making informed technical decisions to protect their identities.
 
