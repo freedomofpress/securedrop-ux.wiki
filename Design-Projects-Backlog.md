@@ -1,10 +1,10 @@
-Have an idea for a project—or, has a project been discussed and agreed-to by the FOP team as desirable to peruse, but there's been no bandwidth to get it on the roadmap? Jot it down below, or create a project page for it and jot the link below! Please also follow the Problem/Solution/Need format, shown in the example.
+Have an idea for something that could benefit from a proper design effort? Jot it down below, or create a project page for it and jot the link below! Please also follow the Problem/Solution/Need format, shown in the example.
 
 ## Example
-- Create a GUI for Aaron and Kevin's Dead Drop idea
-  - **Problem:** Journalists and Sources need a secure way to facilitate anonymous communications and materials submission.
-  - **Solution:** Aaron and Kevin created this awesome new system called Dead Drop; with a usable GUI, it will meet the above described need.
-  - **Need:** Sources put their personal safety and/or professional livelihood at risk, by sharing sensitive material with Journalists—yet when major organizations fail to hold themselves accountable to behave ethically, Journalism is the only path towards justice. Aaron and Kevin solved for the basic need, with DeadDrop... but it requires technical knowledge to use, that none of the users who'd benefit, have. Sources and Journalists aren't developers, and need a usable GUI to step them through the process, while also informing them at a cursory level around INFOSEC concepts important for them to make informed decisions to protect their at-stake livelihood interests.
+- Create a GUI for Aaron and Kevin's DeadDrop idea
+  - **Problem:** Aaron and Kevin just created this awesome new system called DeadDrop to meet that need, but it's only accessible through a command-line interface. 
+  - **Solution:** Create a GUI that would allow sources and journalists from a range of technical abilities, to use DeadDrop.
+  - **Need:** Sources put their personal safety and/or professional livelihood at risk by sharing sensitive material with Journalists. No system exists that can allow for communication reciprocity with total Source anonymity and privacy maintained, which makes reporting on high-impact stories almost impossible. Aaron and Kevin solved for the basic need, with DeadDrop. DeadDrop requires technical knowledge to use, however, that none of the users who'd benefit from it, have. Sources and Journalists aren't developers. They need a usable GUI to step them through the process, with content to guide them through making informed technical decisions to protect their identities.
 
 ## Backlog Items
 - Create a standardized template for Newsroom Landing Pages; or ideally, FOP could host the content and Newsrooms would import strings onto pages hosted at their own URLs.
