@@ -1,4 +1,4 @@
-Have an idea for something that could benefit from a proper design effort? Jot it down below, or create a project page for it and jot the link below! Please also follow the Problem/Solution/Need format, shown in the example.
+Have an idea for something that could benefit from a proper design effort? Jot it down below, or create a project page for it and jot the link below! Please also follow the Problem/Solution/Need format, shown in the example... and include links to research if evidence exists to support a need or hypothesis.
 
 ## Example
 - Create a GUI for Aaron and Kevin's DeadDrop idea
@@ -13,4 +13,5 @@ Have an idea for something that could benefit from a proper design effort? Jot i
    - **Need:** News orgs today are responsible for coding/designing their own landing pages. Installing and onboarding a new SecureDrop system is a significant workload burden for news orgs. Many news orgs do not have UX resources of any kind, or they do but lack the bandwidth to test instructional content for comprehension and behavioral compliance of a single page unrelated to generating revenue. 
      - Comprehension of instructional text is a usability problem. News orgs are unlikely put landing pages through the testing riggors for comprehension and behavioral compliance that Source safety depends on.
      - In newsroom interviews, it has been revealed that most smaller newsrooms just copy/paste content larger news orgs already created. This validates the hypothesis that owning the creation of this content is a burden most news orgs do not want or do not have the means to own. 
+     - 2018's [Newsroom Workflkow](#) research and [Journalist Interviews](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) both revealed the above realities, and provided evidentiary depth behind a previously hypothesized need. _note: yet to link newsroom workflow synthesis outputs, or to highlight specific points of evidence in either report_
 
