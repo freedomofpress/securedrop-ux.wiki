@@ -33,6 +33,7 @@ This is a punchlist to track things we'd like to learn about in future user stud
 ** How many journalists use assistive technologies?
 
 ==Journalist Workstation UI particulars==
+* What is the possibility a freelance journalist may need access to the SecureDrop of multiple news orgs? Like "Teams" in Slack. Or, do news orgs typically restrict access to this highly sensitive material, to staff folks only? As we move towards a more distributed life and less centralized working situations, could this be a trend for scrappier news orgs in the future?
 * Really need to do base Quantitative study to get a better sense of who our users are. 
 * Things to include in future Qualitative studies
 ** General measure of comfort with Qubes OS
