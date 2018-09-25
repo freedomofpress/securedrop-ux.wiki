@@ -40,6 +40,14 @@ Team generated docs to track feature prioritization and general discussion/ideat
 
 # Design Things
 
+#### 25 Sept: Implement follow-up items and distinctions between Alpha and Beta functionality
+* Client chrome framework also updated, see [analogous client screenshots](https://drive.google.com/open?id=1zElTMzOmw6hBjUKt9RoS1zokQZpLRh-b) for reference
+  * Skype, WhatsApp, Signal, Telegram, and Proton Mail, all cited by users in research as other apps used—a consideration.
+* [Not-really-clickable wireframes](https://invis.io/74O89V3HSGU#/321759560_On_Load_-3-), use pink-arrows at top.
+
+***
+ 
+
 #### 13 Sept: Research & Design Review 
 * Research = Evidence = Informed Decisions. Quick-read findings = come one, come all! :)
   * [Findings Report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM)  
