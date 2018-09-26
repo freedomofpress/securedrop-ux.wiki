@@ -4,7 +4,7 @@
 
 ## Attending
 
--
+- @ninavizz
 
 ## Place
 
