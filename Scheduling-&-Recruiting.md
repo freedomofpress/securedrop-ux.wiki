@@ -4,10 +4,12 @@
 
 
 ## Participants
-- Incentive: gift cards ($25 or $50 cards, standard)? 
-  - Dependence on pure volunteerism introduces bias; among many broader issues with FOSS usability things. :)
+- **Incentive:** gift cards ($25 or $50 cards, standard)? 
+  - Dependence on pure volunteerism introduces behavioral bias; among many broader issues with FOSS usability things. :)
+
+
 - **Who?**
-  - Existing SD users, former SD users, future SD users?
+  -Existing SD users, former SD users, future SD users?
   - Only existing users have been recruited to date—why? Intentional? Rationale/goals, if intentional?
     - How much of FOP training is sought to guide use of software, vs OpSec principles?
     - Participant base could be significantly larger, more diverse, and findings likely stronger, if we more broadly targeted investigative journalists
