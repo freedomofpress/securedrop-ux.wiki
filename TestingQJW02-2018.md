@@ -1,5 +1,5 @@
 ## Study Materials
-- [Research Plan](https://github.com/freedomofpress/securedrop-ux/wiki#user-research)
+- [Research Plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
 - [Discussion Guide](#)
 - Online Location (?)
 
