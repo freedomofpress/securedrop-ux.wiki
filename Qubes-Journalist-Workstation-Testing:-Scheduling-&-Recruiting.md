@@ -6,11 +6,9 @@
   - How many could we fit between now and Alpha? When is Code-Freeze for Alpha?
   - How many between now and Beta? What is timeline likely to be for auditors, and is time being factored-in to allow for their changes before Beta?
 
-
 ## Participants
 - **Incentive:** gift cards ($25 or $50 cards, standard)? 
-  - Dependence on pure volunteerism introduces behavioral bias; among many broader issues with FOSS usability things. :)
-
+  - Dependence on pure volunteerism introduces behavioral bias. :)
 
 - **Who?**
   -Existing SD users, former SD users, future SD users?
