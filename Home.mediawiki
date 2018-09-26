@@ -20,6 +20,7 @@ Have a particular thing in mind you feel could benefit from some UxR love? Great
 
 == Projects ==
 * '''2018 Qubes Workstation User Testing'''
+** [[Scheduling & Recruiting]]
 ** [[TestingQJW02-2018|Round 2]]
 ** [https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563 Round 1]
 * '''[[Things-We-Want-To-Learn-About|UxR Backlog]]''': What do we want to learn about through a user research study?
