@@ -19,16 +19,16 @@ As a project brought to life by a community of generous volunteers, publicly ava
 Have a particular thing in mind you feel could benefit from some UxR love? Great! Please add it to our [[Things We Want To Learn About]] page (aka: our User Research backlog). 
 
 == Projects ==
-''—There are no current research endeavors happening at this time—''
+* '''2018 Qubes Workstation User Testing'''
+** [[TestingQJW02-2018|Round 2]]
+** [https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563 Round 1]
 * '''[[Things-We-Want-To-Learn-About|UxR Backlog]]''': What do we want to learn about through a user research study?
-* '''2018 Journalist Interviews''' 
-** [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM Findings] and [https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y data synthesis]
-** Planning and preparation pages · [[Internet-Freedom-Festival-2018|IFF planning]]
 * '''2018 Newsroom Workflow study'''
 ** Findings, workflow diagrams, and data synthesis ''linked artifacts tbd''
 ** [https://github.com/freedomofpress/securedrop-ux/wiki/Qubesclientresearch Planning and preparation]
-* '''2018 Qubes Workstation User Testing'''
-** [https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563 Round 1]
+* '''2018 Journalist Interviews''' 
+** [https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM Findings] and [https://drive.google.com/open?id=15ZQS1Z9ZnaFmes3B56nJeq_3Wkbo8B4WknslvRyri8Y data synthesis]
+** Planning and preparation pages · [[Internet-Freedom-Festival-2018|IFF planning]]
 * '''2018 Tails GUI Updater'''
 ** [[Tails-ws-gui-updater|Overview]]
 
