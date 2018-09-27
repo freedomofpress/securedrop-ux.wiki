@@ -52,6 +52,9 @@ Team generated docs to track feature prioritization and general discussion/ideat
 > <li>NOTE: Icons in the downloaded file are placeholders-only... finding the right icons.
 > <li>Team love for the Magritte-inspired Admin icon; perhaps users will share that love? 🗡 
 > <li>Team love for the loading animation. No comment on the proposed-logic of heads-up'ing users to long download times for files over 50mb
+> <li>Michael: How about different colors or canned-illustrations/emojis to delineate different users in Source list?
+> <ul><li>Convo redirects to how that could be useful for journalists to distinguish among one another.
+> <li>Nina created <a href="https://drive.google.com/open?id=174Pi1M2iVsMlwC8kROtQmaGs8P_tiLP2">these journalist weebles</a> a coupla years ago; could adapt into a series of rotating avatar placeholders for Beta, if time. Wd need to know how many journalists are typically in each SD news org, tho, and design a few more than what anticipated max is.</ul>
 ></ul>
 ></summary>
 
