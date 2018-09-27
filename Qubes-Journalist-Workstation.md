@@ -45,6 +45,18 @@ Team generated docs to track feature prioritization and general discussion/ideat
   * Skype, WhatsApp, Signal, Telegram, and Proton Mail, all cited by users in research as other apps used—a consideration.
 * [Not-really-clickable wireframes](https://invis.io/74O89V3HSGU#/321759560_On_Load_-3-), use pink-arrows at top.
 
+> <details><Summary>Feedback Highlights</Summary>
+> <ul><li> Avatar pics not in scope for Alpha, maaybe for Beta; wd create dependency on showing in Source interface, too.
+> <li>For user-account level functionality, "Sign Out" is all, for now. To change passwords, users will need to login to the web interface... so, that should at least get mentioned.
+> <li>Docs need to download and decrypt from the SVS first, then may be viewable
+> <ul><li>Simply the download can be a slow process, because of all the security measures. 100mb files can take up to an hour.
+> <li>"View All" would crash the machine, as that'd force it to open multiple disposable VMs at once... :)</ul>
+> <li>Download, Export, Save, View, etc. flow/things
+> <ul><li>"Export" means "Save," which will also prompt a dialog to ask a user if they want to save to another VM or to insert a USB drive... which  makes no sense. Erik looking into how to circumvent that.
+> </ul><li>"Show/Hide" widget in password fields, pls to have
+> <li>Currently Sources cannot submit multiple files; so rule would need to exist to show files together, if submitted w/in an hour of each other (or something). 
+> </details>
+
 ***
  
 
