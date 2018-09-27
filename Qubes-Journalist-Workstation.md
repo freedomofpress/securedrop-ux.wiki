@@ -39,6 +39,21 @@ Team generated docs to track feature prioritization and general discussion/ideat
 * Nina's [Feb 2017 wireframes](https://drive.google.com/open?id=1kYw-iSDdFKUpmR4oCRWRgN2jmfPFi7j2) for web UI that show assignment and tagging concepts
 
 # Design Things
+#### 27 Sept: Quickie team walkthrough of the past week's updates
+* Download/Save/View things updated, per Erik convo
+* Avatars removed per Jen/Erik mentions
+* Beta screen kept in first slide for reference, but otherwise this is the beginning of the split between Alpha-only and Beta-only prototypes. 
+* Remember, mind the pink arrows at the top of [this not-fully-clickable prototype](https://invis.io/SUOAITNB3VE#/322224343_On_Load_-3-_-1-). To view particulars re: file-download/save states, hot spots are all over that little area. Click on any area of the screen, and hot-spots will show in blue for where you can click to get somewhere. :)
+
+> <details><Summary>Feedback Highlights</Summary>
+> <ul><li>(Jen) Option to delete individual messages or files?
+> <ul><li>Group discussion followed, consensus that "messages" should not get cluttered with an individual-delete option, but that files should.
+> </ul>
+> <li>NOTE: Icons in the downloaded file are placeholders-only... finding the right icons.
+> <li>Team love for the Magritte-inspired Admin icon; perhaps users will share that love? 🗡 
+> <li>Team love for the loading animation. No comment on the proposed-logic of heads-up'ing users to long download times for files over 50mb
+></ul>
+></summary>
 
 #### 25 Sept: Implement follow-up items and distinctions between Alpha and Beta functionality
 * Client chrome framework also updated, see [analogous client screenshots](https://drive.google.com/open?id=1zElTMzOmw6hBjUKt9RoS1zokQZpLRh-b) for reference
