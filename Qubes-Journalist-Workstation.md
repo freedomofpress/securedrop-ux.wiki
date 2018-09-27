@@ -41,7 +41,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 # Design Things
 #### 27 Sept: Quickie team walkthrough of the past week's updates
 * Download/Save/View things updated, per Erik convo
-* Avatars removed per Jen/Erik mentions
+* Avatars removed per Jen/Erik citations of scope limitations (likely to carry into Beta)
 * Beta screen kept in first slide for reference, but otherwise this is the beginning of the split between Alpha-only and Beta-only prototypes. 
 * Remember, mind the pink arrows at the top of [this not-fully-clickable prototype](https://invis.io/SUOAITNB3VE#/322224343_On_Load_-3-_-1-). To view particulars re: file-download/save states, hot spots are all over that little area. Click on any area of the screen, and hot-spots will show in blue for where you can click to get somewhere. :)
 
