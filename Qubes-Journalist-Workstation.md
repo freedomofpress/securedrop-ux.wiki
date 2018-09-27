@@ -55,6 +55,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 > <ul><li>"Export" means "Save," which will also prompt a dialog to ask a user if they want to save to another VM or to insert a USB drive... which  makes no sense. Erik looking into how to circumvent that.
 > </ul><li>"Show/Hide" widget in password fields, pls to have
 > <li>Currently Sources cannot submit multiple files; so rule would need to exist to show files together, if submitted w/in an hour of each other (or something). 
+> <li>Team read/unread device, Erik really not into the color bars; for testing, let's at least transition to "Seen By" 
 > </details>
 
 ***
