@@ -4,6 +4,7 @@
 
 ## Attending
 @ninavizz
+@huertanix
 
 ## Place
 
