@@ -34,6 +34,7 @@ Have a particular thing in mind you feel could benefit from some UxR love? Great
 ** [[Tails-ws-gui-updater|Overview]]
 
 == Resources ==
+* [https://github.com/freedomofpress/securedrop-ux/wiki/New-Study-Template-Page New Study] template page
 * In-progress ''Source'' and ''Journalist'' persona things ''linked artifacts tbd''
 * Newsroom profiles and journey maps documenting SecureDrop workflows ''linked artifacts tbd''
 * [[Survey Resources]]
