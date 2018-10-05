@@ -26,8 +26,8 @@
 - **Wrapping-Up**
   - [ ] Complete findings/synthesis synopsis; post to wiki
   - [ ] Compose dev/design action-items; share-out where appropriate (as GitHub Issue or in UxD wiki) 
-  - [ ] Post Template Prototype to wiki
-  - [ ] Post Discussion Guide, Research Plan, Session Outline to wiki
+  - [x] Post Template Prototype to wiki
+  - [x] Post Discussion Guide, Research Plan, Session Outline to wiki
   - [ ] Everything above: final artifacts attached here as links?
   - [ ] Write/Send thank you notes to Participants
   - [ ] Get rid of this damn checklist
