@@ -30,18 +30,21 @@
   - [ ] Post Discussion Guide, Research Plan, Session Outline to wiki
   - [ ] Everything above: final artifacts attached here as links?
   - [ ] Write/Send thank you notes to Participants
+  - [ ] Get rid of this damn checklist
   - [ ] Present/debrief findings to team
   - [ ] Post findings to Gitter and Forums
 
 
 ## Study Materials
-- [Research Plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
-- [Discussion Guide](#)
-- Online Location (?)
+- [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
+- [Discussion guide & Nav Path Outline](https://docs.google.com/document/d/1O5EcsDIVfoARffUgsjCWiSJPtyHtLcN_a2ehb3Ev3ko/edit?usp=sharing)
+- [Prototype](https://invis.io/WROF204HKT3)
+- Online location _(Erik's GMeet—links vary with participant invitations)_
 
 ## Participant Recruiting
-- Do we only want to target existing SecureDrop users?
+- Existing customers, Erik handling
+- [Correspondence messaging](https://drive.google.com/open?id=1el2OGf0f0nq2KX1CeSLI_kR4eVuZt693y5wxwl7tO-A)
 
-## Synthesis
+## Findings
 - TBD
 
