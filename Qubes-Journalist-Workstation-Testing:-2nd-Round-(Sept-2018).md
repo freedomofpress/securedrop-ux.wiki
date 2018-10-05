@@ -23,8 +23,7 @@
   - [x] Per-user, customized/password-protected prototypes generated?
   - [x] Conduct sessions
   - [x] Internal post-mortem synthesis
-
--**Wrapping-Up**
+- **Wrapping-Up**
   - [ ] Complete findings/synthesis synopsis; post to wiki
   - [ ] Compose dev/design action-items; share-out where appropriate (as GitHub Issue or in UxD wiki) 
   - [ ] Post Template Prototype to wiki
