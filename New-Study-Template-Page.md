@@ -5,6 +5,7 @@
   - Timing of synthesis/findings/iteration cycles
   - How many sessions per iteration: where will the value be?
   - Participants: Customers or Non-Customers? 
+    - Persona/Profile attributes sought?
     - Compensation?
     - Waivers necessary?
     - ID tracking?
