@@ -21,13 +21,6 @@
 - Existing customers, Erik handling
 - [Correspondence messaging](https://drive.google.com/open?id=1el2OGf0f0nq2KX1CeSLI_kR4eVuZt693y5wxwl7tO-A)
 
-## Findings 
-- 2.0 Study: Week of 01 Oct
-  - (pending)
-- 2.1 Study: Week of 08 Oct
-  - tbd
-- 2.2 Study: Week of 15 Oct
-  - tbd
 
 ## Planning
 ### Checklist: 2.1 Iteration
