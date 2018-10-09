@@ -23,7 +23,7 @@
 >  <li>2-state Offline/Online banner w/ "Go Online" and "Last Refresh" and a
 > hard-refresh button, include
 >  <li>Interstitial sign-in pane between clicking the app icon and initial client
-> view
+> view; Erik's <a href="https://github.com/freedomofpress/securedrop-workstation/issues/153#issuecomment-425263554">ASCI sketch</a> for reference
 >  <li>Remove "Unread" messages from initial view in Offline mode</li> </ul>
 > </li> </ul>
 > <h2>General</h2>
