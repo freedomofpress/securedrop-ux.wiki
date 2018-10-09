@@ -23,7 +23,7 @@
 >  <li>2-state Offline/Online banner w/ "Go Online" and "Last Refresh" and a
 > hard-refresh button, include
 >  <li>Interstitial sign-in pane between clicking the app icon and initial client
-> view; Erik's <a href="https://github.com/freedomofpress/securedrop-workstation/issues/153#issuecomment-425263554">ASCI sketch</a> for reference
+> view; Erik's <a href="https://github.com/freedomofpress/securedrop-workstation/issues/153#issuecomment-425263554">ASCII sketch</a> for reference
 >  <li>Remove "Unread" messages from initial view in Offline mode</li> </ul>
 > </li> </ul>
 > <h2>General</h2>
@@ -39,7 +39,7 @@
 > <li>Idea validated that "Pick things to delete" as a dropdown item on a single
 > Source, would be useful.
 > <li><strong>Next Iteration Action(s):</strong> <ul>
->  <li>Include toast messaging—initially, for "Delete" flow, and with explicit
+>  <li>Include toast (transient notification) messaging—initially, for "Delete" flow, and with explicit
 > messaging
 >  <li>Update "Delete Source" language to "Delete Account"
 >  <li>Remove "Conversations" bucket (currently nested within Source's list)
