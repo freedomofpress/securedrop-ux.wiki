@@ -34,7 +34,7 @@
 > <li>Timestamp(s) in messaging pane too small/pale
 > <li>Discoverability issues with "Reply To" block
 > <li>Pointers on message bubbles, confusing
-> <li>"Export" more functionally clear than "Save"
+> <li>Language: "Export" more functionally clear than "Save"
 > <li>Attached file things generally clear, some bumps to smooth-out
 > <li>Idea validated that "Pick things to delete" as a dropdown item on a single
 > Source, would be useful.
