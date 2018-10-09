@@ -1,6 +1,6 @@
 ## Iterative Studies
 ### 2.1 Study: Week of 08 Oct
-- [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing%3A-2nd-Round-%28Sept-Oct-2018%29/_edit#checklist-21-iteration)
+- [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)#checklist-21-iteration)
 - [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
 - _Discussion guide & Nav Path Outline_
 - _Prototype_
@@ -89,8 +89,8 @@
 - **Wrapping-Up**
   - [ ] Complete findings/synthesis synopsis; post to wiki
   - [ ] Compose dev/design action-items; share-out where appropriate (as GitHub Issue or in UxD wiki) 
-  - [x] Post Template Prototype to wiki
-  - [x] Post Discussion Guide, Research Plan, Session Outline to wiki
+  - [ ] Post Template Prototype to wiki
+  - [ ] Post Discussion Guide, Research Plan, Session Outline to wiki
   - [ ] Everything above: final artifacts attached here as links?
   - [ ] Write/Send thank you notes to Participants
   - [ ] Get rid of this damn checklist
