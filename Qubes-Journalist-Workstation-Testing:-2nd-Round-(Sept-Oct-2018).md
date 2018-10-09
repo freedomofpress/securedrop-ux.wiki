@@ -30,7 +30,7 @@
 > <ul>
 > <li>Need messaging to confirm successful action completion, and where actions
 > took place (local, server, both)
-> <li>"Conversations" concept confusing
+> <li>"Conversations" concept confusing (Note: bucket nested within Sources list, to separate newsroom-reciprocated correspondence from un-reciprocated submissions)
 > <li>Timestamp(s) in messaging pane too small/pale
 > <li>Discoverability issues with "Reply To" block
 > <li>Pointers on message bubbles, confusing
@@ -42,7 +42,7 @@
 >  <li>Include toast messaging—initially, for "Delete" flow, and with explicit
 > messaging
 >  <li>Update "Delete Source" language to "Delete Account"
->  <li>Remove "Conversations" bucket
+>  <li>Remove "Conversations" bucket (currently nested within Source's list)
 >  <li>Simplify read/unread paradigm, with removed "offline" state and
 > "Conversations"
 >  <li>Change all uses of "Save" to "Export"
