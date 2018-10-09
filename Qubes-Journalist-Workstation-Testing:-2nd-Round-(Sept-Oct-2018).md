@@ -97,7 +97,7 @@
   - [ ] Present/debrief findings to team
   - [ ] Post findings to Gitter and Forums
 
-### The Checklist: New Study
+### The Checklist: 2.0 Study
 - **Kickoff**
   - [x] Create wiki page
   - [x] Meet to discuss goals, methods, and timing
