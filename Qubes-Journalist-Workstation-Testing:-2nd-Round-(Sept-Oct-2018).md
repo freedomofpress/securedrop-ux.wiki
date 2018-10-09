@@ -1,17 +1,58 @@
 ## Iterative Studies
 ### 2.1 Study: Week of 08 Oct
 - [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing%3A-2nd-Round-%28Sept-Oct-2018%29/_edit#checklist-21-iteration)
-- _Findings_
 - [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
 - _Discussion guide & Nav Path Outline_
 - _Prototype_
 - Online location _(Erik's GMeet—links vary with participant invitations)_
 
 ### 2.0 Study: Week of 01 Oct
-> <details><summary>Action Items</summary>
-> .
-> </details>
-- [[Findings|Findings-QJW02-02]] 
+> <details><summary>Findings & Action Items</summary>
+> <p>-</p>
+> <p><em>Hi/lo observations from testing, below. <a href="https://docs.google.com/document/d/1oDm13LbyNSee1Fxf5kKr4HUApSkyslNhhIEc-LUXN6w/edit?usp=sharing">Detailed findings are in the linked GDoc;</a> fully anonymized, and open for comments.</em></p>
+> <h2>Online/Offline</h2>
+> <ul>
+> <li>Not clear. Most significant actionable issue between both participants.
+> <li>Subtlety in colors, italicization, etc., totally washed-over both users'
+> heads
+> <li>Combined with confusion around encryption/decryption status of shown
+> content, both emerged in parallel as highest priorities for next iteration.
+> <li>Seeing unread messages in Offline mode, confusing—as workflows unlikely to
+> reproduce in reality.
+> <li><strong>Next Iteration Action(s):</strong> <ul>
+>  <li>2-state Offline/Online banner w/ "Go Online" and "Last Refresh" and a
+> hard-refresh button, include
+>  <li>Interstitial sign-in pane between clicking the app icon and initial client
+> view
+>  <li>Remove "Unread" messages from initial view in Offline mode</li> </ul>
+> </li> </ul>
+> <h2>General</h2>
+> <ul>
+> <li>Need messaging to confirm successful action completion, and where actions
+> took place (local, server, both)
+> <li>"Conversations" concept confusing
+> <li>Timestamp(s) in messaging pane too small/pale
+> <li>Discoverability issues with "Reply To" block
+> <li>Pointers on message bubbles, confusing
+> <li>"Export" more functionally clear than "Save"
+> <li>Attached file things generally clear, some bumps to smooth-out
+> <li>Idea validated that "Pick things to delete" as a dropdown item on a single
+> Source, would be useful.
+> <li><strong>Next Iteration Action(s):</strong> <ul>
+>  <li>Include toast messaging—initially, for "Delete" flow, and with explicit
+> messaging
+>  <li>Update "Delete Source" language to "Delete Account"
+>  <li>Remove "Conversations" bucket
+>  <li>Simplify read/unread paradigm, with removed "offline" state and
+> "Conversations"
+>  <li>Change all uses of "Save" to "Export"
+>  <li>Add Download icon, and omit word "Decrypt" in initial view—but note
+> decryption happening in-progress.
+>  <li>Include "Latest Action" verbiage on messaging pane timestamp, and improve
+> visible discovery
+>  <li>Include big paper-airplane-like button in "Reply To" field
+>  <li>Kill the bubble pointers, make less bubbly-looking
+> </details> 
 - [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
 - [Discussion guide & Nav Path Outline](https://docs.google.com/document/d/1O5EcsDIVfoARffUgsjCWiSJPtyHtLcN_a2ehb3Ev3ko/edit?usp=sharing)
 - [Prototype](https://invis.io/WROF204HKT3)
@@ -83,12 +124,12 @@
   - [x] Conduct sessions
   - [x] Post-session synthesis
 - **Wrapping-Up**
-  - [ ] Complete findings/synthesis synopsis; post to wiki
-  - [ ] Compose dev/design action-items; share-out where appropriate (as GitHub Issue or in UxD wiki) 
+  - [x] Complete findings/synthesis synopsis; post to wiki
+  - [x] Compose dev/design action-items; share-out where appropriate (as GitHub Issue or in UxD wiki) 
   - [x] Post Template Prototype to wiki
   - [x] Post Discussion Guide, Research Plan, Session Outline to wiki
-  - [ ] Everything above: final artifacts attached here as links?
-  - [ ] Write/Send thank you notes to Participants
+  - [x] Everything above: final artifacts attached here as links?
+  - [x] Write/Send thank you notes to Participants
   - [ ] Get rid of this damn checklist
   - [ ] Present/debrief findings to team
-  - [ ] Post findings to Gitter and Forums
+  - [x] Post findings to Gitter and Forums
