@@ -20,6 +20,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 * Feb 2018: Ideation & research began(ish)
 * August 2018: Preliminary research
 * September 2018: Nick & Nina onboarded, began Alpha 0.1 UX & QT build
+* October 2018: [2nd Research round, RITE sprints with Invision prototypes](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018))
 * Targeting...
   * Nov 01: Code freeze, to deploy Aplha 0.1 for auditor review
   * Dec 31: Alpha 0.2 MVP complete
