@@ -42,7 +42,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 #### 01 Oct: 2nd round of user testing!
 * [InVision prototype](https://invis.io/WROF204HKT3)
 * [Research project page](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018))
-> <details><Summary>Findings + Action items for next session</Summary>
+> <details><summary>Findings & Action Items</summary>
 > <p>-</p>
 > <p><em>Hi/lo observations from testing, below. <a href="https://docs.google.com/document/d/1oDm13LbyNSee1Fxf5kKr4HUApSkyslNhhIEc-LUXN6w/edit?usp=sharing">Detailed findings are in the linked GDoc;</a> fully anonymized, and open for comments.</em></p>
 > <h2>Online/Offline</h2>
@@ -65,11 +65,11 @@ Team generated docs to track feature prioritization and general discussion/ideat
 > <ul>
 > <li>Need messaging to confirm successful action completion, and where actions
 > took place (local, server, both)
-> <li>"Conversations" concept confusing
+> <li>"Conversations" concept confusing (Note: bucket nested within Sources list, to separate newsroom-reciprocated correspondence from un-reciprocated submissions)
 > <li>Timestamp(s) in messaging pane too small/pale
 > <li>Discoverability issues with "Reply To" block
 > <li>Pointers on message bubbles, confusing
-> <li>"Export" more functionally clear than "Save"
+> <li>Language: "Export" more functionally clear than "Save"
 > <li>Attached file things generally clear, some bumps to smooth-out
 > <li>Idea validated that "Pick things to delete" as a dropdown item on a single
 > Source, would be useful.
@@ -77,7 +77,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 >  <li>Include toast messaging—initially, for "Delete" flow, and with explicit
 > messaging
 >  <li>Update "Delete Source" language to "Delete Account"
->  <li>Remove "Conversations" bucket
+>  <li>Remove "Conversations" bucket (currently nested within Source's list)
 >  <li>Simplify read/unread paradigm, with removed "offline" state and
 > "Conversations"
 >  <li>Change all uses of "Save" to "Export"
@@ -87,7 +87,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 > visible discovery
 >  <li>Include big paper-airplane-like button in "Reply To" field
 >  <li>Kill the bubble pointers, make less bubbly-looking
-> </details> 
+> </details>  
 ***
 #### 27 Sept: Quickie team walkthrough of the past week's updates
 * Download/Save/View things updated, per Erik convo
