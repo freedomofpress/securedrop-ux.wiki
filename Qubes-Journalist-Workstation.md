@@ -39,6 +39,56 @@ Team generated docs to track feature prioritization and general discussion/ideat
 * Nina's [Feb 2017 wireframes](https://drive.google.com/open?id=1kYw-iSDdFKUpmR4oCRWRgN2jmfPFi7j2) for web UI that show assignment and tagging concepts
 
 # Design Things
+#### 01 Oct: 2nd round of user testing!
+* [InVision prototype](https://invis.io/WROF204HKT3)
+* [Research project page](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018))
+> <details><Summary>Findings + Action items for next session</Summary>
+> <p>-</p>
+> <p><em>Hi/lo observations from testing, below. <a href="https://docs.google.com/document/d/1oDm13LbyNSee1Fxf5kKr4HUApSkyslNhhIEc-LUXN6w/edit?usp=sharing">Detailed findings are in the linked GDoc;</a> fully anonymized, and open for comments.</em></p>
+> <h2>Online/Offline</h2>
+> <ul>
+> <li>Not clear. Most significant actionable issue between both participants.
+> <li>Subtlety in colors, italicization, etc., totally washed-over both users'
+> heads
+> <li>Combined with confusion around encryption/decryption status of shown
+> content, both emerged in parallel as highest priorities for next iteration.
+> <li>Seeing unread messages in Offline mode, confusing—as workflows unlikely to
+> reproduce in reality.
+> <li><strong>Next Iteration Action(s):</strong> <ul>
+>  <li>2-state Offline/Online banner w/ "Go Online" and "Last Refresh" and a
+> hard-refresh button, include
+>  <li>Interstitial sign-in pane between clicking the app icon and initial client
+> view; Erik's <a href="https://github.com/freedomofpress/securedrop-workstation/issues/153#issuecomment-425263554">ASCI sketch</a> for reference
+>  <li>Remove "Unread" messages from initial view in Offline mode</li> </ul>
+> </li> </ul>
+> <h2>General</h2>
+> <ul>
+> <li>Need messaging to confirm successful action completion, and where actions
+> took place (local, server, both)
+> <li>"Conversations" concept confusing
+> <li>Timestamp(s) in messaging pane too small/pale
+> <li>Discoverability issues with "Reply To" block
+> <li>Pointers on message bubbles, confusing
+> <li>"Export" more functionally clear than "Save"
+> <li>Attached file things generally clear, some bumps to smooth-out
+> <li>Idea validated that "Pick things to delete" as a dropdown item on a single
+> Source, would be useful.
+> <li><strong>Next Iteration Action(s):</strong> <ul>
+>  <li>Include toast messaging—initially, for "Delete" flow, and with explicit
+> messaging
+>  <li>Update "Delete Source" language to "Delete Account"
+>  <li>Remove "Conversations" bucket
+>  <li>Simplify read/unread paradigm, with removed "offline" state and
+> "Conversations"
+>  <li>Change all uses of "Save" to "Export"
+>  <li>Add Download icon, and omit word "Decrypt" in initial view—but note
+> decryption happening in-progress.
+>  <li>Include "Latest Action" verbiage on messaging pane timestamp, and improve
+> visible discovery
+>  <li>Include big paper-airplane-like button in "Reply To" field
+>  <li>Kill the bubble pointers, make less bubbly-looking
+> </details> 
+***
 #### 27 Sept: Quickie team walkthrough of the past week's updates
 * Download/Save/View things updated, per Erik convo
 * Avatars removed per Jen/Erik citations of scope limitations (likely to carry into Beta)
@@ -57,7 +107,7 @@ Team generated docs to track feature prioritization and general discussion/ideat
 > <li>Nina created <a href="https://drive.google.com/open?id=174Pi1M2iVsMlwC8kROtQmaGs8P_tiLP2">these journalist weebles</a> a coupla years ago; could adapt into a series of <a href="https://drive.google.com/open?id=1f3IsYq6Sb-lxUP5zQBXA4kHRovEN-1eZ">rotating avatar placeholders</a> for Beta, if time. Wd need to know how many journalists are typically in each SD news org, tho, and design a few more than what anticipated max is.</ul>
 ></ul>
 ></summary>
-
+***
 #### 25 Sept: Implement follow-up items and distinctions between Alpha and Beta functionality
 * Client chrome framework also updated, see [analogous client screenshots](https://drive.google.com/open?id=1zElTMzOmw6hBjUKt9RoS1zokQZpLRh-b) for reference
   * Skype, WhatsApp, Signal, Telegram, and Proton Mail, all cited by users in research as other apps used—a consideration.
