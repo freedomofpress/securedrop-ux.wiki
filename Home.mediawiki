@@ -60,3 +60,4 @@ Design on today's SecureDrop ''Source'' web interface and ''Journalist'' web int
 * A smattering of other pages that discuss combined design/research efforts from the past [[Journalist-interactions-with-the-journalist-interface|Journalist Interface (web) ux work]]
 === Articles + Best Practices Things ===
 * [https://medium.com/@dfeldman/writing-notifications-that-dont-suck-60a90256efe5 Notification Patterns & Copywriting]
+* [https://medium.com/@courtneyjordan/designing-for-all-users-why-you-should-care-about-color-blindness-beabd61943eb Colorblindness & Accessibility]
