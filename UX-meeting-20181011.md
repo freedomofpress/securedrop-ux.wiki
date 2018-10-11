@@ -4,7 +4,7 @@
 
 ## Attending
 
-- @ninavizz, @eloquence
+- @ninavizz, @eloquence, Saptak, @redshiftzero, Elio & Anxhelo from Ura
 
 ## Place
 
