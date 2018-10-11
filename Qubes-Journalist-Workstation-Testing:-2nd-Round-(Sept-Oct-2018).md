@@ -2,8 +2,8 @@
 ### 2.1 Study: Week of 08 Oct
 - [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)#checklist-21-iteration)
 - [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
-- _Discussion guide & Nav Path Outline_
-- _Prototype_
+- [Discussion guide & nav path outline](https://drive.google.com/open?id=1VebmOBKq9MI4xx4oTzSEuc2RYqNALTgsSdK525euc30)
+- [Invision prototype](https://invis.io/ZWOIRDBDVUM)
 - Online location _(Erik's GMeet—links vary with participant invitations)_
 
 ### 2.0 Study: Week of 01 Oct
