@@ -27,13 +27,18 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * June 2019: 1.0 Beta release
 
 # Ongoing Design Things
+#### 11 Oct: 3rd Iteration, 2nd round of user testing
+* Findings, forthcoming
+* [In-progress prototype](https://invis.io/72OJI1R8DTF#/325169623_2_New_-_DR_On-_Online) demonstrating discussed iterations
+***
+
 #### 10 Oct: Alpha Build Delivery 
 * Woo! Meeting between Jen, Nicholas, and Erik, to coordinate bridging wireframes into code
 * [Nina's mockup](https://drive.google.com/open?id=11XKCSKmyt9T3j3Vg1tBDQyLQS76Odmx4) to eliminate far-left column on wireframes to simplify Alpha GUI to meet MVP reqs for auditors
 * [GDoc with dummy content](https://docs.google.com/document/d/16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg/edit?usp=sharing), for prototypes and live build
 ***
 
-#### 10 Oct: 2nd round of user testing, 2nd Iteration
+#### 10 Oct: 2nd Iteration, 2nd round of user testing
 * [InVision prototype](https://invis.io/ZWOIRDBDVUM) for testing this week with 4 users from 2 newsrooms
 * TBD: _2nd Iteration Findings & Action Items_
 ***
