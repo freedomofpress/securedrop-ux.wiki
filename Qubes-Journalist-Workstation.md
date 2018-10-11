@@ -2,19 +2,18 @@
 #### Current web-based Journalist experience is cumbersome and time-intensive.
 Multi-device (6!) experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
 
-<details><summary>Read More</summary>
-Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to influence source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive. Current architectyure's encryption needs additionally block viewing of contextually relevant metadata, hypothesized to force the creation a manual-spreadsheet "log" to overcome.
-</details>
+> <details><summary>Read More</summary>
+> Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to influence source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive. Current architectyure's encryption needs additionally block viewing of contextually relevant metadata, hypothesized to force the creation a manual-spreadsheet "log" to overcome.
+> </details>
 
 ## Solution 
 #### Unified client-based GUI experience in [Qubes OS](https://www.qubes-os.org/getting-started/) that will require only one laptop—no separate boot USBs—as an alternative resource for newsrooms & journalists.
 Through use of the QubesOS and its Virtual Machine goodness, today's dependence on multiple hardware touchpoints and software context-shifts each unique task will be eliminated to offer a more natural correspondence experience for our non-technical end users. Today's Journalist web UI will continue to exist, through at least the end of 2019.
-<details>
-<summary> Read More </summary>
-<p>The Qubes OS that overcomes today's hardware/software security requirements with multiple VMs on one laptop. Within a VM journalists will be able browse, read, and manage fully decrypted Source submissions in a client app that matches common mental models for messaging.</p> 
-
-<p>Documents will be a click away from being viewed in a [Qubes' Dispoable VM window](https://www.qubes-os.org/doc/dispvm/), and the "Open Document" interaction pattern will seamlessly decrypt docs—additionally relieving that cognitive burden from users. Today's web UI will continue to exist, through at least the end of 2019. Should users desire to keep maintaining a spreadsheet log, that can also be done through a different VM on the same laptop, and with cut-and-paste.</p>
-</details>
+> <details>
+> <summary> Read More </summary>
+> <p>The Qubes OS that overcomes today's hardware/software security requirements with multiple VMs on one laptop. Within a VM journalists will be able browse, read, and manage fully decrypted Source submissions in a client app that matches common mental models for messaging.</p> 
+> <p>Documents will be a click away from being viewed in a [Qubes' Dispoable VM window](https://www.qubes-os.org/doc/dispvm/), and the "Open Document" interaction pattern will seamlessly decrypt docs—additionally relieving that cognitive burden from users. Today's web UI will continue to exist, through at least the end of 2019. Should users desire to keep maintaining a spreadsheet log, that can also be done through a different VM on the same laptop, and with cut-and-paste.</p>
+> </details>
 
 ## Timeline
 * Feb 2018: Ideation & research began(ish)
@@ -27,23 +26,22 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * Feb 2019: Pilot testing
   * June 2019: 1.0 Beta release
 
-## Project Inputs
-Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
-* The [findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *__2018's Journalist Discovery interviews__*
-* Findings report (tbd) and workflow diagrams (tbd) from *__2018's Newsroom Discovery interviews__*
-* [Loose findings & interactive wireframes](https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563) from *__August 2018's Preliminary Journalist Workstation usability study__*.
+# Ongoing Design Things
+#### 10 Oct: Alpha Build Delivery 
+* Woo! Meeting between Jen, Nicholas, and Erik, to coordinate bridging wireframes into code
+* [Nina's mockup](https://drive.google.com/open?id=11XKCSKmyt9T3j3Vg1tBDQyLQS76Odmx4) to eliminate far-left column on wireframes to simplify Alpha GUI to meet MVP reqs for auditors
+* [GDoc with dummy content](https://docs.google.com/document/d/16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg/edit?usp=sharing), for prototypes and live build
+***
 
-Team generated docs to track feature prioritization and general discussion/ideation:
-* Erik/Jen's preliminary [User Stories spreadsheet](https://drive.google.com/open?id=1DQEQp-0e6zN-pCPa0qqY-MGtmpc2SN5mzUsR4nEkpCQ).
-* Early (Apr 2018) [GitHub Issue discussion](https://github.com/freedomofpress/securedrop-workstation/issues/89) re: Qubes GUI opportunities, w/ Jen mockups
-* As general *reference* a [collection of static screenshots](https://drive.google.com/open?id=1zElTMzOmw6hBjUKt9RoS1zokQZpLRh-b) of existing and speculated messaging apps. Good to see how different variations on a theme can be executed, and more efficient than experimenting with a thousand things other people have already done.
-* Nina's [Feb 2017 wireframes](https://drive.google.com/open?id=1kYw-iSDdFKUpmR4oCRWRgN2jmfPFi7j2) for web UI that show assignment and tagging concepts
+#### 10 Oct: 2nd round of user testing, 2nd Iteration
+* [InVision prototype](https://invis.io/ZWOIRDBDVUM) for testing this week with 4 users from 2 newsrooms
+* TBD: _2nd Iteration Findings & Action Items_
+***
 
-# Design Things
-#### 01 Oct: 2nd round of user testing!
-* [InVision prototype](https://invis.io/WROF204HKT3)
-* [Research project page](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018))
-> <details><summary>Findings & Action Items</summary>
+#### 01 Oct: 2nd round of user testing begins
+* [InVision prototype](https://invis.io/WROF204HKT3) for the 1st iteration, tested with 2 users from 2 newsrooms
+* [2-4 RITE studies](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)) will be conducted through October and early November. More about [RITE testing](https://uxmag.com/articles/the-rite-way-to-prototype).
+> <details><summary>1st Iteration: Findings & Action Items</summary>
 > <p>-</p>
 > <p><em>Hi/lo observations from testing, below. <a href="https://docs.google.com/document/d/1oDm13LbyNSee1Fxf5kKr4HUApSkyslNhhIEc-LUXN6w/edit?usp=sharing">Detailed findings are in the linked GDoc;</a> fully anonymized, and open for comments.</em></p>
 > <h2>Online/Offline</h2>
@@ -373,3 +371,16 @@ Nina presented [this PDF](https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBN
 > <li>Erik shares hypothesis that today's spreadsheet logs a likely process hack to assist journalists track who communicated about what, given inability to see anything from Sources today via decryption/encryption flows; interested to probe on in further research.
 > <ul>
 > </details>
+
+
+## Early Project Inputs
+Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
+* The [findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *__2018's Journalist Discovery interviews__*
+* Findings report (tbd) and workflow diagrams (tbd) from *__2018's Newsroom Discovery interviews__*
+* [Loose findings & interactive wireframes](https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563) from *__August 2018's Preliminary Journalist Workstation usability study__*.
+
+Team generated docs to track feature prioritization and general discussion/ideation:
+* Erik/Jen's preliminary [User Stories spreadsheet](https://drive.google.com/open?id=1DQEQp-0e6zN-pCPa0qqY-MGtmpc2SN5mzUsR4nEkpCQ).
+* Early (Apr 2018) [GitHub Issue discussion](https://github.com/freedomofpress/securedrop-workstation/issues/89) re: Qubes GUI opportunities, w/ Jen mockups
+* As general *reference* a [collection of static screenshots](https://drive.google.com/open?id=1zElTMzOmw6hBjUKt9RoS1zokQZpLRh-b) of existing and speculated messaging apps. Good to see how different variations on a theme can be executed, and more efficient than experimenting with a thousand things other people have already done.
+* Nina's [Feb 2017 wireframes](https://drive.google.com/open?id=1kYw-iSDdFKUpmR4oCRWRgN2jmfPFi7j2) for web UI that show assignment and tagging concepts
