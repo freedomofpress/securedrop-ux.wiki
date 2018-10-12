@@ -31,7 +31,8 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 * TBD user scheduling for this round
 * [In-progress prototype](https://invis.io/72OJI1R8DTF) demonstrating discussed iterations
   * Sign-In and online/offline further refined from iteration shown on the 10th
-  * Open, download, and export files via Source _**benign artichoke**_
+  * Open, download, and export files via Source _**benign artichoke**_ 
+    * Note: There are 4 separate chunks of the knows-no-states prototype, for _**benign artichoke**_. You will want to first click on all the Sources in the left pane so that they all show as "read." Once there are no more Source submissions marked _new_ and you are still in Online mode, the detailed file functionality for _**benign artichoke's**_ will be available. For Monday's session, I'll be making updates over the weekend to make all user actions for that instance of _**benign artichoke**_ live, in addition to some further refinements to the Export flows—just now discussed with Erik. Ohai, condensed testing/iteration schedule to get 'er squeaky-usable for the Auditor release! :)
   * If interested in browsing screens outside clickthrough capabilities, click on the pale Invision icon in the lower-left to see all screens in the prototype in a gallery view
   * Yet to compose bulleted findings and action-items list from the 10th's sessions; once those are done, a "to do" will be composed... (and I know, the Qubes OS background on the prototype needs to be updated to reflect the toolbar at the top—it's on mi list!)
 ***
