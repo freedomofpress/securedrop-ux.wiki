@@ -29,7 +29,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 # Ongoing Design Things
 #### 11 Oct: 3rd Iteration, 2nd round of user testing
 * TBD user scheduling for this round
-* [In-progress prototype](https://invis.io/72OJI1R8DTF#/325169623_2_New_-_DR_On-_Online) demonstrating discussed iterations
+* [In-progress prototype](https://invis.io/72OJI1R8DTF) demonstrating discussed iterations
   * Sign-In and online/offline further refined from iteration shown on the 10th
   * Open, download, and export files via Source _**benign artichoke**_
   * If interested in browsing screens outside clickthrough capabilities, click on the pale Invision icon in the lower-left to see all screens in the prototype in a gallery view
