@@ -33,7 +33,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * Sign-In and online/offline further refined from iteration shown on the 10th
   * Open, download, and export files via Source _**benign artichoke**_
   * If interested in browsing screens outside clickthrough capabilities, click on the pale Invision icon in the lower-left to see all screens in the prototype in a gallery view
-  * Yet to compose bulleted findings and action-items list from the 10th's sessions; once those are done, a "to do" will be composed...
+  * Yet to compose bulleted findings and action-items list from the 10th's sessions; once those are done, a "to do" will be composed... (and I know, the Qubes OS background on the prototype needs to be updated to reflect the toolbar at the top—it's on mi list!)
 ***
 
 #### 10 Oct: Alpha Build Delivery 
