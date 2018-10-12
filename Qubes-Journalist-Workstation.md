@@ -30,6 +30,10 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 #### 11 Oct: 3rd Iteration, 2nd round of user testing
 * TBD user scheduling for this round
 * [In-progress prototype](https://invis.io/72OJI1R8DTF#/325169623_2_New_-_DR_On-_Online) demonstrating discussed iterations
+  * Sign-In and online/offline further refined from iteration shown on the 10th
+  * Open, download, and export files via Source _**benign artichoke**_
+  * Click on the pale Invision icon in the lower-left, to see all screens in the prototype in a gallery view
+  * Yet to compose bulleted findings and action-items list from the 10th's sessions; once those are done, a "to do" will be composed...
 ***
 
 #### 10 Oct: Alpha Build Delivery 
@@ -40,6 +44,8 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 
 #### 10 Oct: 2nd Iteration, 2nd round of user testing
 * [InVision prototype](https://invis.io/ZWOIRDBDVUM) for testing this week with 4 users from 2 newsrooms
+  * Online/Offline updated to offer more clarity to users
+  * Other assorted updates viewable in "Findings and Action Items" from prior session
 * TBD: _2nd Iteration Findings & Action Items_
 ***
 
