@@ -50,7 +50,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 * Export & Save functionality, introduced with last participant
 * Most recent [Invision prototype](https://invis.io/72OJI1R8DTF) tested against (updated through 2.1 sprint 3x w/ minor tweeks)
 * Findings Report (3pg GDoc)
-> <details><summary>2nd Iteration: Findings & Action Items</summary>.</details>
+> <details><summary>2.1 UxR Sprint: Findings & Action Items</summary>.</details>
 ***
 
 #### 11 Oct: 2.1 UxR sprint, continued 
