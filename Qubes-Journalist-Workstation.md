@@ -30,12 +30,17 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 #### 17 Oct: 2.2 UxR sprint 
 * 1 user, 1 newsroom
   * More participants TBD
-* Invision prototype updated from the 2.1 UxR sprint as follows:
-- [ ] Add toast messaging for opening disp-VMs and delete
-- [ ] Refinements to Attach USB wizard(ish)
-- [ ] Add "Welcome!" message from Support
+* Invision prototype TBD
+
+**Prototype updated from the 2.1 UxR sprint as follows:**
+- [ ] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
+- [ ] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
+- [x] Add ["Welcome!" message](https://drive.google.com/open?id=1TH8LwwfqkX7PW89prL1GzjLd7-KU-98Q) from Support
+<br/>_Issue: Users confused seeing "Read" messages they've never before seen. Users also continue to be confused with concept of an "integrated" workstation, and hypothesis is that this will be more effective than more blathering from Nina at the beginning._
 - [ ] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
 - [ ] Add "Seen By" in Beta screen
+- [x] Update [available "Export" window ](https://drive.google.com/open?id=1tfjIBjdgIMecG3jdoJk2OPLhoErD3gnl) functionality
+
 
 ***
 
