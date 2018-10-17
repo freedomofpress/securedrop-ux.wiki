@@ -27,14 +27,34 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * June 2019: 1.0 Beta release
 
 # Ongoing Design Things
-#### 11 Oct: 3rd Iteration, 2nd round of user testing
-* TBD user scheduling for this round
-* [In-progress prototype](https://invis.io/72OJI1R8DTF) demonstrating discussed iterations
-  * Sign-In and online/offline further refined from iteration shown on the 10th
-  * Open, download, and export files via Source _**benign artichoke**_ 
-    * Note: There are 4 separate chunks of the knows-no-states prototype, for _**benign artichoke**_. You will want to first click on all the Sources in the left pane so that they all show as "read." Once there are no more Source submissions marked _new_ and you are still in Online mode, the detailed file functionality for _**benign artichoke's**_ will be available. For Monday's session, I'll be making updates over the weekend to make all user actions for that instance of _**benign artichoke**_ live, in addition to some further refinements to the Export flows—just now discussed with Erik. Ohai, condensed testing/iteration schedule to get 'er squeaky-usable for the Auditor release! :)
-  * If interested in browsing screens outside clickthrough capabilities, click on the pale Invision icon in the lower-left to see all screens in the prototype in a gallery view
-  * Yet to compose bulleted findings and action-items list from the 10th's sessions; once those are done, a "to do" will be composed... (and I know, the Qubes OS background on the prototype needs to be updated to reflect the toolbar at the top—it's on mi list!)
+#### 17 Oct: 2.2 UxR sprint 
+* 1 user, 1 newsroom
+  * More participants TBD
+* Invision prototype updated from the 2.1 UxR sprint as follows:
+- [ ] Add toast messaging for opening disp-VMs and delete
+- [ ] Refinements to Attach USB wizard(ish)
+- [ ] Add "Welcome!" message from Support
+- [ ] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
+- [ ] Add "Seen By" in Beta screen
+
+***
+
+#### 16 Oct: Findings & Action Items from 2.1 UxR sprint (Oct 10th, 11th, and 15th)
+* 5 users, 3 newsrooms
+* Focus on Online/Offline, Sign In, and overall comprehension of what's being looked at  
+* Export & Save functionality, introduced with last participant
+* Most recent [Invision prototype](https://invis.io/72OJI1R8DTF) tested against (updated through 2.1 sprint 3x w/ minor tweeks)
+* Findings Report (3pg GDoc)
+> <details><summary>2nd Iteration: Findings & Action Items</summary>.</details>
+***
+
+#### 11 Oct: 2.1 UxR sprint, continued 
+* 2 users, same newsroom
+* [Invision prototype](https://invis.io/72OJI1R8DTF) _note: linked prototype includes file viewing/exporting functionality that was not shown or reviewed in research sessions_
+  * Remove re-authentication when a user signs-in, goes offline, then goes back online
+  * Updated read/unread pattern to load first-view upon sign-in with selected message being the most recent "Read," with all unreads shown above
+  * Tweaked to language on files in all states
+  * Tweaked language on offline/online banner to improve comprehension and actionability
 ***
 
 #### 10 Oct: Alpha Build Delivery 
@@ -43,16 +63,17 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 * [GDoc with dummy content](https://docs.google.com/document/d/16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg/edit?usp=sharing), for prototypes and live build
 ***
 
-#### 10 Oct: 2nd Iteration, 2nd round of user testing
-* [InVision prototype](https://invis.io/ZWOIRDBDVUM) for testing this week with 4 users from 2 newsrooms
-  * Online/Offline updated to offer more clarity to users
+#### 10 Oct: 2.1 UxR sprint
+* Sprint conducted across 3 days of testing
+* [Invision prototype](https://invis.io/ZWOIRDBDVUM) for testing today with 2 users from 2 newsrooms
+  * Online/Offline redone to offer more clarity to users
   * Other assorted updates viewable in "Findings and Action Items" from prior session
-* TBD: _2nd Iteration Findings & Action Items_
 ***
 
-#### 01 Oct: 2nd round of user testing begins
-* [InVision prototype](https://invis.io/WROF204HKT3) for the 1st iteration, tested with 2 users from 2 newsrooms
+#### 01 Oct: 2nd Round of UxR Testing Begins
 * [2-4 RITE studies](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)) will be conducted through October and early November. More about [RITE testing](https://uxmag.com/articles/the-rite-way-to-prototype).
+  * Testing segmented into "sprints" numbered similarly to software releases, to group participants viewing similar features/functionality to facilitate iteration and reporting.
+* [Invision prototype](https://invis.io/WROF204HKT3) for the 2.0 UxR sprint, tested with 2 users from 2 newsrooms.
 > <details><summary>1st Iteration: Findings & Action Items</summary>
 > <p>-</p>
 > <p><em>Hi/lo observations from testing, below. <a href="https://docs.google.com/document/d/1oDm13LbyNSee1Fxf5kKr4HUApSkyslNhhIEc-LUXN6w/edit?usp=sharing">Detailed findings are in the linked GDoc;</a> fully anonymized, and open for comments.</em></p>
