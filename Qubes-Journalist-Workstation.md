@@ -26,6 +26,10 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * Feb 2019: Pilot testing
   * June 2019: 1.0 Beta release
 
+## Static Artifacts
+* [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
+  * What is the status of something in testing? What is its priority? 
+
 # Ongoing Design Things
 #### 17 Oct: 2.2 UxR sprint 
 * 1 user, 1 newsroom
