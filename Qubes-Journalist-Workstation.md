@@ -36,16 +36,21 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * More participants TBD
 * Invision prototype TBD
 
-**Prototype updated from the 2.1 UxR sprint as follows:**
+**Prototype to be updated from the 2.1 UxR sprint as follows:**
+(list in progress)
 - [ ] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
 - [ ] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
-- [x] Add ["Welcome!" message](https://drive.google.com/open?id=1TH8LwwfqkX7PW89prL1GzjLd7-KU-98Q) from Support
-<br/>_Issue: Users confused seeing "Read" messages they've never before seen. Users also continue to be confused with concept of an "integrated" workstation, and hypothesis is that this will be more effective than more blathering from Nina at the beginning._
 - [ ] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
 - [ ] Add "Seen By" in Beta screen
 - [x] Update [available "Export" window ](https://drive.google.com/open?id=1tfjIBjdgIMecG3jdoJk2OPLhoErD3gnl) functionality
-
-
+* Problem: Users confused with regards to what is encrypted/decrypted and downloaded, and when.
+  * Iterative Solution: Update "Refresh" text throughout processes to better communicate to users what's going on and when
+    * When downloading messages from server
+    * When decrypting messages
+    * Possibly to tweak "Last Refresh" details to include decryption/download language
+  * Iterative Solution: To discuss with Jen, timing/lag wrt decrypting message text upon load—if it makes sense, will add grey-bars indicating activity where preview text should be in Sources List pane.
+* Problem: Users confused by many things upon entering prototype; "I see read/unread but don't remember having seen those Sources before," when do I take files to the SVS, etc.
+  * Iterative Solution: Update framing of prototype/session in script.
 ***
 
 #### 16 Oct: Findings & Action Items from 2.1 UxR sprint (Oct 10th, 11th, and 15th)
