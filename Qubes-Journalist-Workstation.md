@@ -43,6 +43,8 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 - [ ] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
 - [ ] Add "Seen By" in Beta screen
 - [x] Update [available "Export" window ](https://drive.google.com/open?id=1tfjIBjdgIMecG3jdoJk2OPLhoErD3gnl) functionality
+* Problem: User expectations management remains incomplete
+  * Iterative Solution: Add more toast messages where appropriate—confirm delete action, and what was deleted; confirm downloaded files?; when opening disposable VMs (see above), etc.
 * Problem: Users confused with regards to what is encrypted/decrypted and downloaded, and when.
   * Iterative Solution: Update "Refresh" text throughout processes to better communicate to users what's going on and when
     * When downloading messages from server
