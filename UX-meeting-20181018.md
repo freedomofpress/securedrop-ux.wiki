@@ -27,6 +27,8 @@ https://meet.jit.si/QuickWizardsDanceHigh
   * Now calling 'rounds within this round' of testing "UxR Sprints," unless anyone objects?
     * Just closed 2.1 UxR sprint, Friday beginning 2.2 UxR Sprint with our first participant in that block; yet to publish report on 2.1 sprint, but will be doing that today.
   * Lots of updates to GitHub project page—including above noted references
+  * Now using "Issues" to track tangential UxR and UX things unrelated to stuff being created for current build.
+    * Shared "Issue" on recruitment page; Jen said she'd take a spin through existing novella to add her exit contribs
   * Spreadsheet! Jen digs it (earned a 'woah,' heh), will keep updating it! 
     * Tracks concepts/features in wireframe(s) prototype and user validation status in testing
   * Open questions for Jen wrt technical feasibility/clarification things
@@ -51,6 +53,4 @@ Please add your agenda requirements -
     * Can Qubes sniff & communicate with app, dependencies for [this dialog](https://drive.google.com/open?id=1OLWBCEiOV6npHj5VL0bVNRHwny2ZDcKI) (minus the bagpiping fool)?
   * Show-n-crit latest prototype?
 * New participants call for research as GH issue in UX Wiki repo
-- 2
-- 3
-- n
+
