@@ -26,10 +26,10 @@ https://meet.jit.si/QuickWizardsDanceHigh
 * **Nina presented Qubes Workstation updates**
   * Now calling 'rounds within this round' of testing "UxR Sprints," unless anyone objects?
     * Just closed 2.1 UxR sprint, Friday beginning 2.2 UxR Sprint with our first participant in that block; yet to publish report on 2.1 sprint, but will be doing that today.
-  * Lots of updates to GitHub project page—including above noted references
+  * Lots of updates to [GitHub project page](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation)—including above noted references
   * Now using "Issues" to track tangential UxR and UX things unrelated to stuff being created for current build.
-    * Shared "Issue" on recruitment page; Jen said she'd take a spin through existing novella to add her exit contribs
-  * Spreadsheet! Jen digs it (earned a 'woah,' heh), will keep updating it! 
+    * Shared ["Issue" re: UxR Participant Recruiting page](https://github.com/freedomofpress/securedrop-ux/issues/2); Jen said she'd take a spin through existing top-of-page novella to add her exit contribs
+  * [Spreadsheet!](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing) Jen digs it (earned a #jenwoah), will keep updating it! 
     * Tracks concepts/features in wireframe(s) prototype and user validation status in testing
   * Open questions for Jen wrt technical feasibility/clarification things
     * Decryption/Download of new messages lag
