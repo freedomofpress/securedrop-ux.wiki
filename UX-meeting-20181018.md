@@ -12,7 +12,7 @@ https://meet.jit.si/QuickWizardsDanceHigh
 
 
 # Notes
-* **Anxhelo presented styleguide updates**
+* **Anxhelo presented [styleguide](https://uracreative.github.io/securedrop-styleguide) updates**
   * Code snippets added; visible when user clicks on element
     * Feedback: snippets not discoverable enough (Saptak), "Code Snippet" as a text link would be a more discoverable prompt—especially for new or infrequent contributors (Nina)
   * Colors updated! 
@@ -34,9 +34,9 @@ https://meet.jit.si/QuickWizardsDanceHigh
   * Open questions for Jen wrt technical feasibility/clarification things
     * Decryption/Download of new messages lag
       * YES, that is a thing we will need to design for. Predicted fetch/decrypt/display lag of message content is likely to be 1-2 seconds a-la TOR. 
-    * Client awareness of USBs attached to its VM?
+    * Client awareness of [USBs attached to its VM?](https://projects.invisionapp.com/share/72OJI1R8DTF#/screens/325209599)?
       * Yep, totally can do—design for it. 
-    * Client/VM communication wrt ## of Disp-VMs currently open?
+    * Client/VM communication wrt [## of DispVMs currently open](https://drive.google.com/open?id=1OLWBCEiOV6npHj5VL0bVNRHwny2ZDcKI)?
       * Technically difficult, but entirely possible. Involves part of Qubes that's buggy, and Jen recently filed a ticket against w/ them. TBD, but for now consider in-scope.
 
 
