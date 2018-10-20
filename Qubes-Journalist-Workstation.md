@@ -31,19 +31,38 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * What is the status of something in testing? What is its priority? 
 
 # Ongoing Design Things
+#### 24 Oct: 2.2 UxR sprint 
+* Open Issues:
+  * @redshiftzero to inventory error messaging to begin building-in at some point
+  * Need to break-out bits of prototype to attach to GH Issues for open items Nicholas/team are working on
+
+**Prototype Updates To-Do**
+- [ ] Add time-based elements to prototype so user can self-nav the full session
+- [ ] Add "Seen By" in Beta screen
+- [ ] Add "delete" flow
+- [ ] Add file and Source "more" dropdowns
+- [ ] Remove bulk of offline screens/functionality; offline mode has been validated as adequate & de-prioritized
+- [ ] If Invision Studio supports text fields, see about giving password show/hide control functionality
+- [ ] If Invision Studio supports text fields, see about adding error messaging to login
+
+
+* 1 user, 1 newsroom
 #### 17 Oct: 2.2 UxR sprint 
 * 1 user, 1 newsroom
   * More participants TBD
-* Invision prototype TBD
+* [Invision prototype](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
+  * Note: at end of discussion guide below, nav-paths are outlined.
+  * Primary updates to this prototype were addition of activity messaging and attach-USB wizard(ish)
+* [Updated discussion guide](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
 
 **Prototype to be updated from the 2.1 UxR sprint as follows:**
 (list in progress)
-- [ ] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
-- [ ] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
-- [ ] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
+- [x] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
+- [x] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
+- [x] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
 - [ ] Add "Seen By" in Beta screen
 - [x] Update [available "Export" window ](https://drive.google.com/open?id=1tfjIBjdgIMecG3jdoJk2OPLhoErD3gnl) functionality
-- [ ] Add Refresh-bar messaging wrt downloading/decrypting, and grey bars over preview text while things decrypt
+- [x] Add Refresh-bar messaging wrt downloading/decrypting, and grey bars over preview text while things decrypt
 
 **Running Themes To Address**
 * Problem: User expectations management remains incomplete
