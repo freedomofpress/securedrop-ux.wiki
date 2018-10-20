@@ -32,6 +32,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 
 # Ongoing Design Things
 #### 24 Oct: 2.2 UxR sprint 
+* 1 user, 1 newsroom
 * Open Issues:
   * Jen to inventory error messaging to begin building-in at some point
   * Need to break-out bits of prototype to attach to GH Issues for open items Nicholas/team are working on
@@ -46,7 +47,6 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 - [ ] If Invision Studio supports text fields, see about adding error messaging to login
 ***
 
-* 1 user, 1 newsroom
 #### 17 Oct: 2.2 UxR sprint 
 * 1 user, 1 newsroom
   * More participants TBD
@@ -54,6 +54,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * Note: at end of discussion guide below, nav-paths are outlined.
   * Primary updates to this prototype were addition of activity messaging and attach-USB wizard(ish)
 * [Updated discussion guide](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
+* Random 'cc to @heartsucker to let him know this page exists with these things on it, however useful it may or may not be—Hi Erik! 💃 
 
 **Prototype to be updated from the 2.1 UxR sprint as follows:**
 (list in progress)
