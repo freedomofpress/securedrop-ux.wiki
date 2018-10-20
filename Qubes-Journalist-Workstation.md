@@ -21,7 +21,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 * September 2018: Nick & Nina onboarded, began Alpha 0.1 UX & QT build
 * October 2018: [2nd Research round, RITE sprints with Invision prototypes](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018))
 * Targeting...
-  * Nov 01: Code freeze, to deploy Aplha 0.1 for auditor review
+  * Nov 07: (targeted) Code freeze, to deploy Aplha 0.1 for auditor review
   * Dec 31: Alpha 0.2 MVP complete
   * Feb 2019: Pilot testing
   * June 2019: 1.0 Beta release
@@ -33,7 +33,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 # Ongoing Design Things
 #### 24 Oct: 2.2 UxR sprint 
 * Open Issues:
-  * @redshiftzero to inventory error messaging to begin building-in at some point
+  * Jen to inventory error messaging to begin building-in at some point
   * Need to break-out bits of prototype to attach to GH Issues for open items Nicholas/team are working on
 
 **Prototype Updates To-Do**
@@ -44,7 +44,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 - [ ] Remove bulk of offline screens/functionality; offline mode has been validated as adequate & de-prioritized
 - [ ] If Invision Studio supports text fields, see about giving password show/hide control functionality
 - [ ] If Invision Studio supports text fields, see about adding error messaging to login
-
+***
 
 * 1 user, 1 newsroom
 #### 17 Oct: 2.2 UxR sprint 
