@@ -54,7 +54,6 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * Note: at end of discussion guide below, nav-paths are outlined.
   * Primary updates to this prototype were addition of activity messaging and attach-USB wizard(ish)
 * [Updated discussion guide](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
-* Random 'cc to @heartsucker to let him know this page exists with these things on it, however useful it may or may not be—Hi Erik! 💃 
 
 **Prototype to be updated from the 2.1 UxR sprint as follows:**
 (list in progress)
