@@ -1,8 +1,12 @@
 ## Eight users, to date. They break-down, accordingly:
-* Majority so far have been mid-aged, mid/late career newsroom vets. 
+* Majority so far have been mid-aged, mid/late career newsroom vets. Even the IT and support folks.
 * Three major newsrooms, two non-profits, and one imprint(?) newsroom.
-* 1/4 of our participants were women, 1 was a European PoC, and 1 an American PoC 
-* To date we have not tested with any "Expert" or "Not Comfortable" users; those values are null, but shown in the Tech Savvy chart as representative values.
+* 1/4 of our participants were women, 1 a European PoC, and 1 an American PoC. 
+* Every-other-week appears to be the average rate at which participants check their current SDs.
+  * Two newsrooms check very infrequently, and the rest between every few days and every day.
+* To date we have not tested with any "Expert" or "Not Comfortable" users; those values are null, but shown in the Tech Savvy chart as representative values. Values were also assigned to users post-mortem, not self-assigned.
+* [Tracking of Users and Issues](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing) in more detail.
+
 
 <table>
 <tr>
