@@ -1,3 +1,14 @@
+## Eight users, to date. They break-down, accordingly:
+<table>
+<tr>
+<td><img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSeStC8Wd_rx-b_KLysPq9j-OZs0BR8lvPx5YcoCzelMRU3-sONPj0sUkaZeiwf-y1J3HSaJ6lHNAys/pubchart?oid=1325033565&amp;format=image"></td> 
+
+<td><img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSeStC8Wd_rx-b_KLysPq9j-OZs0BR8lvPx5YcoCzelMRU3-sONPj0sUkaZeiwf-y1J3HSaJ6lHNAys/pubchart?oid=1709490558&amp;format=image"></td>
+
+<td><img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSeStC8Wd_rx-b_KLysPq9j-OZs0BR8lvPx5YcoCzelMRU3-sONPj0sUkaZeiwf-y1J3HSaJ6lHNAys/pubchart?oid=382135215&format=image"></td>
+</tr>
+</table>
+
 ## Iterative Studies
 ### 2.1 Study: Week of 08 Oct
 - [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)#checklist-21-iteration)
