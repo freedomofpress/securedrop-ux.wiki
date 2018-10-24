@@ -1,4 +1,9 @@
 ## Eight users, to date. They break-down, accordingly:
+* Majority so far have been mid-aged, mid/late career newsroom vets. 
+* Three major newsrooms, two non-profits, and one imprint(?) newsroom.
+* 1/4 of our participants were women, 1 was a European PoC, and 1 an American PoC 
+* To date we have not tested with any "Expert" or "Not Comfortable" users; those values are null, but shown in the Tech Savvy chart as representative values.
+
 <table>
 <tr>
 <td><img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSeStC8Wd_rx-b_KLysPq9j-OZs0BR8lvPx5YcoCzelMRU3-sONPj0sUkaZeiwf-y1J3HSaJ6lHNAys/pubchart?oid=1325033565&amp;format=image"></td> 
@@ -8,6 +13,7 @@
 <td><img src="https://docs.google.com/spreadsheets/d/e/2PACX-1vSeStC8Wd_rx-b_KLysPq9j-OZs0BR8lvPx5YcoCzelMRU3-sONPj0sUkaZeiwf-y1J3HSaJ6lHNAys/pubchart?oid=382135215&format=image"></td>
 </tr>
 </table>
+
 
 ## Iterative Studies
 ### 2.1 Study: Week of 08 Oct
