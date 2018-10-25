@@ -11,6 +11,8 @@
 https://meet.jit.si/QuickWizardsDanceHigh
 
 # Notes
+### Jaysinh intro/welcome
+* Jaysinh—newish dev contributor—attended to get a lay of the land. Expressed team congtrats for 10.0 release. 
 
 ### Qubes Template Updates: User impacts & engagement approach
 Mickael attended meeting to raise concerns encountered in https://github.com/freedomofpress/securedrop-workstation/pull/172. To summarize: to properly manage technical threats, workstation Template updates need to happen as often as possible—and upon completion, users will need to reboot the machine. These updates are set to happen automatically, and as such will happen whenever the team is ready to push them.
