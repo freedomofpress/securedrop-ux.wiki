@@ -19,7 +19,7 @@ Mickael attended meeting to raise concerns encountered in https://github.com/fre
 
 **TL;DR Action items:**
 * Nina to include Client functionality of that dialog in user stories spreadsheet as Beta (tentative) must-do.
-  * Messaging need: "Hey user, Qubes just finished installing an auto-update to Qubes from the SecureDrop team. You need to reboot your machine to complete its installation." Objective: get users to reboot machines.
+  * Messaging need: "Hey user, Qubes just finished installing an auto-update from the SecureDrop team. You need to reboot your machine to complete its installation." Objective: get users to reboot machines so updated security measures can be activated asap.
 * Jen to follow-up with Erik on getting an initial meet-and-greet scheduled with Qubes team.
 * Mickael to continue with PR on assumption need will be flagged to users via messaging within the Client itself.
 
