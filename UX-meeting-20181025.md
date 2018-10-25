@@ -4,7 +4,7 @@
 
 ## Attending
 
-- @ninavizz, @redshiftzero
+- @ninavizz, @redshiftzero, @emkll
 
 ## Place
 
@@ -13,7 +13,7 @@ https://meet.jit.si/QuickWizardsDanceHigh
 # Agenda
 
 Please add your agenda requirements -
-- 1
+- https://github.com/freedomofpress/securedrop-workstation/pull/172
 - 2
 - 3
 - n
