@@ -4,14 +4,14 @@
 
 ## Attending
 
-- @ninavizz, @redshiftzero, @emkll
+- @ninavizz, @redshiftzero, @emkll, @ultimatecoder
 
 ## Place
 
 https://meet.jit.si/QuickWizardsDanceHigh
 
 # Notes
-### Jaysinh intro/welcome
+### Jaysinh (@ultimatecoder) intro/welcome
 * Jaysinh—newish dev contributor—attended to get a lay of the land. Expressed team congtrats for 10.0 release. 
 
 ### Qubes Template Updates: User impacts & engagement approach
