@@ -38,8 +38,3 @@ Q (Nina): Ok. Could we nest the messaging within the Client app itself, then? Qu
 A (Mickael): That sounds like the best approach; we'll explore that.
 
 Tangential discussion: Broader Qubes usability issues, and getting our collected thoughts on their team's radar... as well as making personal introductions and early brainstorming to see what can get resolved without filing GitHub Issues. Mickael shared that he's had positive experiences thus far with the Qubes team being responsive to Issues filed as "Necessary for SD," and seeing those bumped-up in their priorities. End takeaways: we look forward to filing GH issues for things on Qubes repos, tho first want that initial meet-n-greet-n-brainstorm.
-
-
-- 2
-- 3
-- n
