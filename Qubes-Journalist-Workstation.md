@@ -31,7 +31,8 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * What is the status of something in testing? What is its priority? 
 
 # Ongoing Design Things
-
+#### 27 Oct
+* [Quickie Prototype](https://projects.invisionapp.com/prototype/SD-IWS-OpenOops-cjnpmazdx00flvk01ik6y2dhl/play/0cf6509e) to demonstrate functionality and notifications involved in a send-fail message. A likely edge-case, but still something that seems very important to get users on asap upon signing in... but without the "OMGWTF!" anxiety error-bangs and warnings could promote, in the security-sensitive environment. All semiotics and visual design treatments (UI specifics) are WIPs. This is just to demonstrate core expected behaviors, and where things should appear in the UI.
 
 #### 24 Oct: 2.2 UxR sprint 
 * 2 users, 2 newsrooms
