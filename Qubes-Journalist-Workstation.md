@@ -31,20 +31,34 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * What is the status of something in testing? What is its priority? 
 
 # Ongoing Design Things
+
+
 #### 24 Oct: 2.2 UxR sprint 
-* 1 user, 1 newsroom
+* 2 users, 2 newsrooms
+* [Invision prototype](https://projects.invisionapp.com/prototype/SD-IWS-DownloadDecrypt-cjnp346am00f0vk019tyfqvke/play/0cf6509e) that demonstrates time-based activity messages and download/decryption
+  * Click desktop icon
+  * Click sign-in button
+  * Observe: activity messaging in top-left of screen, and contextually where relevant
+  * Click: Benign Artichoke's 6.4mb file, to see download/decrypt. Entire bar is supposed to be clickable, at the start.
+* [Invision prototype](https://invis.io/R8OODHKSWY3#/326526160_0_New_-_JB_On-_OFFLINE) that demonstrates view and export flows
+  * Benign Artichoke's 6.4mb file may be viewed. Window currently only close'able via VM window's "x" button
+  * Same file may be exported.
+    * Click on the graphic of the fly-out menu in the wizard, to fudge the system automatically detecting an attached drive.
+    * If you click "Next" that assumes the user failed at attaching their drive.
 * Open Issues:
-  * Jen to inventory error messaging to begin building-in at some point
-  * Need to break-out bits of prototype to attach to GH Issues for open items Nicholas/team are working on
+- [x] Jen to inventory error messaging to begin building-in at some point
+      NOTE: [Erik actually initiatied this!](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
+- [ ] Need to break-out bits of prototype to attach to GH Issues for open items Nicholas/team are working on
+- [ ] Need to get Invision Studio working; technical bugs abound!
 
 **Prototype Updates To-Do**
-- [ ] Add time-based elements to prototype so user can self-nav the full session
+- [x] Add time-based elements to prototype so user can self-nav the full session
 - [ ] Add "Seen By" in Beta screen
 - [ ] Add "delete" flow
 - [ ] Add file and Source "more" dropdowns
-- [ ] Remove bulk of offline screens/functionality; offline mode has been validated as adequate & de-prioritized
-- [ ] If Invision Studio supports text fields, see about giving password show/hide control functionality
-- [ ] If Invision Studio supports text fields, see about adding error messaging to login
+- [x] Remove bulk of offline screens/functionality; offline mode has been validated as adequate & de-prioritized
+- [ ] <strike>If Invision Studio supports text fields, see about giving password show/hide control functionality</strike>
+- [ ] <strike>If Invision Studio supports text fields, see about adding error messaging to login</strike>
 ***
 
 #### 17 Oct: 2.2 UxR sprint 
