@@ -29,6 +29,8 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 ## Static Artifacts
 * [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
   * What is the status of something in testing? What is its priority? 
+* [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
+  * Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
 
 # Ongoing Design Things
 #### 27 Oct
