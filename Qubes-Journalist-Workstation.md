@@ -27,21 +27,22 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * June 2019: 1.0 Beta release
 
 ## Static Artifacts
+* [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
 <details><summary><b>Dialogs/Messaging Wireframes</b></summary>
 <p>.</p>
  <table>
   <tr>
-   <td><a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or">Error With Directive</a>; all should have pouty-face icon, the error shown is a unique instance wrt failed sent message</td>
+   <td><a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or">Error With Directive</a>; all should have <a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> which signifies a user error. The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session.</td>
   </tr>
   <tr>
-   <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id">Mid-Screen Dialog: Too many VMs!</a>; uses juggling art</td>
+   <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id">Mid-Screen Dialog: Too many VMs!</a>; uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a></td>
   </tr>
   <tr>
     <td><a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP">Sign In from Offline</a>: ideally would drop-down from top, but could also sit in the middle of the screen *shrugs*</td>
   </tr>
   <tr>
 <tr>
-   <td><a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc">Sign In Error</a>: Note, graphical treatment replaces "Sign In" H1's footprint in window</td>
+   <td><a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc">Sign In Error</a>: Note, graphical treatment replaces "Sign In" H1's footprint in window. Uses<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> which signifies a user error.</td>
   </tr>
    <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id">Opening New Disposable VM</a>: when a user chooses to view a document, or opts to view help text; note contetual text in window, shd match activity</td>
   </tr>
