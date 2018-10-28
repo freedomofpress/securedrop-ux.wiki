@@ -26,29 +26,32 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * Feb 2019: Pilot testing
   * June 2019: 1.0 Beta release
 
-## Static Artifacts
-* [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
-<details><summary><b>Dialogs/Messaging Wireframes</b></summary>
-<p>.</p>
- <table>
-  <tr>
-   <td><a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or">Error With Directive</a>; all should have <a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> which signifies a user error. The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session.</td>
-  </tr>
-  <tr>
-   <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id">Mid-Screen Dialog: Too many VMs!</a>; uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a></td>
-  </tr>
-  <tr>
-    <td><a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP">Sign In from Offline</a>: ideally would drop-down from top, but could also sit in the middle of the screen *shrugs*</td>
-  </tr>
-  <tr>
-<tr>
-   <td><a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc">Sign In Error</a>: Note, graphical treatment replaces "Sign In" H1's footprint in window. Uses<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> which signifies a user error.</td>
-  </tr>
-   <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id">Opening New Disposable VM</a>: when a user chooses to view a document, or opts to view help text; note contetual text in window, shd match activity</td>
-  </tr>
-</table> 
-</details>
+## Production Things
+> <details><summary><b>Dialogs/Messaging Wireframes</b></summary>
+>  <table>
+>   <tr>
+>    <td><a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or"><b>Error With Directive</b></a>; all should have <a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> which signifies a user error. The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session—so it gets the <a href="https://drive.google.com/open?id=1uWlcRVs56bhXcLdoQLkTqVxVjHYFt_Ir">sendfail</a> artwork.</td>
+>   </tr>
+>   <tr>
+>    <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Mid-Screen Dialog: Too many VMs open!</b></a>; uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a></td>
+>   </tr>
+>   <tr>
+>     <td><a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP"><b>Sign In from Offline</b></a>: ideally would drop-down from top, but could also sit in the middle of the screen *shrugs*</td>
+>   </tr>
+>   <tr>
+> <tr>
+>    <td><a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc"><b>Sign In Error</b></a>: Note, graphical treatment replaces "Sign In" H1's footprint in window. Uses<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> to signify a user error.</td>
+>   </tr>
+>    <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Opening New Disposable VM</b></a>: when a user chooses to view a document, or opts to view help text; note contetual text in window, shd match activity</td>
+>   </tr>
+> </table> 
+> </details>
 
+> <details><summary><b>Click-Through Flows, by task/functionality</b></summary>
+>  — Will build this out this week 29 Oct—
+> </details>
+
+* [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
 * [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
   * What is the status of something in testing? What is its priority? 
 * [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
