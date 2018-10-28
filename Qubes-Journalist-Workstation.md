@@ -27,6 +27,27 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * June 2019: 1.0 Beta release
 
 ## Static Artifacts
+<details><summary><b>Dialogs/Messaging Wireframes</b></summary>
+<p>.</p>
+ <table>
+  <tr>
+   <td><a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or">Error With Directive</a>; all should have pouty-face icon, the error shown is a unique instance wrt failed sent message</td>
+  </tr>
+  <tr>
+   <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id">Mid-Screen Dialog: Too many VMs!</a>; uses juggling art</td>
+  </tr>
+  <tr>
+    <td><a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP">Sign In from Offline</a>: ideally would drop-down from top, but could also sit in the middle of the screen *shrugs*</td>
+  </tr>
+  <tr>
+<tr>
+   <td><a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc">Sign In Error</a>: Note, graphical treatment replaces "Sign In" H1's footprint in window</td>
+  </tr>
+   <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id">Opening New Disposable VM</a>: when a user chooses to view a document, or opts to view help text; note contetual text in window, shd match activity</td>
+  </tr>
+</table> 
+</details>
+
 * [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
   * What is the status of something in testing? What is its priority? 
 * [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
