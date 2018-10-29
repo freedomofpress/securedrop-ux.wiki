@@ -48,10 +48,6 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 >   </td>
 >   </tr>
 >   <tr>
->    <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Mid-Screen Dialog</b></a>: Shown, "Qubes is Opening a Disposable VM" that uses a little spinner. In this instance, the dialog goes away once system task dialog is messaging user about has completed.
->   </td>
->   </tr>
->   <tr>
 >     <td><a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP"><b>Sign In</b> from working Offline</b></a>.
 >   <ul><li>Not a modal.<li>Ideally pane would drop-down from top, but it could also open in the middle of the screen *shrugs*.</li><li>If user clicks area outside pane, pane should go away #nomodes.</li></ul>
 >  </td>
