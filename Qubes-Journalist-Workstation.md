@@ -48,7 +48,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 >   </td>
 >   </tr>
 >   <tr>
->    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Mid-Screen: Too many VMs open!</b></a>; uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a>
+>    <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Mid-Screen Dialog</b></a>: Shown, "Too many VMs open!" that uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a>
 >   </td>
 >   </tr>
 >   <tr>
@@ -84,6 +84,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 > </details>
 
 * [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
+* [Dummy Content](https://drive.google.com/open?id=16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg)
 * [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
   * What is the status of something in testing? What is its priority? 
 * [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
