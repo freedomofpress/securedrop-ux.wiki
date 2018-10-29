@@ -50,9 +50,10 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 > </table> 
 > </details>
 
-> <details><summary><b>Interaction patterns, by task/functionality</b></summary>
+> <details><summary><b>Clickable interaction patterns, by task/functionality</b></summary>
 >  <table>
 >   <tr><td><a href="https://projects.invisionapp.com/prototype/SD-IWS-DownloadDecrypt-cjnp346am00f0vk019tyfqvke/play/0cf6509e"><b>Activity status (upper-left of screen) & Download/Decrypt messaging.</b></a> Click desktop icon in opening screen, then click signin button; then watch. Click on 6.4mb file to see file download/decrypt flow. No further action on that file is built into this prototype.</tr></td>
+> <tr><td><a href="https://projects.invisionapp.com/prototype/IWS-v11b-cjntu3tbl00jzvk01s2y94y6s/play/ded98b55"><b>Export With & Without Drive Attached</b></a>. <ul><li>On Step-4 of the prototype, don't click next; see activity text in upper-left. When Client detects an attached drive, the shown activity message & 'Save As' dialog should automagically appear (currently timed at ~2.5secs in my prototype).</li><li>If a drive is attached at the time the user clicks "export", <a href="https://drive.google.com/open?id=1JYzoiU4_aY_ggI2smao-X_mqBCRvhssq">this dialog</a> should appear.</li><li>"Save With Encryption" flow is also built-in to this prototype; it's a little messy at the end with things moving around, but the core functionality is there.</li></ul></td></tl> 
 > </table>
 > </details>
 
