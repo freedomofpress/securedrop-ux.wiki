@@ -30,22 +30,23 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 > <details><summary><b>Single-Screen Wireframes</b></summary>
 >  <table>
 >  <tr>
->    <td><a href="https://drive.google.com/open?id=11XKCSKmyt9T3j3Vg1tBDQyLQS76Odmx4"><b>MVP Client Framework</b></a>; ideal client framework for Alpha release; minimization of current framework for Beta that we're testing with (eg: what's in all the rest of the wireframes), that just omits the far-left column to expedite getting the build done.</td>
+>    <td><a href="https://drive.google.com/open?id=11XKCSKmyt9T3j3Vg1tBDQyLQS76Odmx4"><b>MVP Client Framework</b></a><ul><li>Client GUI framework for Alpha release</li><ul><li>Minimization of current framework for Beta, shown in the rest of the wireframes</li><li>Omits the far-left column to expedite getting Alpha built.</li><ul><ul></td>
 >   </tr>
 >   <tr>
->    <td>Message: <a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or"><b>Error With Directive</b></a>; all should have <a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> which signifies a user error. The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session—so it gets the <a href="https://drive.google.com/open?id=1uWlcRVs56bhXcLdoQLkTqVxVjHYFt_Ir">sendfail</a> artwork.</td>
+>    <td>Toast Message (edge-case shown): <a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or"><b>Error With Directive</b></a><ul><li>Errors without security implications should have a<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a>.</li><li>The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session; so, it gets the <a href="https://drive.google.com/open?id=1uWlcRVs56bhXcLdoQLkTqVxVjHYFt_Ir">sendfail</a> artwork.</li></ul></td>
 >   </tr>
 >   <tr>
 >    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Mid-Screen: Too many VMs open!</b></a>; uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a></td>
 >   </tr>
 >   <tr>
->     <td>Non-modal pane: <a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP"><b>Sign In from Offline</b></a>: ideally would drop-down from top, but could also sit in the middle of the screen *shrugs*. If user clicks area outside pane, pane just goes away.</td>
+>     <td><a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP"><b>Sign In</b> from working Offline</b></a>.<ul><li>Not a modal.<li>Ideally pane would drop-down from top, but it could also open in the middle of the screen *shrugs*.</li><li>If user clicks area outside pane, pane should go away #nomodes.</li></ul></td>
 >   </tr>
 >   <tr>
 > <tr>
->    <td>Message: <a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc"><b>Sign In Error</b></a>: Note, graphical treatment replaces "Sign In" H1's footprint in window. Uses<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> to signify a user error.</td>
+>    <td><a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc"><b>Sign In Error</b></a>
+<ul><li>Graphical treatment replaces "Sign In" H1's footprint w/in window.</li><li>Uses<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> to signify non-threatening user error.</li><li>"Trouble Signing In? link (not in mockup) for Beta, to point to Help docs in Disposable VM.</li><ul></td>
 >   </tr>
->    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Opening New Disposable VM</b></a>: when a user chooses to view a document, or opts to view help text; note contetual text in window, shd match activity</td>
+>    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Opening New Disposable VM</b></a><ul><li>Opens when a user chooses to view a document or opts to view help text</li><li>Automatically closes when Disposable VM opens w/ target content</li><li>Note contextual text at end of message; shd match activity</li></ul></td>
 >   </tr>
 > </table> 
 > </details>
@@ -61,7 +62,7 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 * [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
   * What is the status of something in testing? What is its priority? 
 * [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
-  * Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
+  * DRAFT Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
 
 # Ongoing Design Things
 #### 27 Oct
