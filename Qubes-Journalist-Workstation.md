@@ -27,28 +27,33 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * June 2019: 1.0 Beta release
 
 ## Production Things
-> <details><summary><b>Dialogs/Messaging Wireframes</b></summary>
+> <details><summary><b>Single-Screen Wireframes</b></summary>
 >  <table>
->   <tr>
->    <td><a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or"><b>Error With Directive</b></a>; all should have <a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> which signifies a user error. The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session—so it gets the <a href="https://drive.google.com/open?id=1uWlcRVs56bhXcLdoQLkTqVxVjHYFt_Ir">sendfail</a> artwork.</td>
+>  <tr>
+>    <td><a href="https://drive.google.com/open?id=11XKCSKmyt9T3j3Vg1tBDQyLQS76Odmx4"><b>MVP Client Framework</b></a>; ideal client framework for Alpha release; minimization of current framework for Beta that we're testing with (eg: what's in all the rest of the wireframes), that just omits the far-left column to expedite getting the build done.</td>
 >   </tr>
 >   <tr>
->    <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Mid-Screen Dialog: Too many VMs open!</b></a>; uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a></td>
+>    <td>Message: <a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or"><b>Error With Directive</b></a>; all should have <a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> which signifies a user error. The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session—so it gets the <a href="https://drive.google.com/open?id=1uWlcRVs56bhXcLdoQLkTqVxVjHYFt_Ir">sendfail</a> artwork.</td>
 >   </tr>
 >   <tr>
->     <td><a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP"><b>Sign In from Offline</b></a>: ideally would drop-down from top, but could also sit in the middle of the screen *shrugs*</td>
+>    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Mid-Screen: Too many VMs open!</b></a>; uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a></td>
+>   </tr>
+>   <tr>
+>     <td>Non-modal pane: <a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP"><b>Sign In from Offline</b></a>: ideally would drop-down from top, but could also sit in the middle of the screen *shrugs*. If user clicks area outside pane, pane just goes away.</td>
 >   </tr>
 >   <tr>
 > <tr>
->    <td><a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc"><b>Sign In Error</b></a>: Note, graphical treatment replaces "Sign In" H1's footprint in window. Uses<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> to signify a user error.</td>
+>    <td>Message: <a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc"><b>Sign In Error</b></a>: Note, graphical treatment replaces "Sign In" H1's footprint in window. Uses<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> to signify a user error.</td>
 >   </tr>
->    <td><a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Opening New Disposable VM</b></a>: when a user chooses to view a document, or opts to view help text; note contetual text in window, shd match activity</td>
+>    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Opening New Disposable VM</b></a>: when a user chooses to view a document, or opts to view help text; note contetual text in window, shd match activity</td>
 >   </tr>
 > </table> 
 > </details>
 
-> <details><summary><b>Click-Through Flows, by task/functionality</b></summary>
->  — Will build this out this week 29 Oct—
+> <details><summary><b>Interaction patterns, by task/functionality</b></summary>
+>  <table>
+>   <tr><td><a href="https://projects.invisionapp.com/prototype/SD-IWS-DownloadDecrypt-cjnp346am00f0vk019tyfqvke/play/0cf6509e"><b>Activity status (upper-left of screen) & Download/Decrypt messaging.</b></a> Click desktop icon in opening screen, then click signin button; then watch. Click on 6.4mb file to see file download/decrypt flow. No further action on that file is built into this prototype.</tr></td>
+> </table>
 > </details>
 
 * [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
