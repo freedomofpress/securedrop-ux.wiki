@@ -28,33 +28,53 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 
 ## Production Things
 > <details><summary><b>Single-Screen Wireframes</b></summary>
->  <table>
+> <table>
 >  <tr>
->    <td><a href="https://drive.google.com/open?id=11XKCSKmyt9T3j3Vg1tBDQyLQS76Odmx4"><b>MVP Client Framework</b></a><ul><li>Client GUI framework for Alpha release</li><ul><li>Minimization of current framework for Beta, shown in the rest of the wireframes</li><li>Omits the far-left column to expedite getting Alpha built.</li><ul><ul></td>
+>  <td><a href="https://drive.google.com/open?id=11XKCSKmyt9T3j3Vg1tBDQyLQS76Odmx4"><b>MVP Client Framework</b></a>
+>  <ul><li>Client GUI framework for Alpha release</li>
+>     <ul><li>Minimization of current framework for Beta, shown in the rest of the wireframes</li><li>Omits the far-left column to expedite getting Alpha built.</li></ul>
+>   </ul></td>
 >   </tr>
 >   <tr>
->    <td>Toast Message (edge-case shown): <a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or"><b>Error With Directive</b></a><ul><li>Errors without security implications should have a<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a>.</li><li>The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session; so, it gets the <a href="https://drive.google.com/open?id=1uWlcRVs56bhXcLdoQLkTqVxVjHYFt_Ir">sendfail</a> artwork.</li></ul></td>
+>    <td>Toast Message (edge-case shown): <a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or"><b>Error With Directive</b></a>
+>   <ul><li>Errors without security implications should have a<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a>.</li><li>The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session; so, it gets the <a href="https://drive.google.com/open?id=1uWlcRVs56bhXcLdoQLkTqVxVjHYFt_Ir">sendfail</a> artwork.
+>   </li></ul>
+>   </td>
 >   </tr>
 >   <tr>
->    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Mid-Screen: Too many VMs open!</b></a>; uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a></td>
+>    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Mid-Screen: Too many VMs open!</b></a>; uses <a href="https://drive.google.com/open?id=11Bfp1nBfDce0mzz1l_2CM-_7Fk8ceqWZ">juggling art</a>
+>   </td>
 >   </tr>
 >   <tr>
->     <td><a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP"><b>Sign In</b> from working Offline</b></a>.<ul><li>Not a modal.<li>Ideally pane would drop-down from top, but it could also open in the middle of the screen *shrugs*.</li><li>If user clicks area outside pane, pane should go away #nomodes.</li></ul></td>
+>     <td><a href="https://drive.google.com/open?id=1tt4BnpiGBL-Fi4bykOv5hJy08-clC4ZP"><b>Sign In</b> from working Offline</b></a>.
+>   <ul><li>Not a modal.<li>Ideally pane would drop-down from top, but it could also open in the middle of the screen *shrugs*.</li><li>If user clicks area outside pane, pane should go away #nomodes.</li></ul>
+>  </td>
 >   </tr>
 >   <tr>
-> <tr>
 >    <td><a href="https://drive.google.com/open?id=1c9gF1aC4fPILqYKIi4Md4udk2WRgaeGc"><b>Sign In Error</b></a>
-<ul><li>Graphical treatment replaces "Sign In" H1's footprint w/in window.</li><li>Uses<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a> to signify non-threatening user error.</li><li>"Trouble Signing In? link (not in mockup) for Beta, to point to Help docs in Disposable VM.</li><ul></td>
+>   <ul><li>Graphical treatment replaces "Sign In" H1's footprint w/in window.</li><li>Uses<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE"> pouty-face icon</a> to signify non-threatening user error.</li><ul>
+>  </td>
 >   </tr>
->    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Opening New Disposable VM</b></a><ul><li>Opens when a user chooses to view a document or opts to view help text</li><li>Automatically closes when Disposable VM opens w/ target content</li><li>Note contextual text at end of message; shd match activity</li></ul></td>
+>   <tr>
+>    <td>Dialog: <a href="https://drive.google.com/open?id=1WnGlCfrqr-6ObWOLfzhUw2MWtHU8t4id"><b>Opening New Disposable VM</b></a>
+> <ul><li>Opens when a user chooses to view a document or opts to view help text</li><li>Automatically closes when Disposable VM opens w/ target content</li><li>Note contextual text at end of message; shd match activity</li></ul>
+>   </td>
 >   </tr>
 > </table> 
 > </details>
 
+
 > <details><summary><b>Clickable interaction patterns, by task/functionality</b></summary>
 >  <table>
->   <tr><td><a href="https://projects.invisionapp.com/prototype/SD-IWS-DownloadDecrypt-cjnp346am00f0vk019tyfqvke/play/0cf6509e"><b>Activity status (upper-left of screen) & Download/Decrypt messaging.</b></a> Click desktop icon in opening screen, then click signin button; then watch. Click on 6.4mb file to see file download/decrypt flow. No further action on that file is built into this prototype.</tr></td>
-> <tr><td><a href="https://projects.invisionapp.com/prototype/IWS-v11b-cjntu3tbl00jzvk01s2y94y6s/play/ded98b55"><b>Export With & Without Drive Attached</b></a>.<ul><li>Prototype simulates Client sniffing USB attached to VM in Qubes. On Step-4 of the prototype, pause to see automagic activity messaging in upper-left (currently timed at ~2.5secs in my prototype).</li><li>If a drive is attached at the time the user clicks "export", <a href="https://drive.google.com/open?id=1VxxjYAOMm2UZkVgqQhnaGOJSLtW2x2zp">this dialog</a> should appear.</li><li>If the user checked the "Don't show next time" thingy on the dialog last time, <a href="https://drive.google.com/open?id=1JYzoiU4_aY_ggI2smao-X_mqBCRvhssq">this is the view/functionality</a> to show them now.<li>"Save With Encryption" flow is also built-in to this prototype. <ul><li>It's a little messy at the end with things moving around, but the core functionality is there.</li><li>Select Mathieu Dandernault and Hayley Wickenheiser in prototype, then click "Save."</li><li>See the lovely activity messaging fly along time top!</li></ul></li></ul></td></tl> 
+>   <tr>
+>  <td><a href="https://projects.invisionapp.com/prototype/SD-IWS-DownloadDecrypt-cjnp346am00f0vk019tyfqvke/play/0cf6509e"><b>Activity status (upper-left of screen) & Download/Decrypt messaging.</b></a> Click desktop icon in opening screen, then click signin button; then watch. Click on 6.4mb file to see file download/decrypt flow. No further action on that file is built into this prototype.
+> </tr>
+> </td>
+> <tr>
+> <td><a href="https://projects.invisionapp.com/prototype/IWS-v11b-cjntu3tbl00jzvk01s2y94y6s/play/ded98b55"><b>Export With & Without Drive Attached</b></a>.
+> <ul><li>Prototype simulates Client sniffing USB attached to VM in Qubes. On Step-4 of the prototype, pause to see automagic activity messaging in upper-left (currently timed at ~2.5secs in my prototype).</li><li>If a drive is attached at the time the user clicks "export", <a href="https://drive.google.com/open?id=1VxxjYAOMm2UZkVgqQhnaGOJSLtW2x2zp">this dialog</a> should appear.</li><li>If the user checked the "Don't show next time" thingy on the dialog last time, <a href="https://drive.google.com/open?id=1JYzoiU4_aY_ggI2smao-X_mqBCRvhssq">this is the view/functionality</a> to show them now.<li>"Save With Encryption" flow is also built-in to this prototype. <ul><li>It's a little messy at the end with things moving around, but the core functionality is there.</li><li>Select Mathieu Dandernault and Hayley Wickenheiser in prototype, then click "Save."</li><li>See the lovely activity messaging fly along time top!</li></ul></li></ul>
+> </td>
+> </tr> 
 > </table>
 > </details>
 
