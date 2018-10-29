@@ -35,8 +35,14 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 >     <ul><li>Minimization of current framework for Beta, shown in the rest of the wireframes</li><li>Omits the far-left column to expedite getting Alpha built.</li></ul>
 >   </ul></td>
 >   </tr>
+>  <tr>
+>  <td><a href="https://drive.google.com/open?id=1GxXbYgQAR7nHlnvXxPFZ_oeA1NmZmf0e"><b>Conversation Threading w/ ID Badges</b></a>
+>  <ul><li>Journalist IDs will never be shown (as of now) to Sources; in the Client UI however, they will be shown to the Newsroom users.</li>
+>     <li>ID badge currently consists of a colored square (one of TBD set rotating colors) and the first letter of the identified user's username.</li><li>If/when first/last names of Journalists are scoped-in to the Web UI (and thus the Client UI), this letter will be for the Journalist's first name.</li>
+>   </ul></td>
+>   </tr>
 >   <tr>
->    <td>Toast Message (edge-case shown): <a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or"><b>Error With Directive</b></a>
+>    <td><a href="https://drive.google.com/open?id=1OPoeT1PWHUQxNLDm93Gi3ceC537ei2Or"><b>"Action Required" Toast Directive</b></a>: Note: edge-case shown in this particular screen.
 >   <ul><li>Errors without security implications should have a<a href="https://drive.google.com/open?id=1gEexnGrLixWHaMsval0F7lTR-Bl0RcOE">pouty-face icon</a>.</li><li>The error shown in the linked PNG is a unique instance, when the system failed to send a message in the prior session; so, it gets the <a href="https://drive.google.com/open?id=1uWlcRVs56bhXcLdoQLkTqVxVjHYFt_Ir">sendfail</a> artwork.
 >   </li></ul>
 >   </td>
