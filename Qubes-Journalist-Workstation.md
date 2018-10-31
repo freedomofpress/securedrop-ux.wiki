@@ -69,6 +69,8 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 > <details><summary><b>Clickable interaction patterns, by task/functionality</b></summary>
 >  <table>
 >   <tr>
+>  <td><a href="https://invis.io/EUOVALO94RZ"><b>Deletion of Source Account, Messages & Files</b></a>. Click-through directions and other details on intro screen for prototype.</td>
+>  </tr>
 >  <td><a href="https://projects.invisionapp.com/prototype/SD-IWS-DownloadDecrypt-cjnp346am00f0vk019tyfqvke/play/0cf6509e"><b>Activity status (upper-left of screen) & Download/Decrypt messaging.</b></a> Click desktop icon in opening screen, then click signin button; then watch. Click on 6.4mb file to see file download/decrypt flow. No further action on that file is built into this prototype.</td>
 > </tr>
 > <tr>
