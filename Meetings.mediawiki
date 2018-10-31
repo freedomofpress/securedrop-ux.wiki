@@ -6,6 +6,7 @@ If there's anything specific you'd like to discuss, please go ahead and add that
 [https://www.timeanddate.com/worldclock/meeting.html Useful tool - Meeting planner across timezones!]
 
 * [[Meeting template]]
+* [[UX meeting 20181101|01 November 2018]]
 * [[UX meeting 20181025|25 October 2018]]
 * [[UX meeting 20181018|18 October 2018]]
 * [[UX meeting 20181011|11 October 2018]]
