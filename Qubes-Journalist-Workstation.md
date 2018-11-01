@@ -21,8 +21,9 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 * [**Qubes Workstation Repo**](https://github.com/freedomofpress/securedrop-workstation)
   * Qubes-based SecureDrop Journalist Workstation environment for submission handling.
   * Nitty-gritty architectural things, here (this nerdy but non-technical designer suspects). 
-* [UxR Call for Participation!](https://securedrop.org/ux-research-cfp/)
-  * Page with seeder-survey to introduce the Workstation project and solicit journalist volunteer research participants.
+* [**UxR Call for Participation!**](https://securedrop.org/ux-research-cfp/)
+  * Securedrop.org webpage with seeder-survey to introduce the Workstation project and solicit journalist volunteer research participants.
+  * Sharing through professional orgs supporting Investigative Journalists, and our friends at OpenNews.
 
 ## Timeline
 * Feb 2018: Ideation & research began(ish)
