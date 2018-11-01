@@ -8,12 +8,19 @@ Multi-device (6!) experience is confusing and time-involved. Dependence on the T
 
 ## Solution 
 #### Unified client-based GUI experience in [Qubes OS](https://www.qubes-os.org/getting-started/) that will require only one laptop—no separate boot USBs—as an alternative resource for newsrooms & journalists.
-Through use of the QubesOS and its Virtual Machine goodness, today's dependence on multiple hardware touchpoints and software context-shifts each unique task will be eliminated to offer a more natural correspondence experience for our non-technical end users. Today's Journalist web UI will continue to exist, through at least the end of 2019.
+Through use of the QubesOS and its Virtual Machine goodness, today's dependence on multiple hardware touchpoints and software context-shifts each unique task will be eliminated to offer a more natural correspondence experience for our non-technical end users. Should this project successfully deploy, the expectation is that today's Journalist web UI will continue to exist, through at least the end of 2019.
 > <details>
 > <summary> Read More </summary>
 > <p>The Qubes OS that overcomes today's hardware/software security requirements with multiple VMs on one laptop. Within a VM journalists will be able browse, read, and manage fully decrypted Source submissions in a client app that matches common mental models for messaging.</p> 
 > <p>Documents will be a click away from being viewed in a [Qubes' Dispoable VM window](https://www.qubes-os.org/doc/dispvm/), and the "Open Document" interaction pattern will seamlessly decrypt docs—additionally relieving that cognitive burden from users. Today's web UI will continue to exist, through at least the end of 2019. Should users desire to keep maintaining a spreadsheet log, that can also be done through a different VM on the same laptop, and with cut-and-paste.</p>
 > </details>
+
+## Related project pages
+* [**SecureDrop Client (the app itself) Repo**](https://github.com/freedomofpress/securedrop-client)
+  * Being built in QT; currently in "GUI proof of concept" phase, though quickly moving into something more polished, per the below schedule.
+* [**Qubes Workstation Repo**](https://github.com/freedomofpress/securedrop-workstation)
+  * Qubes-based SecureDrop Journalist Workstation environment for submission handling.
+  * Nitty-gritty architectural things, here (this nerdy but non-technical designer suspects). 
 
 ## Timeline
 * Feb 2018: Ideation & research began(ish)
@@ -26,7 +33,15 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
   * Feb 2019: Pilot testing
   * June 2019: 1.0 Beta release
 
-## Production Things
+## Production UX Outputs
+* [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
+* [Dummy Content](https://drive.google.com/open?id=16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg)
+* [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
+  * What is the status of something in testing? What is its priority? 
+* [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
+  * DRAFT Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
+
+# Ongoing Design Things
 > <details><summary><b>Single-Screen Wireframes</b></summary>
 > <table>
 >  <tr>
@@ -80,15 +95,8 @@ Through use of the QubesOS and its Virtual Machine goodness, today's dependence 
 > </tr>
 > </table>
 > </details>
+***
 
-* [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
-* [Dummy Content](https://drive.google.com/open?id=16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg)
-* [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
-  * What is the status of something in testing? What is its priority? 
-* [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
-  * DRAFT Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
-
-# Ongoing Design Things
 #### 27 Oct
 * [Quickie Prototype](https://projects.invisionapp.com/prototype/SD-IWS-OpenOops-cjnpmazdx00flvk01ik6y2dhl/play/0cf6509e) to demonstrate functionality and notifications involved in a send-fail message. 
 
