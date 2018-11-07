@@ -15,11 +15,11 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 
 = Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike! 
-* [http://internetfreedom.secondmuse.com/needfinding/ Needsfining Framework] from SecondMuse
-* [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
 * [https://medium.com/@dfeldman/writing-notifications-that-dont-suck-60a90256efe5 Notification Patterns & Copywriting]
 * [https://medium.com/@courtneyjordan/designing-for-all-users-why-you-should-care-about-color-blindness-beabd61943eb Colorblindness & Accessibility]
 ** Research proven survey questions, sample surveys, best practice guides, etc.
+* [http://internetfreedom.secondmuse.com/needfinding/ Needsfining Framework] from SecondMuse (IFF producers)
+* [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
 
 == SecureDrop UX Resources==
 * [https://github.com/freedomofpress/securedrop-ux/wiki/New-Study-Template-Page New Study] template page
