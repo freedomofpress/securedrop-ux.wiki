@@ -23,9 +23,11 @@ Best practice guides for user-centric decisions and activities for design/resear
 
 == SecureDrop UX Resources==
 * [https://github.com/freedomofpress/securedrop-ux/wiki/New-Study-Template-Page New Study] template page
-* [https://drive.google.com/open?id=1BEyN9rR-0U4MAIM36A6lAgAeXH7l2rqv Screenshots] from the current Journalist and Source UI
-* A smattering of other pages that discuss combined design/research efforts from the past [[Journalist-interactions-with-the-journalist-interface|Journalist Interface (web) ux work]]
-* In-progress ''Source'' and ''Journalist'' persona things ''linked artifacts tbd''
+** Includes outgoing links to current/past study research plans, discussion guides, and other artifacts
+* [https://drive.google.com/open?id=1BEyN9rR-0U4MAIM36A6lAgAeXH7l2rqv Screenshots] from the current ''(Sep 2018)'' Journalist and Source UIs
+* A smattering of other pages that discuss combined design/research efforts from past [[Journalist-interactions-with-the-journalist-interface|Journalist Interface (web) ux work]]
+* In-progress [https://drive.google.com/open?id=18Q9QtgQu_eKm1-2--1oJe5YSbbZeYxdW Source] and ''Journalist'' persona things ''journalist linked artifacts tbd''
+** SecondMuse's IFF
 * Newsroom profiles and journey maps documenting SecureDrop workflows ''linked artifacts tbd''
 * [[Survey Resources]]
 
