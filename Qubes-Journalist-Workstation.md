@@ -22,7 +22,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
   * Being built in QT; currently in "GUI proof of concept" phase, though quickly moving into something more polished, per the below schedule.
 * [**Qubes Workstation Repo**](https://github.com/freedomofpress/securedrop-workstation)
   * Qubes-based SecureDrop Journalist Workstation environment for submission handling.
-  * Nitty-gritty architectural things, here (this nerdy but non-technical designer suspects). 
+  * This is the code for the integration of the client with Qubes OS, including with the other required VMs.
 * [**UxR Call for Participation!**](https://securedrop.org/ux-research-cfp/)
   * Securedrop.org webpage with seeder-survey to introduce the Workstation project and solicit journalist volunteer research participants.
   * Sharing through professional orgs supporting Investigative Journalists, and our friends at OpenNews.
