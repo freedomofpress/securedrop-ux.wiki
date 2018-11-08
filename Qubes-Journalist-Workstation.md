@@ -1,6 +1,6 @@
 ## Problem 
 #### Current web-based Journalist experience is cumbersome and time-intensive.
-Multi-device (6!) experience is confusing and time-involved. Dependence on the TAILS OS for USB sticks burdens users with TAILS usability issues, which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
+Multi-device (6!) experience is confusing and time-involved. Dependence on the [Tails](https://tails.boum.org/) operating system for USB sticks burdens users with Tails usability issues, which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
 
 > <details><summary>Read More</summary>
 > Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to influence source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive. Current architectyure's encryption needs additionally block viewing of contextually relevant metadata, hypothesized to force the creation a manual-spreadsheet "log" to overcome.
