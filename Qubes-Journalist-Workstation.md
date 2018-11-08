@@ -1,13 +1,13 @@
 ## Problem 
 #### Current web-based Journalist experience is cumbersome and time-intensive.
-Multi-device (6!) experience is confusing and time-involved. Dependence on the [Tails](https://tails.boum.org/) operating system for USB sticks burdens users with Tails usability issues, which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
+Multi-device (6!) experience is confusing and time-involved. Dependence on, [Tails](https://tails.boum.org/), a [live USB](https://en.wikipedia.org/wiki/Live_USB) operating system, for USB sticks burdens users with Tails usability issues, which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
 
 > <details><summary>Read More</summary>
 > Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to influence source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive. The current architecture's encryption needs additionally make it impossible for journalists to immediately access relevant metadata, which is hypothesized to force the creation a manual-spreadsheet "log" to overcome.
 > </details>
 
 ## Solution 
-#### Unified client-based GUI experience in [Qubes OS](https://www.qubes-os.org/getting-started/) that will require only one laptop—no separate boot USBs—as an alternative resource for newsrooms & journalists.
+#### Unified client-based GUI experience in [Qubes OS](https://www.qubes-os.org/getting-started/) that will require only one laptop—no separate USB drives—as an alternative resource for newsrooms & journalists.
 Through use of the QubesOS and its Virtual Machine goodness, today's dependence on multiple hardware touchpoints and software context-shifts each unique task will be eliminated to offer a more natural correspondence experience for our non-technical end users. Should this project successfully deploy, the expectation is that today's Journalist web UI will continue to exist, through at least the end of 2019.
 > <details>
 > <summary> Read More </summary>
