@@ -1,7 +1,8 @@
-## Eight users, to date. They break-down, accordingly:
+## Ten users, to date. They break-down, accordingly:
+* 2 folks that have never used SecureDrop, 8 existing users.
 * Majority so far have been mid-aged, mid/late career newsroom vets. Even the IT and support folks.
-* Three major newsrooms, two non-profits, and one imprint(?) newsroom.
-* 1/4 of our participants were women, 1 European PoC, and 1 American PoC. 
+* Three major newsrooms, two non-profits, one imprint(?) newsroom, 2 freelancers.
+* 1/3 of our participants were women, 1 European PoC, and 1 American PoC. 
 * Every-other-week appears to be the average rate at which participants check their current SDs.
   * Two newsrooms check very infrequently, and the rest between every few days and every day.
 * To date we have not tested with any "Expert" or "Not Comfortable" users; those values are null, but shown in the Tech Savvy chart as representative values. Values were also assigned to users post-mortem, not self-assigned.
@@ -20,6 +21,30 @@
 
 
 ## Iterative Studies
+### Week of 30 Oct
+> <details><summary>Top Findings</summary>
+> <p>-</p>
+> <ul><li>Export wizard remains stumbly</li>
+>   <ul><li>Unchanged message at top, odd</li>
+>   <li>Absent functionality (in prototype) to execute pairing, confusing<li></ul>
+> <li>Both know about 2FA (via banking apps)</li>
+> <li>Both interpreted "Safe USB" drive well</li>
+> <li>Both were unfamiliar with encryption, but guessed what it was well enough</li>
+> <li>Slight confusion with mixed messaging/email paradigm</li>
+> <ul><li>First user was entirely unable to find "Compose Reply to Benign Artichoke" block</li>
+> <li>Graphic of paper airplane against 2-hue Qube, identified as 'unclear'</li>
+> <li>No immediate action on this, tbd</li></ul></ul>
+> <H2>Afterword:</H2>
+> <ul><li>Good to include mention of "non-profit/foss" in intro-blurb to non-users</li>
+> <li>Should develop a contingency plan for users with sloooooowwwwwww connections</li></ul>
+> </details>
+
+- 2 Participants
+- Both "Somewhat Comfortable," older users
+- Neither, existing SecureDrop Users
+- [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing)
+
+
 ### 2.1 Study: Week of 08 Oct
 - [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)#checklist-21-iteration)
 - [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
