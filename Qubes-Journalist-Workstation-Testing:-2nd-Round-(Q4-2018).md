@@ -6,7 +6,7 @@
 * Every-other-week appears to be the average rate at which participants check their current SDs.
   * Two newsrooms check very infrequently, and the rest between every few days and every day.
 * To date we have not tested with any "Expert" or "Not Comfortable" users; those values are null, but shown in the Tech Savvy chart as representative values. Values were also assigned to users post-mortem, not self-assigned.
-* [Tracking of Issues & Users](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing) in more detail (see _Participants_ tabs at bottom of GSheet).
+* [More About Testing Participants](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing) in more detail (see _Participants_ tabs at bottom of GSheet).
 
 
 <table>
