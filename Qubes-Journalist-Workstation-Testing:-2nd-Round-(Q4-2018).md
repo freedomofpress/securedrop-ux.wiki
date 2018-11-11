@@ -19,6 +19,9 @@
 </tr>
 </table>
 
+## What's being tested, and how'd it do?
+* [**Spreadsheet**](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit#gid=0) tracking flows, features, and functionality being looked at. 
+  * _Fancy charts up above are from more detailed info on test participants to date, on the second tab of the spreadsheet_
 
 ## Iterative Studies
 ### Week of 30 Oct
