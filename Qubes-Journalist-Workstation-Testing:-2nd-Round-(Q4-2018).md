@@ -48,7 +48,7 @@
 ### 2.1 Study: Week of 08 Oct
 - [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)#checklist-21-iteration)
 - [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
-- [Discussion guide & nav path outline](https://drive.google.com/open?id=1VebmOBKq9MI4xx4oTzSEuc2RYqNALTgsSdK525euc30)
+- [Discussion guide & nav path outline](https://docs.google.com/document/d/1jG81SDJFcoGZn7k2FOqMUIoUxR81EtY8-aU8l76OKJc/edit?usp=sharing)
 - [Invision prototype](https://invis.io/ZWOIRDBDVUM)
 - Online location _(Erik's GMeet—links vary with participant invitations)_
 
@@ -100,7 +100,7 @@
 >  <li>Kill the bubble pointers, make less bubbly-looking
 > </details> 
 - [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
-- [Discussion guide & Nav Path Outline](https://docs.google.com/document/d/1O5EcsDIVfoARffUgsjCWiSJPtyHtLcN_a2ehb3Ev3ko/edit?usp=sharing)
+- [Discussion guide & Nav Path Outline](https://docs.google.com/document/d/1y48OMiVdWHuPQIbLv8xNYQsLIYmfsFvVgdyKJ-zytn4/edit?usp=sharing)
 - [Prototype](https://invis.io/WROF204HKT3)
 - Online location _(Erik's GMeet—links vary with participant invitations)_
 
@@ -117,28 +117,28 @@
     - Things to do differently?
     - Different users to recruit?
 - **Preparation Communication Train**
-  - [ ] New Moderator/Note-taker pairs? Anyone interested in observation?
-  - [ ] Schedule session blocks
+  - [x] New Moderator/Note-taker pairs? Anyone interested in observation?
+  - [x] Schedule session blocks
   - [x] Outreach to prospective Participants
-  - [ ] Add new participants to spreadsheet
+  - [x] Add new participants to spreadsheets
   - [x] GCal invites to Participants, Moderator(s), Note-taker(s), and optional Observer(s)
-  - [ ] Follow-up Moderator introduction email
+  - [x] Follow-up Moderator introduction email
 - **Session Preparation**
-  - [ ] Updates to Research Plan?
-  - [ ] New Session Outline
-  - [ ] Update Discussion Guide
-  - [ ] New Materials Assembly (prototype, cards, etc)
-  - [ ] Internal meeting to communicate prototype updates & new interest points w/ pairs
-  - [ ] Per-user, customized/password-protected prototypes generated?
-  - [ ] Conduct sessions
-  - [ ] Post-session synthesis
+  - [x] Updates to Research Plan?
+  - [x] New Session Outline
+  - [x] Update Discussion Guide
+  - [x] New Materials Assembly (prototype, cards, etc)
+  - [x] Internal meeting to communicate prototype updates & new interest points w/ pairs
+  - [x] Per-user, customized/password-protected prototypes generated?
+  - [x] Conduct sessions
+  - [x] Post-session synthesis
 - **Wrapping-Up**
-  - [ ] Complete findings/synthesis synopsis; post to wiki
-  - [ ] Compose dev/design action-items; share-out where appropriate (as GitHub Issue or in UxD wiki) 
-  - [ ] Post Template Prototype to wiki
-  - [ ] Post Discussion Guide, Research Plan, Session Outline to wiki
-  - [ ] Everything above: final artifacts attached here as links?
-  - [ ] Write/Send thank you notes to Participants
+  - [x] Complete findings/synthesis synopsis; post to wiki
+  - [x] Compose dev/design action-items; share-out where appropriate (as GitHub Issue or in UxD wiki) 
+  - [x] Post Template Prototype to wiki
+  - [x] Post Discussion Guide, Research Plan, Session Outline to wiki
+  - [x] Everything above: final artifacts attached here as links?
+  - [x] Write/Send thank you notes to Participants
   - [ ] Get rid of this damn checklist
   - [ ] Present/debrief findings to team
   - [ ] Post findings to Gitter and Forums
