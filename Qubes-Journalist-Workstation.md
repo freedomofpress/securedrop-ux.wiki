@@ -40,14 +40,14 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 ## Production UX Outputs
 * [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
 * [Dummy Content](https://drive.google.com/open?id=16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg)
-* [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
-  * What is the status of something in testing? What is its priority? 
 * [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
   * DRAFT Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
 
 ## User Research Informing Project
 * **In process** **[Iterative User Testing](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018))** (findings, participant stats, discussion guides, etc.)
-* [Findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *2018's Journalist Discovery interviews*
+* [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
+  * What is the status of a feature (validated or invalidated) in testing? What is its priority? 
+* [Findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from **2018's Journalist Discovery interviews**
 * 1st Research round, [loose findings & interactive wireframes](https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563) from August 2018's Preliminary Journalist Workstation usability study.
 
 # Ongoing Design Things
