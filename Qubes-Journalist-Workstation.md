@@ -42,6 +42,8 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * [Dummy Content](https://drive.google.com/open?id=16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg)
 * [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
   * DRAFT Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
+* [Gherkin Worksheet](https://docs.google.com/document/d/1iVsDkh1enNmkfOpNp3PUbgIRsI0vtSZHW1pAP9BS_4E/edit?usp=sharing)
+  * Where spec'ing in Gherkin is worked out, before cutting-and-pasting final Story content into relevant GitHub Issue w/in the Client repo
 
 ## User Research Informing Project
 * **In process** **[Iterative User Testing](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018))** (findings, participant stats, discussion guides, etc.)
