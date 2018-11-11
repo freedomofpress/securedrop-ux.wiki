@@ -31,7 +31,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * Feb 2018: Ideation & research began(ish)
 * August 2018: Preliminary research
 * September 2018: Alpha 0.1 UX & QT build begun
-* October 2018: [2nd Research round, RITE sprints with Invision prototypes](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018))
+* October 2018: Design & RITE testing sprints begin
 * Targeting...
   * Mid November: Alpha Code freeze, to deploy workstation for auditor review
   * Feb 2019: Pilot testing to begin with select customers
@@ -44,6 +44,11 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
   * What is the status of something in testing? What is its priority? 
 * [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
   * DRAFT Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
+
+## User Research Informing Project
+* **In process** **[Iterative User Testing](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018))** (findings, participant stats, discussion guides, etc.)
+* [Findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *2018's Journalist Discovery interviews*
+* 1st Research round, [loose findings & interactive wireframes](https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563) from August 2018's Preliminary Journalist Workstation usability study.
 
 # Ongoing Design Things
 > <details><summary><b>Single-Screen Wireframes</b></summary>
@@ -533,12 +538,6 @@ Nina presented [this PDF](https://drive.google.com/open?id=1x-ycb4uj5eqilGdmjNBN
 > <ul>
 > </details>
 
-
-## Early Project Inputs
-Evidence-based pain-points and user centered opportunity areas to address in solutions have been outlined in: 
-* The [findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from *__2018's Journalist Discovery interviews__*
-* Findings report (tbd) and workflow diagrams (tbd) from *__2018's Newsroom Discovery interviews__*
-* [Loose findings & interactive wireframes](https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563) from *__August 2018's Preliminary Journalist Workstation usability study__*.
 
 Team generated docs to track feature prioritization and general discussion/ideation:
 * Erik/Jen's preliminary [User Stories spreadsheet](https://drive.google.com/open?id=1DQEQp-0e6zN-pCPa0qqY-MGtmpc2SN5mzUsR4nEkpCQ).
