@@ -1,5 +1,5 @@
-## Ten users, to date. They break-down, accordingly:
-* 2 folks that have never used SecureDrop, 8 existing users.
+## Eleven users, to date. They break-down, accordingly:
+* 2 folks that have never used SecureDrop, 9 existing users.
 * Majority so far have been mid-aged, mid/late career newsroom vets. Even the IT and support folks.
 * Three major newsrooms, two non-profits, one imprint(?) newsroom, 2 freelancers.
 * 1/3 of our participants were women, 1 European PoC, and 1 American PoC. 
