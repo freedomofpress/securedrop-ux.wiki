@@ -16,6 +16,11 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 >
 > Documents will be a click away from being viewed in a [Qubes' Dispoable VM window](https://www.qubes-os.org/doc/dispvm/), and the "Open Document" interaction pattern will seamlessly decrypt docs—additionally relieving that cognitive burden from users. Today's web UI will continue to exist, through at least the end of 2019. Should users desire to keep maintaining a spreadsheet log, that can also be done through a different VM on the same laptop, and with cut-and-paste.
 > </details>
+***
+### See the latest UX prototype!
+* Links at the top of [this discussion guide page](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing), and click-path w/ available functionality is described towards the end
+* _Link above updated 06 Nov 2018_
+***
 
 ## Related project pages
 * [**SecureDrop Client (the app itself) Repo**](https://github.com/freedomofpress/securedrop-client)
