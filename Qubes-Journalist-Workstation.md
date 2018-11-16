@@ -19,7 +19,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 
 #### See the latest UX prototype!
 * Links at the top of [this discussion guide page](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing), and click-path w/ available functionality is described towards the end
-* _Link above updated 06 Nov 2018_
+* _Link above updated 16 Nov 2018_
 ***
 
 ## Related project pages
