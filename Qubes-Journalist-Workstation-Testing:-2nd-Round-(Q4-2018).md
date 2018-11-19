@@ -25,15 +25,15 @@
   * _Fancy charts up above are from more detailed info on test participants to date, on the second tab of the spreadsheet_
 
 ## Iterative Studies
-### Week of 19 Nov
+### 2.3 Study: Week of 19 Nov
 > <details><summary>Top Findings</summary>
-.
+> .
 > </details>
 - 2 Participants
 - Neither, existing SecureDrop Users
 - All findings, TBD
 
-### Week of 30 Oct
+### 2.2 Study: Week of 30 Oct
 > <details><summary>Top Findings</summary>
 > <p>-</p>
 > <ul><li>Export wizard remains stumbly</li>
