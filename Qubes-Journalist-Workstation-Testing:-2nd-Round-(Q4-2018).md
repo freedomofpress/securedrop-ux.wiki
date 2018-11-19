@@ -27,11 +27,15 @@
 ## Iterative Studies
 ### 2.3 Study: Week of 19 Nov
 > <details><summary>Top Findings</summary>
-> .
+>.
+> <ul><li>Export flow remains troublesome; second user (ESL) REALLY struggled</li>
+> <li>Paper airplane "is obtuse"</li>
+> <li>How much are we evoking Email vs Chat?</li>
 > </details>
 - 2 Participants
+- Used same discussion-guide and prototypes from last session, as new prototype is still too buggy to test from.
 - Neither, existing SecureDrop Users
-- All findings, TBD
+- Findings roughed-out in "Testing Insights Matrix" tab of spreadsheet, yet to cut/paste quotes. Noteworthy moments are summarized in awful all-caps, though.
 
 ### 2.2 Study: Week of 30 Oct
 > <details><summary>Top Findings</summary>
