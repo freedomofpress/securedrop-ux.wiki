@@ -21,9 +21,18 @@
 
 ## What's being tested, and how'd it do?
 * [**Spreadsheet**](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit#gid=0) tracking flows, features, and functionality being looked at. 
+  * Detailed findings and insights are in the "Testing Insights Matrix" tab.
   * _Fancy charts up above are from more detailed info on test participants to date, on the second tab of the spreadsheet_
 
 ## Iterative Studies
+### Week of 19 Nov
+> <details><summary>Top Findings</summary>
+.
+> </details>
+- 2 Participants
+- Neither, existing SecureDrop Users
+- All findings, TBD
+
 ### Week of 30 Oct
 > <details><summary>Top Findings</summary>
 > <p>-</p>
