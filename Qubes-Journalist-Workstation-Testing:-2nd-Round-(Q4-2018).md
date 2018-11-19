@@ -33,9 +33,22 @@
 > <li>How much are we evoking Email vs Chat?</li>
 > </details>
 - 2 Participants
-- Used same discussion-guide and prototypes from last session, as new prototype is still too buggy to test from.
 - Neither, existing SecureDrop Users
-- Findings roughed-out in "Testing Insights Matrix" tab of spreadsheet, yet to cut/paste quotes. Noteworthy moments are summarized in awful all-caps, though.
+- **First user** 
+  - From South Africa but currently in NA
+  - Freelancer
+  - Not familiar with VMs. 
+  - Uses WhatsApp for encrypted comms.
+  - Only just heard about SD through survey.
+- **Second user**
+  - In South America
+  - Linux user
+  - Familiar with VMs, Encryption, etc.; Whonix 
+  - Not highly technical
+  - Uses Mailvelope for encrypted comms. 
+  - Familiar with SD and had previously spoken with Micah about possibly getting it for his newsroom.
+- Findings roughed-out in "Testing Insights Matrix" tab of [spreadsheet](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit#gid=0), yet to cut/paste quotes. Noteworthy moments are summarized in awful all-caps, though.
+- [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing) (same as prior session; new prototype is still too buggy to test from).
 
 ### 2.2 Study: Week of 30 Oct
 > <details><summary>Top Findings</summary>
