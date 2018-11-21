@@ -1,8 +1,8 @@
-## Eleven users, to date. They break-down, accordingly:
-* 2 folks that have never used SecureDrop, 9 existing users.
-* Majority so far have been mid-aged, mid/late career newsroom vets. Even the IT and support folks.
+## Fifteen users, to date. They break-down, accordingly:
+* 5 folks that have never used SecureDrop, 9 existing users.
+* Many so far have been mid-aged, mid/late career newsroom vets. Even the IT and support folks.
 * Three major newsrooms, two non-profits, one imprint(?) newsroom, 2 freelancers.
-* 1/3 of our participants were women, 1 European PoC, and 1 American PoC. 
+* 1/4 of our participants were women, 1 European PoC, and 1 American PoC. 
 * Every-other-week appears to be the average rate at which participants check their current SDs.
   * Two newsrooms check very infrequently, and the rest between every few days and every day.
 * To date we have not tested with any "Expert" or "Not Comfortable" users; those values are null, but shown in the Tech Savvy chart as representative values. Values were also assigned to users post-mortem, not self-assigned.
@@ -32,8 +32,8 @@
 > <li>Paper airplane "is obtuse"</li>
 > <li>How much are we evoking Email vs Chat?</li>
 > </details>
-- 2 Participants
-- Neither, existing SecureDrop Users
+- 4 Participants
+- None, existing SecureDrop Users
 - **First user** 
   - From South Africa but currently in NA
   - Freelancer
@@ -47,6 +47,13 @@
   - Not highly technical
   - Uses Mailvelope for encrypted comms. 
   - Familiar with SD and had previously spoken with Micah about possibly getting it for his newsroom.
+- **Third user**
+  - In North America
+  - Linux user
+  - Familiar with VMs, Mac user
+  - Moderately technical
+  - Reporter for a local corp-owned newsroom; not much IJ experience, it seemed (didn't ask).
+  - Prototype performance issues with this one.
 - Findings roughed-out in "Testing Insights Matrix" tab of [spreadsheet](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit#gid=0), yet to cut/paste quotes. Noteworthy moments are summarized in awful all-caps, though.
 - [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing) (same as prior session; new prototype is still too buggy to test from).
 
