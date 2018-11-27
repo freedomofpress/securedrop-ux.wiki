@@ -42,9 +42,20 @@ Familiar with SD
 ### 2.3 Study: Week of 19 Nov
 > <details><summary>Top Findings</summary>
 >.
+> <p><b>3rd Participant</b>
+> <ul><li>I was surprised at how little encryption seemed to be happening"<li>
+> <li>"Interface felt sleek and tidy"
+> <li>Need to resize to fit prototype better in browser window (waaay shrink!)</li>
+> <li>Overall strong concidence in system</li>
+> <li>Positive iteration on attach wizard; an improvement. Possible TMI for a single screen?</li>
+> <li>For later refinement of app: Messaging in "Save As" should be smarter, more caveating around this stuff; to revisit once braoder app more resolved.</li></ul> </p>
+><p><b>2nd & 1st Participants</b>
+> <ul><li>Instructions— could refine wrt #2</li>
+> <li> BACKUP PLAN!! Must always have one, be more careful to not over-write older versions of prototypes.</li>
+> <li>Font sizing needs to be more easily legible for users for prototype, while full frame fitting into window better; bigger to-do</li>
 > <ul><li>Export flow remains troublesome; second user (ESL) REALLY struggled</li>
-> <li>Paper airplane "is obtuse"</li>
-> <li>How much are we evoking Email vs Chat?</li>
+> <li>Paper airplane button (knockout on the SD qube) "is obtuse"</li>
+> <li>How much are we evoking Email vs Chat?</li><ul></p>
 > </details>
 - 4 Participants
 - None, existing SecureDrop Users
