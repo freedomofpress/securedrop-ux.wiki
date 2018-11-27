@@ -25,6 +25,16 @@
   * _Fancy charts up above are from more detailed info on test participants to date, on the second tab of the spreadsheet_
 
 ## Iterative Studies
+### 2.4 Study: week of 26 Nov
+- 1 Participant
+**NO FINDINGS:** Prototype(s) buggy, participant offered to reschedule
+- Staff editor
+- 10-15yrs as a journo
+- Tech fluence: Expert: I'm comfortable writing code or taking things apart to see how they work
+- Two-Factor Authentication, PGP/GPG encryption, Full-disk encryption, GitHub, Signal, Tor, Windows, mac OS
+Familiar with SD
+- [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1vA0p1LNzNv-cBaqKU-JjQIuWDATA7H0WIDsifbEuCDA/edit?usp=sharing)
+
 ### 2.3 Study: Week of 19 Nov
 > <details><summary>Top Findings</summary>
 >.
