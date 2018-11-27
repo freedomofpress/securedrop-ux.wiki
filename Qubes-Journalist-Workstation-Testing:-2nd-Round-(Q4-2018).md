@@ -30,7 +30,7 @@
 **NO FINDINGS:** Prototype(s) buggy, participant offered to reschedule
   - Participant had established repor w/ FPF folks via past trainings
   - Prototype files had been fully refactored to address issues from prior week; despite that, one minor bug proved to be a roadblock.
-  - Tools capability to mimic Qubes dropdown/flyout in connecting a USB drive, proving very difficult to accurately reproduce.
+  - Tools capability to mimic Qubes dropdown/flyout in connecting a USB drive, proving very difficult to accurately reproduce in Nina's WYSIWYG prototyping tools (yep, plural).
   - Nina/Erik delayed further scheduling for next week, to prioritize fully smoothing-out prototypes this week.
 - Staff editor
 - 10-15yrs as a journo
