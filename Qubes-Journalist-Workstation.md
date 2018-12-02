@@ -18,8 +18,8 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > </details>
 
 #### See the latest UX prototype!
-* Links at the top of [this discussion guide page](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing), and click-path w/ available functionality is described towards the end
-* _Link above updated 16 Nov 2018_
+* Links at the top of [this discussion guide page](https://docs.google.com/document/d/1J4RoRzO5sTc1x0Qt2Tpk8QssLFr2St3e0XFcCPNgB70/edit?usp=sharing), and click-path w/ available functionality is described towards the end
+* _Link above updated 01 Dec 2018_
 ***
 
 ## Related project pages
@@ -96,7 +96,6 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > </table> 
 > </details>
 
-
 > <details><summary><b>Clickable interaction patterns, by task/functionality</b></summary>
 >  <table>
 >   <tr>
@@ -114,6 +113,11 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > </table>
 > </details>
 ***
+#### 03 December
+**Visual Design: First Pass!**
+* Comps (tbd)
+* Screencaps of analogous apps (tbd)
+* Random inspiration (tbd)
 
 #### 27 Oct
 * [Quickie Prototype](https://projects.invisionapp.com/prototype/SD-IWS-OpenOops-cjnpmazdx00flvk01ik6y2dhl/play/0cf6509e) to demonstrate functionality and notifications involved in a send-fail message. 
