@@ -36,6 +36,12 @@
 >—tbd—
 > </details>
 - [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1J4RoRzO5sTc1x0Qt2Tpk8QssLFr2St3e0XFcCPNgB70/edit?usp=sharing)
+  - Studio prototype skipped, Craft prototype refactored accordingly:
+     - 1/3 size reduction
+     - Font sizes all increased to facilitate remote-testing needs (vs reflecting actual client design interests) 
+     - All objects updated to match optimised library items, to improve performance
+     - Published to support in-browser scaling
+     - Debugged w/ help from Erik :)
 ***
 ### 2.4 Study: week of 26 Nov
 - 1 Participant
