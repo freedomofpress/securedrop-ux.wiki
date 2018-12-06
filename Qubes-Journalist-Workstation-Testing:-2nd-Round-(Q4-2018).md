@@ -1,7 +1,8 @@
 ## Seventeen users, to date. They break-down, accordingly:
 * 5 folks that have never used SecureDrop, 12 existing users.
 * 4 freelance journalists, and 13 newsroom staffers from 7 newsrooms
-* Among the 7 newsrooms, each has an average of 4.3 journalists trained to use SecureDrop, but only an average of 1.5 regular users.
+  * Among the 7 newsrooms using SecureDrop, each has trained an average of 4.3 journalists, but only an average of 1.5 whom are regularly "willing to use SecureDrop." 
+  * 4 of the 7 newsrooms have journalists across multiple offices using or needing SecureDrop resources.
 * 2/3 of participants were estimated to be between 36 and 75 years old.
 * 1/4 of our participants were women, 1 European PoC, and 1 American PoC. 
 * 17% of our participants work outside North America
