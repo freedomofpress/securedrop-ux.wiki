@@ -27,7 +27,7 @@
   * _Fancy charts up above are from more detailed info on test participants to date, on the second tab of the spreadsheet_
 
 ## Iterative Studies
-### 2.4 Study, redo: First 2 weeks of December
+### 2.4 Study, redo: Early December
 - 2 participants (including last week's)
 > <details><summary>First participant</summary>
 >—will do—
