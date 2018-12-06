@@ -1,11 +1,12 @@
-## Fifteen users, to date. They break-down, accordingly:
+## Seventeen users, to date. They break-down, accordingly:
 * 5 folks that have never used SecureDrop, 9 existing users.
-* Many so far have been mid-aged, mid/late career newsroom vets. Even the IT and support folks.
-* Three major newsrooms, two non-profits, one imprint(?) newsroom, 2 freelancers.
+* 4 freelance journalists, and 15 newsroom staffers from 7 newsrooms
+* Among the 7 newsrooms, each has an average of 4.3 journalists trained to use SecureDrop, but only an average of 1.5 regular users.
+* 2/3 of participants were estimated to be between 36 and 75 years old.
 * 1/4 of our participants were women, 1 European PoC, and 1 American PoC. 
+* 17% of our participants work outside North America
 * Every-other-week appears to be the average rate at which participants check their current SDs.
   * Two newsrooms check very infrequently, and the rest between every few days and every day.
-* To date we have not tested with any "Expert" or "Not Comfortable" users; those values are null, but shown in the Tech Savvy chart as representative values. Values were also assigned to users post-mortem, not self-assigned.
 * [More About Testing Participants](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing) in more detail (see _Participants_ tabs at bottom of GSheet).
 
 
