@@ -4,7 +4,7 @@
 * 17% of our participants work outside North America.
 * 5 folks that have never used SecureDrop, 12 existing users.
 * 4 freelance journalists, and 13 newsroom staffers from 7 newsrooms
-  * Among the 7 newsrooms using SecureDrop, each has trained an average of 4.3 journalists, but only an average of 1.5 whom are regularly "willing to use SecureDrop." 
+  * Among the 7 newsrooms using SecureDrop, each has trained an average of 4.3 journalists, but only an average of 1.5 are regularly "willing to use SecureDrop." 
   * 4 of the 7 newsrooms have journalists across multiple offices using or needing SecureDrop resources.
 * Every-other-week appears to be the average rate at which participants check their current SDs.
   * Two newsrooms check very infrequently, and the rest between every few days and every day.
@@ -35,7 +35,7 @@
 > <details><summary>Second participant findings</summary>
 >—tbd—
 > </details>
-- [Discussion Guide w/ Prototype Links](#)
+- [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1J4RoRzO5sTc1x0Qt2Tpk8QssLFr2St3e0XFcCPNgB70/edit?usp=sharing)
 ***
 ### 2.4 Study: week of 26 Nov
 - 1 Participant
