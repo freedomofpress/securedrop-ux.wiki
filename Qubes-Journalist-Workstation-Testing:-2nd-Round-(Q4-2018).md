@@ -1,9 +1,9 @@
-## Seventeen users, to date. They break-down, accordingly:
+## Eighteen users, to date. They break-down, accordingly:
 * 2/3 of participants were estimated to be between 36 and 75 years old.
 * Most participants are white, with 1 European PoC, and 1 American PoC. Gender appears about half-and-half along the binary.
 * 17% of our participants work outside North America.
-* 5 folks that have never used SecureDrop, 12 existing users.
-* 4 freelance journalists, and 13 newsroom staffers from 7 newsrooms
+* 6 folks that have never used SecureDrop, 12 existing users.
+* 4 freelance journalists, and 14 newsroom staffers from 7 newsrooms
   * Among the 7 newsrooms using SecureDrop, each has trained an average of 4.3 journalists, but only an average of 1.5 are regularly "willing to use SecureDrop." 
   * 4 of the 7 newsrooms have journalists across multiple offices using or needing SecureDrop resources.
 * Every-other-week appears to be the average rate at which participants check their current SDs.
@@ -28,12 +28,38 @@
 
 ## Iterative Studies
 ### 2.4 Study, redo: Early December
-- 2 participants (including last week's)
-> <details><summary>First participant</summary>
->—will do—
+2 participants (including last week's)
+- Both +40
+- Both self-described "experts"
+- Both trained in security things, one existing SD user
+- Both staff IJs w/ lengthy tenures in journalism
+
+**Top shared findings:**
+- Both participants expected a new window to pop-up to compose replies in
+- Neither participants cited likeness to messaging paradigm, but both recognized email paradigm
+- Both delighted by use of disposable VMs for viewing documents
+- Both confused by "Detaching Drive" Qubes dialog, that followed "Attaching Drive" dialog—but then successfully continued in the export task with the automatically opened "Save As" window.
+  - Sidenote: Hypothesizing this could be very confusing for users when not in the middle of an export task; if simply attaching a drive, what will they be left thinking after seeing that "Detachment" message?
+> <details><summary>First participant highlights</summary>
+> .
+><p>Top Findings:
+> <ul><li> Participant seemed to be pressed for time and somewhat distracted</li>
+> <li>"(current system kvetches)... if this is any faster, I'll have a party at my house!"</li>
+> <li>Inquired about a "Download All" button for files</li>
+> <ul><li>"there’s never a situation where I don’t want to download (any files)."</li></ul>
+> <li>"Oh, another VM for the file. Exciting!"</li>
+> <li>Confused by Qubes "Detatching Device" message that follows "Attaching Device," but moved on to save file via new save-as window, anyway.</li></ul></p>
 > </details>
-> <details><summary>Second participant findings</summary>
->—tbd—
+> <details><summary>Second participant highlights</summary>
+>.
+> <p>Top Findings:
+> <ul><li>Lots of room for disorientation in the viewer applications w/in the disposable VM</li>
+> <li>Encryption to self a nice to have</li>
+> <li>Found #3 confusing in export instructions</li>
+> <li>Didn't spot status bar; could be visibility issue, or just static prototype issue</li>
+> <li>Was interested in scanning metadata to learn about file before opening</li>
+> <li>Printing as secure sharing (so recipient could not re-forward digitally)</li>
+> <li>Confused by Qubes "Detatching Device" message that follows "Attaching Device," but moved on to save file via new save-as window, anyway.</li></ul></p>
 > </details>
 - [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1J4RoRzO5sTc1x0Qt2Tpk8QssLFr2St3e0XFcCPNgB70/edit?usp=sharing)
   - Studio prototype skipped, Craft prototype refactored accordingly:
@@ -56,25 +82,9 @@
 - Two-Factor Authentication, PGP/GPG encryption, Full-disk encryption, GitHub, Signal, Tor, Windows, mac OS
 Familiar with SD
 - [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1vA0p1LNzNv-cBaqKU-JjQIuWDATA7H0WIDsifbEuCDA/edit?usp=sharing)
+***
 
 ### 2.3 Study: Week of 19 Nov
-> <details><summary>Top Findings</summary>
->.
-> <p><b>3rd Participant</b>
-> <ul><li>I was surprised at how little encryption seemed to be happening"<li>
-> <li>"Interface felt sleek and tidy"
-> <li>Need to resize to fit prototype better in browser window (waaay shrink!)</li>
-> <li>Overall strong concidence in system</li>
-> <li>Positive iteration on attach wizard; an improvement. Possible TMI for a single screen?</li>
-> <li>For later refinement of app: Messaging in "Save As" should be smarter, more caveating around this stuff; to revisit once braoder app more resolved.</li></ul> </p>
-><p><b>2nd & 1st Participants</b>
-> <ul><li>Instructions— could refine wrt #2</li>
-> <li> BACKUP PLAN!! Must always have one, be more careful to not over-write older versions of prototypes.</li>
-> <li>Font sizing needs to be more easily legible for users for prototype, while full frame fitting into window better; bigger to-do</li>
-> <ul><li>Export flow remains troublesome; second user (ESL) REALLY struggled</li>
-> <li>Paper airplane button (knockout on the SD qube) "is obtuse"</li>
-> <li>How much are we evoking Email vs Chat?</li><ul></p>
-> </details>
 - 4 Participants
 - None, existing SecureDrop Users
 - **First user** 
@@ -97,10 +107,31 @@ Familiar with SD
   - Moderately technical
   - Reporter for a local corp-owned newsroom; not much IJ experience, it seemed (didn't ask).
   - Prototype performance issues with this one.
+> <details><summary>Top Findings</summary>
+>.
+> <p><b>3rd Participant</b>
+> <ul><li>I was surprised at how little encryption seemed to be happening"<li>
+> <li>"Interface felt sleek and tidy"
+> <li>Need to resize to fit prototype better in browser window (waaay shrink!)</li>
+> <li>Overall strong concidence in system</li>
+> <li>Positive iteration on attach wizard; an improvement. Possible TMI for a single screen?</li>
+> <li>For later refinement of app: Messaging in "Save As" should be smarter, more caveating around this stuff; to revisit once braoder app more resolved.</li></ul> </p>
+><p><b>2nd & 1st Participants</b>
+> <ul><li>Instructions— could refine wrt #2</li>
+> <li> BACKUP PLAN!! Must always have one, be more careful to not over-write older versions of prototypes.</li>
+> <li>Font sizing needs to be more easily legible for users for prototype, while full frame fitting into window better; bigger to-do</li>
+> <ul><li>Export flow remains troublesome; second user (ESL) REALLY struggled</li>
+> <li>Paper airplane button (knockout on the SD qube) "is obtuse"</li>
+> <li>How much are we evoking Email vs Chat?</li><ul></p>
+> </details>
 - Findings roughed-out in "Testing Insights Matrix" tab of [spreadsheet](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit#gid=0), yet to cut/paste quotes. Noteworthy moments are summarized in awful all-caps, though.
 - [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing) (same as prior session; new prototype is still too buggy to test from).
+***
 
 ### 2.2 Study: Week of 30 Oct
+- 2 Participants
+- Both "Somewhat Comfortable," older users
+- Neither, existing SecureDrop Users
 > <details><summary>Top Findings</summary>
 > <p>-</p>
 > <ul><li>Export wizard remains stumbly</li>
@@ -117,12 +148,8 @@ Familiar with SD
 > <ul><li>Good to include mention of "non-profit/foss" in intro-blurb to non-users</li>
 > <li>Should develop a contingency plan for users with sloooooowwwwwww connections</li></ul>
 > </details>
-
-- 2 Participants
-- Both "Somewhat Comfortable," older users
-- Neither, existing SecureDrop Users
 - [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing)
-
+***
 
 ### 2.1 Study: Week of 08 Oct
 - [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)#checklist-21-iteration)
@@ -130,6 +157,7 @@ Familiar with SD
 - [Discussion guide & nav path outline](https://docs.google.com/document/d/1jG81SDJFcoGZn7k2FOqMUIoUxR81EtY8-aU8l76OKJc/edit?usp=sharing)
 - [Invision prototype](https://invis.io/ZWOIRDBDVUM)
 - Online location _(Erik's GMeet—links vary with participant invitations)_
+***
 
 ### 2.0 Study: Week of 01 Oct
 > <details><summary>Findings & Action Items</summary>
@@ -182,11 +210,11 @@ Familiar with SD
 - [Discussion guide & Nav Path Outline](https://docs.google.com/document/d/1y48OMiVdWHuPQIbLv8xNYQsLIYmfsFvVgdyKJ-zytn4/edit?usp=sharing)
 - [Prototype](https://invis.io/WROF204HKT3)
 - Online location _(Erik's GMeet—links vary with participant invitations)_
+***
 
 ## Participant Recruiting
 - Existing customers, Erik handling
 - [Correspondence messaging](https://drive.google.com/open?id=1el2OGf0f0nq2KX1CeSLI_kR4eVuZt693y5wxwl7tO-A)
-
 
 ## Planning
 ### Checklist: 2.1 Iteration
