@@ -1,4 +1,4 @@
-## Community
+### Community
 - [Meetings Page](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings)
 - [Contribute!](https://github.com/freedomofpress/securedrop-ux/wiki/Volunteer-Survey)
 
