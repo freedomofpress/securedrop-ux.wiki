@@ -61,7 +61,7 @@
 > <li>Printing as secure sharing (so recipient could not re-forward digitally)</li>
 > <li>Confused by Qubes "Detatching Device" message that follows "Attaching Device," but moved on to save file via new save-as window, anyway.</li></ul></p>
 > </details>
-- [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1J4RoRzO5sTc1x0Qt2Tpk8QssLFr2St3e0XFcCPNgB70/edit?usp=sharing)
+- [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1WkGQWtut9tt686wld5CPHltDVmY1J_JEyAtH_kS_aFk/edit?usp=sharing)
   - Studio prototype skipped, Craft prototype refactored accordingly:
      - 1/3 size reduction
      - Font sizes all increased to facilitate remote-testing needs (vs reflecting actual client design interests) 
