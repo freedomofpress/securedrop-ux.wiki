@@ -1,0 +1,15 @@
+## Community
+- [Meetings Page](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings)
+- [Contribute!](https://github.com/freedomofpress/securedrop-ux/wiki/Volunteer-Survey)
+
+### Design
+- [Qubes Workstation](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation)
+- [SD Styleguide](https://github.com/freedomofpress/securedrop-styleguide) (_in progress_)
+
+### Research
+- [Qubes Workstation](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018)) (Q3-Q4:2018)
+- Newsroom Discovery (Q3:2018)
+- [Journalist Discovery](https://docs.google.com/document/d/1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM/edit?usp=sharing) (Q1-Q3:2018)
+
+### Etc
+- [Resources](https://github.com/freedomofpress/securedrop-ux/wiki#resources)
