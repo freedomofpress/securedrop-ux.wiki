@@ -1,6 +1,7 @@
 ### Community
 - [Meetings Page](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings)
 - [Contribute!](https://github.com/freedomofpress/securedrop-ux/wiki/Volunteer-Survey)
+  - _^ Really, we need help from practitioners around the world!_
 
 ### Design
 - [Qubes Workstation](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation)
