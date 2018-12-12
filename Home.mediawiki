@@ -22,6 +22,7 @@ Best practice guides for user-centric decisions and activities for design/resear
 ** Research proven survey questions, sample surveys, best practice guides, etc.
 * [http://internetfreedom.secondmuse.com/needfinding/ Needsfining Framework] from SecondMuse (IFF producers)
 * [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
+* [https://simplysecure.org/blog/ SimplySecure Blog] Great articles about keeping the user at the center of open-source projects, and about design particulars in infosec. SS are the lovely peeps hosting Nina in Berlin in January 2019.
 
 == SecureDrop UX Resources==
 * [https://github.com/freedomofpress/securedrop-ux/wiki/New-Study-Template-Page New Study] template page
