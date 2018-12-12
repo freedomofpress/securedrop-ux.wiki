@@ -166,21 +166,21 @@ Familiar with SD
 ***
 
 ### 2.2 UxR Sprint: Week of 16 Oct
-- 5 users, 3 newsrooms
-- Focus on Online/Offline, Sign In, and overall comprehension of what's being looked at  
-- Export & Save functionality, introduced with last participant
-- [Invision prototype](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
-  - Note: at end of discussion guide below, nav-paths are outlined.
-  - Primary updates to this prototype were addition of activity messaging and attach-USB wizard(ish)
-- [Updated discussion guide](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
-- Findings Report from 2.1 sprint (3pg GDoc)
+* 5 users, 3 newsrooms
+* Focus on Online/Offline, Sign In, and overall comprehension of what's being looked at  
+* Export & Save functionality, introduced with last participant
+* [Invision prototype](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
+  * Note: at end of discussion guide below, nav-paths are outlined.
+  * Primary updates to this prototype were addition of activity messaging and attach-USB wizard(ish)
+* [Updated discussion guide](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
+* Findings Report from 2.1 sprint (3pg GDoc)
 
-- [x] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
-- [x] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
-- [x] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
-- [ ] Add "Seen By" in Beta screen
-- [x] Update [available "Export" window ](https://drive.google.com/open?id=1tfjIBjdgIMecG3jdoJk2OPLhoErD3gnl) functionality
-- [x] Add Refresh-bar messaging wrt downloading/decrypting, and grey bars over preview text while things decrypt
+* [x] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
+* [x] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
+* [x] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
+* [ ] Add "Seen By" in Beta screen
+* [x] Update [available "Export" window ](https://drive.google.com/open?id=1tfjIBjdgIMecG3jdoJk2OPLhoErD3gnl) functionality
+* [x] Add Refresh-bar messaging wrt downloading/decrypting, and grey bars over preview text while things decrypt
 
 **Running Themes Addressed*
 - Problem: User expectations management remains incomplete
