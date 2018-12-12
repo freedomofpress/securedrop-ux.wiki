@@ -115,9 +115,15 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 ***
 #### 03 December
 **Visual Design: First Pass!**
-* Comps (tbd)
-* Screencaps of analogous apps (tbd)
-* Random inspiration (tbd)
+Rough mockups approaching look/feel considerations. These include use of color, use of typography, graphic styling, and general use of icons, in the client... as well as some Qubes things.
+* [XFCE theme screencaps](https://drive.google.com/open?id=1LreYN1YlL4xjrRhERLTs_kkmyARM96xC)
+* [Nina's 1st Pass Mockups](https://drive.google.com/open?id=1d45gpSUjKFWAYtfDH1kkEXukpD3Nk6RH) 
+* [Screencaps](https://drive.google.com/open?id=19qEdgSjMb35AyKBylwm5s-AgIJzxfDQi) of analogous apps 
+  * Some of these are mockups of imaginary apps that other designers did and uploaded to Behance, some are of existing apps. WhatsApp and Signal appear to be the most frequently used in place of SD, at newsrooms, for Source communication—so it's important to consider their aesthetics and interaction patterns in the choices we make with our client.
+> <details><summary><b>Approach</b></summary>
+> - tbd -
+> </details>
+***
 
 #### 27 Oct
 * [Quickie Prototype](https://projects.invisionapp.com/prototype/SD-IWS-OpenOops-cjnpmazdx00flvk01ik6y2dhl/play/0cf6509e) to demonstrate functionality and notifications involved in a send-fail message. 
@@ -137,20 +143,6 @@ A likely edge-case, but still something that seems very important to get users o
   * Same file may be exported.
     * Click on the graphic of the fly-out menu in the wizard, to fudge the system automatically detecting an attached drive.
     * If you click "Next" that assumes the user failed at attaching their drive.
-* Open Issues:
-- [x] Jen to inventory error messaging to begin building-in at some point
-      NOTE: [Erik actually initiatied this!](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
-- [ ] Need to break-out bits of prototype to attach to GH Issues for open items Nicholas/team are working on
-- [ ] Need to get Invision Studio working; technical bugs abound!
-
-**Prototype Updates To-Do**
-- [x] Add time-based elements to prototype so user can self-nav the full session
-- [ ] Add "Seen By" in Beta screen
-- [ ] Add "delete" flow
-- [ ] Add file and Source "more" dropdowns
-- [x] Remove bulk of offline screens/functionality; offline mode has been validated as adequate & de-prioritized
-- [ ] <strike>If Invision Studio supports text fields, see about giving password show/hide control functionality</strike>
-- [ ] <strike>If Invision Studio supports text fields, see about adding error messaging to login</strike>
 ***
 
 #### 17 Oct: 2.2 UxR sprint 
@@ -162,7 +154,6 @@ A likely edge-case, but still something that seems very important to get users o
 * [Updated discussion guide](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
 
 **Prototype to be updated from the 2.1 UxR sprint as follows:**
-(list in progress)
 - [x] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
 - [x] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
 - [x] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
