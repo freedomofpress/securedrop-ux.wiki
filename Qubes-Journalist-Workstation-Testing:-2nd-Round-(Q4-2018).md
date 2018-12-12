@@ -173,14 +173,13 @@ Familiar with SD
   * Note: at end of discussion guide below, nav-paths are outlined.
   * Primary updates to this prototype were addition of activity messaging and attach-USB wizard(ish)
 * [Updated discussion guide](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
-* Findings Report from 2.1 sprint (3pg GDoc)
-
-* [x] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
-* [x] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
-* [x] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
-* [ ] Add "Seen By" in Beta screen
-* [x] Update [available "Export" window ](https://drive.google.com/open?id=1tfjIBjdgIMecG3jdoJk2OPLhoErD3gnl) functionality
-* [x] Add Refresh-bar messaging wrt downloading/decrypting, and grey bars over preview text while things decrypt
+* Prototype Updates
+  * [x] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
+  * [x] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
+  * [x] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
+  * [ ] Add "Seen By" in Beta screen
+  * [x] Update [available "Export" window ](https://drive.google.com/open?id=1tfjIBjdgIMecG3jdoJk2OPLhoErD3gnl) functionality
+  * [x] Add Refresh-bar messaging wrt downloading/decrypting, and grey bars over preview text while things decrypt
 
 **Running Themes Addressed*
 - Problem: User expectations management remains incomplete
@@ -196,12 +195,13 @@ Familiar with SD
 ***
 
 ### 2.1 UxR Sprint: Week of 08 Oct
-- 2 users, same newsroom
-- [Invision prototype](https://invis.io/72OJI1R8DTF) _note: linked prototype includes file viewing/exporting functionality that was not shown or reviewed in research sessions_
-  - Remove re-authentication when a user signs-in, goes offline, then goes back online
-  - Updated read/unread pattern to load first-view upon sign-in with selected message being the most recent "Read," with all unreads shown above
-  - Tweaked to language on files in all states
-  - Tweaked language on offline/online banner to improve comprehension and actionability
+- **[Findings Report](https://docs.google.com/document/d/1oDm13LbyNSee1Fxf5kKr4HUApSkyslNhhIEc-LUXN6w/edit?usp=sharing)** (all testing to date, including from this sprint)
+  - 2 users, same newsroom
+  - [Invision prototype](https://invis.io/72OJI1R8DTF) _note: linked prototype includes file viewing/exporting functionality that was not shown or reviewed in research sessions_
+    - Remove re-authentication when a user signs-in, goes offline, then goes back online
+    - Updated read/unread pattern to load first-view upon sign-in with selected message being the most recent "Read," with all unreads shown above
+    - Tweaked to language on files in all states
+    - Tweaked language on offline/online banner to improve comprehension and actionability
 - [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)#checklist-21-iteration)
 - [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
 - [Discussion guide & nav path outline](https://docs.google.com/document/d/1jG81SDJFcoGZn7k2FOqMUIoUxR81EtY8-aU8l76OKJc/edit?usp=sharing)
