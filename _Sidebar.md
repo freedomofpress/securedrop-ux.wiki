@@ -11,5 +11,5 @@
 - Newsroom Discovery (Q3:2018)
 - [Journalist Discovery](https://docs.google.com/document/d/1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM/edit?usp=sharing) (Q1-Q3:2018)
 
-### Etc
+### Et cetera
 - [Resources](https://github.com/freedomofpress/securedrop-ux/wiki#resources)
