@@ -40,7 +40,7 @@
 - Both delighted by use of disposable VMs for viewing documents
 - Both confused by "Detaching Drive" Qubes dialog, that followed "Attaching Drive" dialog—but then successfully continued in the export task with the automatically opened "Save As" window.
   - Sidenote: Hypothesizing this could be very confusing for users when not in the middle of an export task; if simply attaching a drive, what will they be left thinking after seeing that "Detachment" message?
-> <details><summary>First participant highlights</summary>
+> <details><summary><b>First participant highlights</b></summary>
 > .
 ><p>Top Findings:
 > <ul><li> Participant seemed to be pressed for time and somewhat distracted</li>
@@ -50,7 +50,7 @@
 > <li>"Oh, another VM for the file. Exciting!"</li>
 > <li>Confused by Qubes "Detatching Device" message that follows "Attaching Device," but moved on to save file via new save-as window, anyway.</li></ul></p>
 > </details>
-> <details><summary>Second participant highlights</summary>
+> <details><summary><b>Second participant highlights</b></summary>
 >.
 > <p>Top Findings:
 > <ul><li>Lots of room for disorientation in the viewer applications w/in the disposable VM</li>
@@ -107,7 +107,7 @@ Familiar with SD
   - Moderately technical
   - Reporter for a local corp-owned newsroom; not much IJ experience, it seemed (didn't ask).
   - Prototype performance issues with this one.
-> <details><summary>Top Findings</summary>
+> <details><summary><b>Top Findings</b></summary>
 >.
 > <p><b>3rd Participant</b>
 > <ul><li>I was surprised at how little encryption seemed to be happening"<li>
@@ -132,7 +132,7 @@ Familiar with SD
 - 2 Participants
 - Both "Somewhat Comfortable," older users
 - Neither, existing SecureDrop Users
-> <details><summary>Top Findings</summary>
+> <details><summary><b>Top Findings</b></summary>
 > <p>-</p>
 > <ul><li>Export wizard remains stumbly</li>
 >   <ul><li>Unchanged message at top, odd</li>
