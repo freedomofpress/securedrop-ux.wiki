@@ -27,7 +27,7 @@
   * _Fancy charts up above are from more detailed info on test participants to date, on the second tab of the spreadsheet_
 
 ## Iterative Studies
-### 2.4 Study, redo: Early December
+### 2.7 UxR Sprint (2.6 redo): Early December
 2 participants (including last week's)
 - Both +40
 - Both self-described "experts"
@@ -69,7 +69,7 @@
      - Published to support in-browser scaling
      - Debugged w/ help from Erik :)
 ***
-### 2.4 Study: week of 26 Nov
+### 2.6 UxR Sprint: week of 26 Nov
 - 1 Participant
 **NO FINDINGS:** Prototype(s) buggy, participant offered to reschedule
   - Participant had established repor w/ FPF folks via past trainings
@@ -84,7 +84,7 @@ Familiar with SD
 - [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1vA0p1LNzNv-cBaqKU-JjQIuWDATA7H0WIDsifbEuCDA/edit?usp=sharing)
 ***
 
-### 2.3 Study: Week of 19 Nov
+### 2.5 UxR Sprint: Week of 19 Nov
 - 4 Participants
 - None, existing SecureDrop Users
 - **First user** 
@@ -128,7 +128,7 @@ Familiar with SD
 - [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing) (same as prior session; new prototype is still too buggy to test from).
 ***
 
-### 2.2 Study: Week of 30 Oct
+### 2.4 UxR Sprint: Week of 30 Oct
 - 2 Participants
 - Both "Somewhat Comfortable," older users
 - Neither, existing SecureDrop Users
@@ -151,7 +151,57 @@ Familiar with SD
 - [Discussion Guide w/ Prototype Links](https://docs.google.com/document/d/1o0-htRxQWcVbeXg_vS5NUqdggQtPdUruSDkAYz17CgI/edit?usp=sharing)
 ***
 
-### 2.1 Study: Week of 08 Oct
+### 2.3 UxR sprint: Week of 24 Oct 
+* 2 users, 2 newsrooms
+* [Invision prototype](https://projects.invisionapp.com/prototype/SD-IWS-DownloadDecrypt-cjnp346am00f0vk019tyfqvke/play/0cf6509e) that demonstrates time-based activity messages and download/decryption
+  * Click desktop icon
+  * Click sign-in button
+  * Observe: activity messaging in top-left of screen, and contextually where relevant
+  * Click: Benign Artichoke's 6.4mb file, to see download/decrypt. Entire bar is supposed to be clickable, at the start.
+* [Invision prototype](https://invis.io/R8OODHKSWY3#/326526160_0_New_-_JB_On-_OFFLINE) that demonstrates view and export flows
+  * Benign Artichoke's 6.4mb file may be viewed. Window currently only close'able via VM window's "x" button
+  * Same file may be exported.
+    * Click on the graphic of the fly-out menu in the wizard, to fudge the system automatically detecting an attached drive.
+    * If you click "Next" that assumes the user failed at attaching their drive.
+***
+
+### 2.2 UxR Sprint: Week of 16 Oct
+- 5 users, 3 newsrooms
+- Focus on Online/Offline, Sign In, and overall comprehension of what's being looked at  
+- Export & Save functionality, introduced with last participant
+- [Invision prototype](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
+  - Note: at end of discussion guide below, nav-paths are outlined.
+  - Primary updates to this prototype were addition of activity messaging and attach-USB wizard(ish)
+- [Updated discussion guide](https://projects.invisionapp.com/share/R8OODHKSWY3#/screens/326526193)
+- Findings Report from 2.1 sprint (3pg GDoc)
+
+- [x] Add toast messaging for [opening disp-VMs](https://drive.google.com/open?id=1xt4k_fdYS7OHoSNXp8OZmU1C6t_Oc-ia) and delete
+- [x] Refinements to Attach USB wizard(ish), including pings from OS wrt attached drive status
+- [x] Update ordering-by-chronology and mix-in responded-to messages in Beta screen
+- [ ] Add "Seen By" in Beta screen
+- [x] Update [available "Export" window ](https://drive.google.com/open?id=1tfjIBjdgIMecG3jdoJk2OPLhoErD3gnl) functionality
+- [x] Add Refresh-bar messaging wrt downloading/decrypting, and grey bars over preview text while things decrypt
+
+**Running Themes Addressed*
+- Problem: User expectations management remains incomplete
+  - Iterative Solution: Add more toast messages where appropriate—confirm delete action, and what was deleted; confirm downloaded files?; when opening disposable VMs (see above), etc.
+- Problem: Users confused with regards to what is encrypted/decrypted and downloaded, and when.
+  - Iterative Solution: Update "Refresh" text throughout processes to better communicate to users what's going on and when
+    - When downloading messages from server
+    - When decrypting messages
+    - Possibly to tweak "Last Refresh" details to include decryption/download language
+  - Iterative Solution: To discuss with Jen, timing/lag wrt decrypting message text upon load—if it makes sense, will add grey-bars indicating activity where preview text should be in Sources List pane.
+* Problem: Users confused by many things upon entering prototype; "I see read/unread but don't remember having seen those Sources before," when do I take files to the SVS, etc.
+  - Iterative Solution: Update framing of prototype/session in script.
+***
+
+### 2.1 UxR Sprint: Week of 08 Oct
+- 2 users, same newsroom
+- [Invision prototype](https://invis.io/72OJI1R8DTF) _note: linked prototype includes file viewing/exporting functionality that was not shown or reviewed in research sessions_
+  - Remove re-authentication when a user signs-in, goes offline, then goes back online
+  - Updated read/unread pattern to load first-view upon sign-in with selected message being the most recent "Read," with all unreads shown above
+  - Tweaked to language on files in all states
+  - Tweaked language on offline/online banner to improve comprehension and actionability
 - [Planning](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Sept-Oct-2018)#checklist-21-iteration)
 - [Research plan](https://docs.google.com/document/d/1ufhBrFfJNmyl6M2YUHqKJ46AK8F3QRNavWqIcQqwO1c/edit?usp=sharing)
 - [Discussion guide & nav path outline](https://docs.google.com/document/d/1jG81SDJFcoGZn7k2FOqMUIoUxR81EtY8-aU8l76OKJc/edit?usp=sharing)
@@ -159,7 +209,7 @@ Familiar with SD
 - Online location _(Erik's GMeet—links vary with participant invitations)_
 ***
 
-### 2.0 Study: Week of 01 Oct
+### 2.0 UxR Sprint: Week of 01 Oct
 > <details><summary>Findings & Action Items</summary>
 > <p>-</p>
 > <p><em>Hi/lo observations from testing, below. <a href="https://docs.google.com/document/d/1oDm13LbyNSee1Fxf5kKr4HUApSkyslNhhIEc-LUXN6w/edit?usp=sharing">Detailed findings are in the linked GDoc;</a> fully anonymized, and open for comments.</em></p>
