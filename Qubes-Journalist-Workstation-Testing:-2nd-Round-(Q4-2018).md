@@ -23,7 +23,8 @@
 
 ## What's being tested, and how'd it do?
 * [**Spreadsheet**](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit#gid=0) tracking flows, features, and functionality being looked at. 
-  * Detailed findings and insights are in the "Testing Insights Matrix" tab.
+  * Detailed findings and insights are in the **Testing Insights Matrix** tab.
+    * Insights collaboratively compiled between Nina and Erik, after each session—beginning with p12; earlier participants, ~75% of things put into spreadsheet.
   * _Fancy charts up above are from more detailed info on test participants to date, on the second tab of the spreadsheet_
 
 ## Iterative Studies
