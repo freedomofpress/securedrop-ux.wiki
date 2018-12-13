@@ -114,7 +114,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > </details>
 ***
 #### 13 December
-**Visual Design: First Pass!**
+**Visual Design: First Pass**
 Rough mockups approaching look/feel considerations. These include use of color, use of typography, graphic styling, and general use of icons, in the client... as well as some Qubes things.
 * **[Guided PDF for review](#)**
 * Things Dump
