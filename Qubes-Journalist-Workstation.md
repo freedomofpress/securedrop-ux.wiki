@@ -116,12 +116,15 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 #### 13 December
 **Visual Design: First Pass**
 Rough mockups approaching look/feel considerations. These include use of color, use of typography, graphic styling, and general use of icons, in the client... as well as some Qubes things.
-* **[Guided PDF for review](#)**
-* Things Dump
-  * [XFCE theme screencaps](https://drive.google.com/open?id=1LreYN1YlL4xjrRhERLTs_kkmyARM96xC)
-  * [Nina's 1st Pass Mockups](https://drive.google.com/open?id=1d45gpSUjKFWAYtfDH1kkEXukpD3Nk6RH) 
-  * [Screencaps](https://drive.google.com/open?id=19qEdgSjMb35AyKBylwm5s-AgIJzxfDQi) of analogous apps 
-     * Some of these are mockups of imaginary apps that other designers did and uploaded to Behance, some are of existing apps. WhatsApp and Signal appear to be the most frequently used in place of SD, at newsrooms, for Source communication—so it's important to consider their aesthetics and interaction patterns in the choices we make with our client.
+* [Nina's 1st Pass Mockups](https://drive.google.com/open?id=1d45gpSUjKFWAYtfDH1kkEXukpD3Nk6RH) 
+   * Two rough "Directions" to be refined further.
+   * Does one or the other appeal to you more, and why?
+   * What is working and what is not working, in one or the other?
+* [XFCE theme screencaps](https://drive.google.com/open?id=1LreYN1YlL4xjrRhERLTs_kkmyARM96xC)
+* [Screencaps](https://drive.google.com/open?id=19qEdgSjMb35AyKBylwm5s-AgIJzxfDQi) of analogous apps 
+     * Some of these are mockups of imaginary apps that other designers did and uploaded to Behance, some are of existing apps. 
+     * WhatsApp and Signal appear to be the most frequently used in place of SD, at newsrooms, for Source communication—so it's important to consider their aesthetics and interaction patterns in the choices we make with our client.
+     * Do some of these resonate with you? Which ones? Would you like the client to take inspiration from some? Let me know!
 
 **What do you guys want?**
 - Do any of the analogous messaging app designs in the analogous directory resonate with what you'd like to see for the SecureDrop Client?
