@@ -113,16 +113,55 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > </table>
 > </details>
 ***
-#### 03 December
+#### 13 December
 **Visual Design: First Pass!**
 Rough mockups approaching look/feel considerations. These include use of color, use of typography, graphic styling, and general use of icons, in the client... as well as some Qubes things.
-* [XFCE theme screencaps](https://drive.google.com/open?id=1LreYN1YlL4xjrRhERLTs_kkmyARM96xC)
-* [Nina's 1st Pass Mockups](https://drive.google.com/open?id=1d45gpSUjKFWAYtfDH1kkEXukpD3Nk6RH) 
-* [Screencaps](https://drive.google.com/open?id=19qEdgSjMb35AyKBylwm5s-AgIJzxfDQi) of analogous apps 
-  * Some of these are mockups of imaginary apps that other designers did and uploaded to Behance, some are of existing apps. WhatsApp and Signal appear to be the most frequently used in place of SD, at newsrooms, for Source communication—so it's important to consider their aesthetics and interaction patterns in the choices we make with our client.
-> <details><summary><b>Approach</b></summary>
-> - tbd -
-> </details>
+* **[Guided PDF for review](#)**
+* Things Dump
+  * [XFCE theme screencaps](https://drive.google.com/open?id=1LreYN1YlL4xjrRhERLTs_kkmyARM96xC)
+  * [Nina's 1st Pass Mockups](https://drive.google.com/open?id=1d45gpSUjKFWAYtfDH1kkEXukpD3Nk6RH) 
+  * [Screencaps](https://drive.google.com/open?id=19qEdgSjMb35AyKBylwm5s-AgIJzxfDQi) of analogous apps 
+     * Some of these are mockups of imaginary apps that other designers did and uploaded to Behance, some are of existing apps. WhatsApp and Signal appear to be the most frequently used in place of SD, at newsrooms, for Source communication—so it's important to consider their aesthetics and interaction patterns in the choices we make with our client.
+
+**What do you guys want?**
+- Do any of the analogous messaging app designs in the analogous directory resonate with what you'd like to see for the SecureDrop Client?
+- Dark, Light, don't matter?
+
+**Brand considerations:**
+- Do we want to tout the SecureDrop brand?
+- Would showing the brand present security risks?
+- Would presenting the brand simply be obnoxious?
+- Would it be helpful to users to boldly remind them which app they're using with the SD brand?
+
+**Color considerations:**
+- Legibility to live humans staring at content on a bright monitor
+- Legibility to snooping cameras seeking to capture information from a digital screen
+- What's simply pleasing or soothing?
+- On-brand without looking corporate-blue?
+
+**In testing, journalists expressed:**
+- An excitement for something sleek, clean, and modern
+- An intereest in seeing encryption/decryption things made visible & easy
+- A desire for features that facilitate team collaboration & workflow
+  - Who's seen what?
+  - Who's replied to which Sources?
+  - Private messaging among newsroom folks within Source views, desirable
+- A general disdain for ever throwing things away; so, anything to help sort signal from noise, good.
+  - Maybe starring isn't so bad after all?
+- Concerns with exposing real names and/or photos to Sources
+
+**Qubes things:**
+
+_VM Window Styling_
+- Working off "Flat" XFCE theme with thinned sides & bottom edges
+  - No window bevels, outlines, or overlaid gradients
+  - No black dropshadows; each colorway should have its own darkened color dropshadow for text and for the window itself.
+  - No rounded corners... as 2 rounded corners at the top and two square corners at the bottom appears dated, and 4 rounded corners would look wonky in the Disp-VM viewer apps.
+  - Kill the far-left and 4th-right button at the top of the windows, as they'll be more likely to cause confusion than provide beneficial utility.
+
+_Desktop(s)_
+- Something with texture that's not distracting (so, a nature image) will help visually boost the VM windows up from the desktop—something that noticeably does not happen with the flat-color desktops.
+- The exploding-Qubes logo thing is darn nifty, but too similar to the SecureDrop logo
 ***
 
 #### 27 Oct
