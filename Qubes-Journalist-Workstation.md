@@ -115,7 +115,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 ***
 #### 13 December
 **Visual Design: First Pass**
-Rough mockups approaching look/feel considerations. These include use of color, use of typography, graphic styling, and general use of icons, in the client... as well as some Qubes things.
+Rough mockups approaching look/feel considerations. These include use of color, use of typography, graphic styling, and general use of icons, in the client... as well as some Qubes things. [**TEAM FEEDBACK**](https://github.com/freedomofpress/securedrop-ux/issues/16#issuecomment-447067814) _from review in UX meeting_
 * [Nina's 1st Pass Mockups](https://drive.google.com/open?id=1d45gpSUjKFWAYtfDH1kkEXukpD3Nk6RH) 
    * Two rough "Directions" to be refined further.
    * Does one or the other appeal to you more, and why?
