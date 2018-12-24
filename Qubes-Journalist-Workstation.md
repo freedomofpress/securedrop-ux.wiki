@@ -37,10 +37,10 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * August 2018: Preliminary research
 * September 2018: Alpha 0.1 UX & QT build begun
 * October 2018: Design & RITE testing sprints begin
+* November 2018: Alpha released & submitted for a security audit
 * Targeting...
-  * Mid November: Alpha Code freeze, to deploy workstation for auditor review
-  * Feb 2019: Pilot testing to begin with select customers
-  * June(ish) 2019: 1.0 Beta release
+  * Apr 2019: Pilot testing to begin with select customers
+  * Oct(ish) 2019: 1.0 Beta release
 
 ## Production UX Outputs
 * [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
