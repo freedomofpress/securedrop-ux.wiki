@@ -24,7 +24,7 @@ We look forward to working with you!
 ** Example Craft/practice skills: Visual design (product), expert; interaction design (product), strong; service design, novice; communications and branding design, 3yrs; research facilitation, interested in learning; CSS, can get by; statistical analysis, former career; research planning/recruiting, past job; graphic design, studied in college; etc.
 ** Example tool skills: Framer, Sketch, Invision, Axure, hand-coded prototyping, paper prototyping, etc.
 ** Example specialty highlights: ARIA expertise, l10n, wrote book on conducting card-sorts, experience with elderly users, etc.
-** Portfolio or website to share?
+* Portfolio or website to share?
 * Relevant experience (paid or volunteer) contributing to other FOSS, security-centric, human rights, or general pro-bono projects (it's more than ok, if not!)?
 ** Github repo, website, or related community pages to share?
 * Do you have specific contribution interests? 
