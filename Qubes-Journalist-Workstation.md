@@ -1,6 +1,6 @@
 ## Problem 
 #### Current web-based Journalist experience is cumbersome and time-intensive.
-Multi-device (6!) experience is confusing and time-involved. Dependence on, [Tails](https://tails.boum.org/), a [live USB](https://en.wikipedia.org/wiki/Live_USB) operating system, for USB sticks burdens users with Tails usability issues, which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
+Multi-device (6!) experience is confusing and time-involved. Dependence on, [Tails](https://tails.boum.org/) (a [live USB](https://en.wikipedia.org/wiki/Live_USB) operating system for USB sticks) burdens users with Tails usability issues, which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
 
 > <details><summary>Read More</summary>
 > Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to influence source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive. The current architecture's encryption needs additionally make it impossible for journalists to immediately access relevant metadata, which is hypothesized to force the creation a manual-spreadsheet "log" to overcome.
@@ -113,6 +113,20 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > </table>
 > </details>
 ***
+#### 21 December
+**Visual Design Things**
+A few iterations on what was presented last week, and next-steps discussion.
+- [Deliverables shown](https://drive.google.com/open?id=1VNBeU_brFiTTE3zBaKLO32m-DcCCmMbH)
+- Crit notes from review w/ @eloquence, in the comments w/in the [master GH Issue](https://github.com/freedomofpress/securedrop-ux/issues/16#issuecomment-449461727).
+##### Notes on this round's mockups:
+- Bub-01, Bub-02, and StarCol-01 all show different stylistic approaches to doing convo bubbles
+- Bub-03 shows the direction from Bub-02 extended to factor-in files
+- ClickThru3 shows what messaging to Sources and internal messaging among just the newsroom team, could look like as both visible in the same window. Also demonstrates option of showing all journalist messages in a solid bubble, and working with the ux paradigm of "Sender = white, Recipient = dark" for bubble coloration.
+- Things changed since last review: Interactive starring in its own column on the left, added
+    Logo rotated
+- LouisVuitton-ish patterning of messages pane, removed
+***
+
 #### 13 December
 **Visual Design: First Pass**
 Rough mockups approaching look/feel considerations. These include use of color, use of typography, graphic styling, and general use of icons, in the client... as well as some Qubes things. [**TEAM FEEDBACK**](https://github.com/freedomofpress/securedrop-ux/issues/16#issuecomment-447067814) _from review in UX meeting_
