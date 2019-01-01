@@ -1,6 +1,7 @@
 ## Eighteen users, to date. They break-down, accordingly:
 * 2/3 of participants were estimated to be between 36 and 75 years old.
-* Most participants were white, with 1 European PoC, and 1 American PoC. Gender appears about half-and-half along the binary. Increased attention is desired for future studies to more aggressively recruit from marginalized populations, and organizations outside North America.
+* Most participants were white, with 1 European PoC, and 1 American PoC. Gender appears about half-and-half along the binary. 
+  * Increased attention is desired for future studies to more aggressively recruit from marginalized populations, and from journalists working with organizations outside North America.
 * 17% of participants work outside North America.
 * 6 folks that have never used SecureDrop, 12 existing users.
 * 4 freelance journalists, and 14 newsroom staffers from 7 newsrooms
