@@ -4,7 +4,7 @@
 
 ## Attending
 
-- @ninavizz, @redshiftzero
+- @ninavizz, @redshiftzero, @eloquence
 
 ## Place
 
