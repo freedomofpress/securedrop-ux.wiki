@@ -113,6 +113,17 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > </table>
 > </details>
 ***
+#### 30 January
+**Visual Design Things**
+- First [live-ish prototype-ish](https://invis.io/BPQ9BI74H7J); just clicking around the first 4 Source Accounts at the top, works. 
+- It's a nice way to see the current VisDe direction, with some interactivity. This will continue to get built-out and iterated upon for showing VisDe, going forward.
+***
+#### 17 January
+*Visual Design Things**
+- Reviewed progress in UX Meeting. 
+- Notes [here](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190117)
+***
+
 #### 21 December
 **Visual Design Things**
 A few iterations on what was presented last week, and next-steps discussion.
