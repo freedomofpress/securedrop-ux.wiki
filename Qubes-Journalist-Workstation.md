@@ -119,7 +119,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 - It's a nice way to see the current VisDe direction, with some interactivity. This will continue to get built-out and iterated upon for showing VisDe, going forward.
 ***
 #### 17 January
-*Visual Design Things**
+**Visual Design Things**
 - Reviewed progress in UX Meeting. 
 - Notes [here](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190117)
 ***
