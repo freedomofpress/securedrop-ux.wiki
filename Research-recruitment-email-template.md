@@ -1,6 +1,7 @@
 Notes: These emails can be used to send to people who are SecureDrop users; journalists, instance admins, and others.
 
-If you have a relationship with a SecureDrop user, you can use this email template to ask them if they're interested in taking part.
+If you have a relationship with a SecureDrop user, you can use this email template to ask them if they're
+interested in taking part.
 
 --------
 
