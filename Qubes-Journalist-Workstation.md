@@ -121,6 +121,17 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 #### 17 January
 **Visual Design Things**
 - Reviewed progress in UX Meeting. 
+- Presented: 
+  - [David Bowie](https://drive.google.com/open?id=1zMeXjieAUqfkxvOnSsdjN-uxccylL0U5)
+    - Berry/blue color schema, with dark bar at top
+    - Larger-scale hexagons pattern in background
+    - Cyan error messaging contrast color
+  - [Elton John](https://drive.google.com/open?id=1Aa4-0mAi3N7Ai5oEolxujFg41Sy2z_2V)
+    - Electric blue & purple color schema, with light bar at top
+    - Smaller-scale hexagons pattern in background
+    - Magenta error messaging contrast color
+  - [LogJam](https://drive.google.com/open?id=1JSPLHmpZFFvLRJqQnA78ENKIyktknLD8)
+    - Shows Tor "button" in upper-right, and a really bad way to present multi-error messaging
 - Notes [here](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190117)
 ***
 
