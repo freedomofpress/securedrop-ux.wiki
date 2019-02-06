@@ -36,7 +36,7 @@ Best practice guides for user-centric decisions and activities for design/resear
 ** Taking notes of a user working with the product, of a user interview, or a straight transcript of either? Awesome! 
 ** Out of respect for research participants it is a UX industry standard to always redact notes and/or transcripts, before sharing with a broader team. For SecureDrop, the need to protect participant and contributor safety is clearly more urgent. 
 ** Please NEVER share notes or transcripts from a research session, before fully redacting. 
-*** If using GitHub Wiki, GDocs, or any tool that preserves document history, please be mindful to 'cut-and-paste redacted text into a new document', and to ONLY share that document.
+*** If using GitHub Wiki, GDocs, or any tool that preserves document history, please be mindful to '''cut-and-paste redacted text into a new document''', and to ONLY share that document.
 
 = User Research =
 As a project brought to life by a community of generous volunteers, publicly available and easy to consume evidence of user needs as uncovered through human-centered research, is vital.
