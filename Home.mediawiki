@@ -32,6 +32,7 @@ Best practice guides for user-centric decisions and activities for design/resear
 * In-progress Personas work for [https://drive.google.com/open?id=18Q9QtgQu_eKm1-2--1oJe5YSbbZeYxdW Source] and Journalist users (''journalist linked artifacts tbd'')
 * Newsroom profiles and journey maps documenting SecureDrop workflows ''linked artifacts tbd''
 * [[Survey Resources]]
+* [[Redaction Guide]]
 
 = User Research =
 As a project brought to life by a community of generous volunteers, publicly available and easy to consume evidence of user needs as uncovered through human-centered research, is vital.
