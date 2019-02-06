@@ -52,7 +52,7 @@ The SecureDrop team is constantly fighting two battles: security and usability. 
 As an admin using SecureDrop, you can help by taking part in a 30 minute interview conducted by a member of the SecureDrop UX team.
 
 * What happens after the interview?
-A transcript of the conversation will be sent for you to approve, even before it is shared with the SecureDrop team. You also get to decide if it is published for everyone to see or if it is only shared among the people participating in the SecureDrop UX team.
+A transcript may be generated during the interview. Should this happen, it will be fully redacted and anonymized before being shared.
 
 * How will this help me?
 With these interviews we can better understand the mental model of a SecureDrop admin and adapt the conceptual model of the system accordingly. [3]
@@ -82,7 +82,7 @@ The SecureDrop[0] team is constantly fighting two battles: security and usabilit
 
 * What happens after the interview?
 
-A transcript of the conversation will be sent for you to approve, even before it is shared with the SecureDrop team. You also get to decide if it is shared among the people participating in the SecureDrop UX team or not shared at all.
+A transcript may be generated during the interview. Should this happen, it will be fully redacted and anonymized before being shared.
 
 * How will this help me?
 
