@@ -23,6 +23,8 @@ https://github.com/freedomofpress/securedrop-ux/issues/44
   - Design ideas progress from least-impact to highest-impact wrt text & styles changes
     - 2 basic directions presented: Ordered List vs Messaging Bubble
     - First slides cut-paste existing text verbatim, to preserve existing translations work
+    - Further slides present recommended edits to reduce cognitive burden, ease UI test parsing
+    - Furthest slides hide Encryption stuff behind a hidden Div; let the experts read that, don't intimidate non-GPG users with what is likely to promote imposter syndrome and potentially divert use to an insecure "but friendlier" medium.
   - Key Considerations between the two
     - Messaging bubble treatment obvs prioritizes urgency in a pleasing fashion; however, the "message" not going away when a user has changed their settings, is likely to be confusing. Tech realities vs user expectations.
     - Ordered List treatment is dependent on true (vs what we'd prefer) dependencies being shown in ordered priority.
@@ -37,3 +39,13 @@ https://github.com/freedomofpress/securedrop-ux/issues/44
     - **Hide/Show Passcode:** Spiffier presentation; whole bar clickable, white-on-grey type treatment enhances accessibility with a low-contrast, while also making it more difficult for cameras to legibly capture information from afar
 
 - Feedback
+  - Everyone prefers Message bubble treatment, yet agrees with hypothesis it will confuse users by not being ephemeral
+  - Ordered List version gets the green light
+  - Body font too disruptive to change in such a quick fix release
+  - Let's discuss the tangential tweaks (including what the default newsroom logo shipped with the product and included in documentation, is), in a future meeting?
+  - Erik and Jen on the fence about swapping items 2 and 3. Nina feels strongly that ordering is more user-centered, as-is. John agrees with Nina. Who will win the bloody battle?
+
+- Action Items
+  - Nina to finish complete instructional page
+  - Nina to cut-paste PNGs of page mockups into parent Issue in GH Repo
+  - Nina to finalize text & cut-art for coding, and separately put into same GH issue
