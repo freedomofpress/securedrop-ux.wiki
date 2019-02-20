@@ -11,7 +11,7 @@ Open, community-based software projects developing tools for humans real needs, 
 Public meetings are scheduled weekly. You don’t need to be a member of the UX team to participate, just show-up and introduce yourself. RSVP's are appreciated, and meeting agendas typically come together on each meeting's wiki page, ad-hoc, the day before.
 * Time: [https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15 17:00-17:30 UTC (9 AM PDT)] every Thursday. Note: Time updated to reflect daylight savings time weirdness! 
 * Place: https://meet.jit.si/QuickWizardsDanceHigh
-* [[Meetings|Meeting agenda (top of page) & archive of past meetings ]] 
+* [[Meetings|Upcoming & Past Meetings (list by date, w/ notes from past meetings)]] 
 
 = Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
