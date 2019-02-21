@@ -3,13 +3,14 @@
 17:00-17:30 UTC
 
 ## Attending
-@ninavizz, @eloquence, ??
+@ninavizz, @eloquence, @redshiftzero, @kushaldas, @creviera
 
 ## Place
 
 https://meet.jit.si/QuickWizardsDanceHigh
 
 # Agenda
+(notes tbd)
 
 Please add your agenda requirements -
 - Tooling discussion: Sketch, Zeppelin, etc
