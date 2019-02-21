@@ -3,7 +3,7 @@
 17:00-17:30 UTC
 
 ## Attending
-@ninavizz, @eloquence
+@ninavizz, @eloquence, ??
 
 ## Place
 
