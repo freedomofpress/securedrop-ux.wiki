@@ -1,16 +1,17 @@
 # UX Meetings
 Come and join our weekly conversation and/or crit, on all things user experience for SecureDrop!
 
-**Thursdays 17:00 UTC, at https://meet.jit.si/QuickWizardsDanceHigh**
+**Thursdays 17:00 UTC**, at https://meet.jit.si/QuickWizardsDanceHigh
 
 Interested in attending a meeting you don't yet see a page for? Go ahead and create that new page using [our meeting template](../Meeting-template) and add yourself as an RSVP'd attendee. If you're new add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
 
 ### Next Meeting
-- **28 February 2019**
+**28 February 2019**
+
+Meeting (30min) Agenda:
   - **Crit:** [Workstation Briefcase/Export Flow](https://github.com/freedomofpress/securedrop-ux/issues/34#issuecomment-466822625) (follow-up from 07 Feb 1st rev)
 
 [Meeting template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)`
-
 
 ---
 ### Past Meetings
