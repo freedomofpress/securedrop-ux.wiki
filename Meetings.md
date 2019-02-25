@@ -3,7 +3,7 @@ Come and join our weekly conversation and/or crit, on all things user experience
 
 **Thursdays 17:00 UTC, at https://meet.jit.si/QuickWizardsDanceHigh**
 
-Interested in attending a meeting you don't yet see a page for? Go ahead and create that new page using [our meeting template](../Meeting-template) and add yourself as an RSVP'd attendee. If you're new add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. Helpful tool, [meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)!
+Interested in attending a meeting you don't yet see a page for? Go ahead and create that new page using [our meeting template](../Meeting-template) and add yourself as an RSVP'd attendee. If you're new add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
 
 ### Next Meeting
 - **28 February 2019**
