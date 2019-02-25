@@ -1,0 +1,61 @@
+# UX Meetings
+Come and join our weekly conversation and/or crit, on all things user experience for SecureDrop!
+
+**17:00 UTC, at https://meet.jit.si/QuickWizardsDanceHigh**
+
+Interested in attending a meeting you don't yet see a page for? Go ahead and create that new page using [our meeting template](../Meeting-template) and add yourself as an RSVP'd attendee. If you're new add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
+
+Random: Useful tool, [meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)! 
+
+### Next Meeting
+- 28 February 2019
+- [Meeting template](../Meeting-template)
+
+---
+### Past Meetings
+- [**21 February 2019**](../UX-meeting-20190221)
+  - Crit, Workstation things: Downloads
+- [**14 February 2019**](../UX-meeting-20190214) `<valentine>UX, plz to be mine?</valentine>`
+  - Crit & Discussion: NoScript issue & user-facing messaging
+- [**07 February 2019**](../UX-meeting-20190207)
+- [**30 January 2019**](UX-meeting-20190124)
+- 24 January 2019 `notesfail`
+- [**17 January 2019**](UX-meeting-20190117)
+
+## 2018
+_...the below pages all need their links updated to GitHub Markdown format, from MediaWiki. FYI. :)_
+- [[UX meeting 20181213|13 December 2018]]
+- [[UX meeting 20181129|29 November 2018]]
+- no meeting, 22 November 2018 (gobble, gobble!)
+- [[UX meeting 20181115|15 November 2018]]
+- no meeting, 08 November 2018
+- [[UX meeting 20181101|01 November 2018]]
+- [[UX meeting 20181025|25 October 2018]]
+- [[UX meeting 20181018|18 October 2018]]
+- [[UX meeting 20181011|11 October 2018]]
+- [[UX meeting 20181004|04 October 2018]]
+- [[UX meeting 20180927|27 September 2018]]
+- [[UX meeting 20180920|20 September 2018]]
+- [[UX meeting 20180913|13 September 2018]]
+- [[UX Meeting 20180906|06 September 2018]]
+- [[UX meeting 20180830|30 August 2018]]
+- [[UX meeting 20180823|23 August 2018]]
+- [[UX meeting 20180816|16 August 2018]]
+- [[UX meeting 20180809|9 August 2018]]
+- [[UX meeting 20180802|2 August 2018]]
+- [[UX meeting 20180726|26 July 2018]]
+- [[UX meeting 20180719|19 July 2018]]
+- [[UX meeting 20180709|9 July 2018]]
+- [[UX meeting 20180702|2 July 2018]]
+- [[UX meeting 20180625|25 June 2018]]
+- [[UX meeting 20180618|18 June 2018]]
+- [[UX meeting 20180611|11 June 2018]]
+- [[UX meeting 20180604|4 June 2018]]
+- [[UX meeting 20180521|21 May 2018]]
+- [[UX meeting 20180514|14 May 2018]]
+- [[UX meeting 20180507|7 May 2018]]
+- [[UX meeting 20180430|30 April 2018]]
+- [[UX meeting 20180423|23 April 2018]]
+- [[UX meeting 20180416|16 April 2018]]
+- [[UX meeting 20180409|9 April 2018]]
+- [[UX meeting 20180326|26 March 2018]]
