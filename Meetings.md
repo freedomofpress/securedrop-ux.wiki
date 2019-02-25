@@ -1,29 +1,29 @@
 # UX Meetings
 Come and join our weekly conversation and/or crit, on all things user experience for SecureDrop!
 
-**17:00 UTC, at https://meet.jit.si/QuickWizardsDanceHigh**
+**Thursdays 17:00 UTC, at https://meet.jit.si/QuickWizardsDanceHigh**
 
-Interested in attending a meeting you don't yet see a page for? Go ahead and create that new page using [our meeting template](../Meeting-template) and add yourself as an RSVP'd attendee. If you're new add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
-
-Random: Useful tool, [meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)! 
+Interested in attending a meeting you don't yet see a page for? Go ahead and create that new page using [our meeting template](../Meeting-template) and add yourself as an RSVP'd attendee. If you're new add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. Helpful tool, [meeting planner across timezones!](https://www.timeanddate.com/worldclock/meeting.html)!
 
 ### Next Meeting
-- 28 February 2019
-- [Meeting template](../Meeting-template)
+- **28 February 2019**
+
+[Meeting template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)`
+
 
 ---
 ### Past Meetings
 - [**21 February 2019**](../wiki/UX-meeting-20190221)
   - Crit: Workstation Downloads
-- [**14 February 2019**](../UX-meeting-20190214) `<valentine>UX, plz to be mine?</valentine>`
+- [**14 February 2019**](../wiki/UX-meeting-20190214) `<valentine>UX, plz to be mine?</valentine>`
   - Crit & Discussion: Source Experience, NoScript issue & user-facing messaging
-- [**07 February 2019**](../UX-meeting-20190207)
+- [**07 February 2019**](../wiki/UX-meeting-20190207)
   - Crit: Workstation Shopping Cart Flow + Network Activity Indicator
   - Discussion: Workstation, Seen/Unseen on files?
-- [**30 January 2019**](../UX-meeting-20190124)
+- [**30 January 2019**](../wiki/UX-meeting-20190124)
   - Discussion: Ongoing grant-ask things, "ecosystem ux" stuff across projects
 - 24 January 2019 `notesfail`
-- [**17 January 2019**](../UX-meeting-20190117)
+- [**17 January 2019**](../wiki/UX-meeting-20190117)
   - Crit: Workstation, VisDe progress
   - Discussion: Workstation, logjams & network issues
 
