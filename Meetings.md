@@ -14,16 +14,18 @@ Random: Useful tool, [meeting planner across timezones!](https://www.timeanddate
 ---
 ### Past Meetings
 - [**21 February 2019**](../UX-meeting-20190221)
-  - Crit, Workstation things: Downloads
+  - Crit: Workstation Downloads
 - [**14 February 2019**](../UX-meeting-20190214) `<valentine>UX, plz to be mine?</valentine>`
-  - Crit & Discussion: NoScript issue & user-facing messaging
+  - Crit & Discussion: Source Experience, NoScript issue & user-facing messaging
 - [**07 February 2019**](../UX-meeting-20190207)
   - Crit: Workstation Shopping Cart Flow + Network Activity Indicator
   - Discussion: Workstation, Seen/Unseen on files?
-- [**30 January 2019**](UX-meeting-20190124)
-  - Discussion: Ongoing grant-ask things, "ecosystem ux' across projects
+- [**30 January 2019**](../UX-meeting-20190124)
+  - Discussion: Ongoing grant-ask things, "ecosystem ux" stuff across projects
 - 24 January 2019 `notesfail`
-- [**17 January 2019**](UX-meeting-20190117)
+- [**17 January 2019**](../UX-meeting-20190117)
+  - Crit: Workstation, VisDe progress
+  - Discussion: Workstation, logjams & network issues
 
 ## 2018
 _...the below pages all need their links updated to GitHub Markdown format, from MediaWiki. FYI. :)_
