@@ -13,7 +13,7 @@ Random: Useful tool, [meeting planner across timezones!](https://www.timeanddate
 
 ---
 ### Past Meetings
-- [**21 February 2019**](../UX-meeting-20190221)
+- [**21 February 2019**](../wiki/UX-meeting-20190221)
   - Crit: Workstation Downloads
 - [**14 February 2019**](../UX-meeting-20190214) `<valentine>UX, plz to be mine?</valentine>`
   - Crit & Discussion: Source Experience, NoScript issue & user-facing messaging
