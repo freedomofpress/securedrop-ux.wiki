@@ -18,7 +18,10 @@ Random: Useful tool, [meeting planner across timezones!](https://www.timeanddate
 - [**14 February 2019**](../UX-meeting-20190214) `<valentine>UX, plz to be mine?</valentine>`
   - Crit & Discussion: NoScript issue & user-facing messaging
 - [**07 February 2019**](../UX-meeting-20190207)
+  - Crit: Workstation Shopping Cart Flow + Network Activity Indicator
+  - Discussion: Workstation, Seen/Unseen on files?
 - [**30 January 2019**](UX-meeting-20190124)
+  - Discussion: Ongoing grant-ask things, "ecosystem ux' across projects
 - 24 January 2019 `notesfail`
 - [**17 January 2019**](UX-meeting-20190117)
 
