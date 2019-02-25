@@ -7,6 +7,7 @@ Interested in attending a meeting you don't yet see a page for? Go ahead and cre
 
 ### Next Meeting
 - **28 February 2019**
+  - Crit: [Workstation Briefcase/Export Flow](https://github.com/freedomofpress/securedrop-ux/issues/34#issuecomment-466822625) (follow-up from 07 Feb 1st rev)
 
 [Meeting template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)`
 
@@ -18,7 +19,7 @@ Interested in attending a meeting you don't yet see a page for? Go ahead and cre
 - [**14 February 2019**](../wiki/UX-meeting-20190214) `<valentine>UX, plz to be mine?</valentine>`
   - Crit & Discussion: Source Experience, NoScript issue & user-facing messaging
 - [**07 February 2019**](../wiki/UX-meeting-20190207)
-  - Crit: Workstation Shopping Cart Flow + Network Activity Indicator
+  - Crit: Workstation Briefcase Flow + Network Activity Indicator
   - Discussion: Workstation, Seen/Unseen on files?
 - [**30 January 2019**](../wiki/UX-meeting-20190124)
   - Discussion: Ongoing grant-ask things, "ecosystem ux" stuff across projects
