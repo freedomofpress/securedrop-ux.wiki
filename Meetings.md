@@ -3,15 +3,19 @@ Come and join our weekly conversation and/or crit, on all things user experience
 
 **Thursdays 17:00 UTC**, at https://meet.jit.si/QuickWizardsDanceHigh
 
-Interested in attending a meeting you don't yet see a page for? Go ahead and create that new page using [our meeting template](../Meeting-template) and add yourself as an RSVP'd attendee. If you're new add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
+Our next meeting should be shown in the sub-section below, with archives for past meetings listed in the next section.
+If you're interested in attending a meeting, please RSVP below. If you're new please add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
 
 ### Next Meeting
 **28 February 2019**
 
-Meeting (30min) Agenda:
-  - **Crit:** [Workstation Briefcase/Export Flow](https://github.com/freedomofpress/securedrop-ux/issues/34#issuecomment-466822625) (follow-up from 07 Feb 1st rev)
+Attending: @ninavizz, @redshiftzero, @eloquence, and you?
 
-[Meeting template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)`
+Meeting (30min) Agenda:
+- **Crit:** [Workstation Briefcase/Export Flow](https://github.com/freedomofpress/securedrop-ux/issues/34#issuecomment-466822625) (follow-up from 07 Feb 1st rev)
+- **Discuss:** _—no items yet—_
+
+> Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the meeting in the section below with the [meeting page template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
