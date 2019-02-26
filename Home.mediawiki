@@ -1,4 +1,4 @@
-Once more, but with feeling: '''Please never post information about specific SecureDrop users (Sources, Journalists, or Admins) to this public wiki.'''
+Once more, but with feeling: '''Please never post information about specific SecureDrop users''' (Sources, Journalists, or Admins) '''to this public wiki.'''
 
 = Community =
 Open, community-based software projects developing tools for humans real needs, need user-centered research and design. Compelled to contribute? Read-on, and [[Volunteer-Survey|please do!]]  
