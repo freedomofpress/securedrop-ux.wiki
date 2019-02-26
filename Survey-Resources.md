@@ -9,11 +9,4 @@ ALL of these resources have been made public as examples of best practices, and 
 - [Survey Monkey — Customer Support Survey Example](https://www.surveymonkey.com/mp/customer-service-survey-template/?ut_source=mp&ut_source2=sample_survey_questionnaire_templates_2&ut_source3=gallery)
 - [Typeform — example Product Feedback Survey](https://nina407.typeform.com/to/BIKUYM)
 
-## Tools to consider
-- Qualtrics (hosted)
-  - Emmanuel has used
-- LimeSurvey (hosted or FOSS self-hosted option)
-  - Erik used a few years ago, describes as "pretty terrible"
-- Survey Monkey
-- Typeform (hosted
-  - Nina's fav
+
