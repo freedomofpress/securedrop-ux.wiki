@@ -16,6 +16,7 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 = Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
 == General == 
+* [https://digital.gov/2018/12/20/designing-for-translation/ Great article from USDS] on writing and designing for localization
 * [https://www.plainlanguage.gov/guidelines/concise/ US Digital Service's Plain Language Styleguide] ...an intensely excellent resource, packed with examples!
 * Nice article about user centered [https://medium.com/@dfeldman/writing-notifications-that-dont-suck-60a90256efe5 notification patterns & copywriting] best practices.
 * Article covering things to do with [https://medium.com/@courtneyjordan/designing-for-all-users-why-you-should-care-about-color-blindness-beabd61943eb Colorblindness & Accessibility]
@@ -31,7 +32,7 @@ Best practice guides for user-centric decisions and activities for design/resear
 * A smattering of other pages that discuss combined design/research efforts from past [[Journalist-interactions-with-the-journalist-interface|Journalist Interface (web) ux work]]
 * In-progress Personas work for [https://drive.google.com/open?id=18Q9QtgQu_eKm1-2--1oJe5YSbbZeYxdW Source] and Journalist users (''journalist linked artifacts tbd'')
 * Newsroom profiles and journey maps documenting SecureDrop workflows ''linked artifacts tbd''
-* [[Survey Resources]]
+* [[Digital tools/resources for research]] (survey, scheduling, recruiting, collaboration, remote research, etc.)
 * [[Redaction Guide]]
 ** Taking notes of a user working with the product, of a user interview, or a straight transcript of either? Awesome! 
 ** Out of respect for research participants it is a UX industry standard to always redact notes and/or transcripts, before sharing with a broader team. For SecureDrop, the need to protect participant and contributor safety is clearly more urgent. 
