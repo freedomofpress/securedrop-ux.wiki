@@ -30,6 +30,15 @@
   - Cons:
   - Cost?: 50% non-profit discount, has per-study pricing ($100/study) and free option
   - Etc:
+- [**Focus Vision**](https://www.focusvision.com/)
+  - Pros: 
+    - Supports +80 languages!
+    - Integrated suite of products
+    - Appears to support badass interview/video things for remote/intercontinental qual things
+  - Cons:
+  - Cost?: Language on website targets major corp orgs, so nervous it may be expensive
+  - Etc: Recc'd by SusanF in SimplySecure Slack
+
 
 ## Survey Tools
 - **Airtable**
