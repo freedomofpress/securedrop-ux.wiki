@@ -1,0 +1,63 @@
+## Collaboration
+- **Airtable**
+  - Pros: Highly flexible, new/emerging product ppl seem to love, can sort data from surveys
+  - Cons: Proprietary
+  - Cost?: Yes, don't yet know
+  - Etc:
+- **GDocs**
+  - Pros:
+  - Cons: 
+    - Umm, Google
+    - No integrated encryption
+  - Cost?: Not really
+  - Etc
+## Remote User Research
+- **Usertesting.com**
+  - Pros:
+    - Widely used, industry standard
+  - Cons:
+  - Cost?: 
+  - Etc:
+- **Usability Hub**
+  - Pros:
+  - Cons:
+  - Cost?: 
+  - Etc:
+- **Optimal Workshop**
+  - Pros:
+    - Integrated suite of products that includes a remote testing app, a card-sort tool, and a synthesis thingy
+    - Cardsort tool appears to be badass, and mshelton may be using it for a training study
+  - Cons:
+  - Cost?: 50% non-profit discount, has per-study pricing ($100/study) and free option
+  - Etc:
+
+## Survey Tools
+- **Airtable**
+  - Pros: Infinitely flexible with how you can sort survey inputs
+  - Cons: Not designed as a survey tool, but can do neat things w/ data. Wd be create for use as a user research screener, as an example, but because it's not secure and is cloud-based—grr... (unless we cd design a hack w/ diceware names?)
+- **Qualtrics** 
+  - Pros:
+  - Cons: Hosted
+  - Cost?:
+  - Etc: Hosted only, Emmanuel has used
+- **LimeSurvey** 
+  - Pros:
+    - Self-hosted FOSS option
+    - SimplySecure uses today, and likes
+  - Cons:
+    - Erik used a few years ago, describes as "pretty terrible"
+  - Cost?:
+    - FOSS!
+- **Survey Monkey**
+  - Pros: 
+     - Superb, tested survey questions & formats (survey design is its own discipline, and hard)
+     - Badass analytics
+  - Cons: Cloud-based
+  - Cost?:
+  - Etc: 
+- **Typeform** 
+  - Pros: Soooo pretty
+  - Cons: Hosted
+  - Cost?: Yes
+  - Etc: Nina has used + adores
+  - Nina's fav
