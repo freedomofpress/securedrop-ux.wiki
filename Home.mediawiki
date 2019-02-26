@@ -16,14 +16,18 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 = Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
 == General == 
+* [[Digital tools/resources for research]] (survey, scheduling, recruiting, collaboration, remote research, etc.)
 * [https://digital.gov/2018/12/20/designing-for-translation/ Great article from USDS] on writing and designing for localization
-* [https://www.plainlanguage.gov/guidelines/concise/ US Digital Service's Plain Language Styleguide] ...an intensely excellent resource, packed with examples!
-* Nice article about user centered [https://medium.com/@dfeldman/writing-notifications-that-dont-suck-60a90256efe5 notification patterns & copywriting] best practices.
 * Article covering things to do with [https://medium.com/@courtneyjordan/designing-for-all-users-why-you-should-care-about-color-blindness-beabd61943eb Colorblindness & Accessibility]
+* [[Survey Resources]]
 ** Research proven survey questions, sample surveys, best practice guides, etc.
-* [http://internetfreedom.secondmuse.com/needfinding/ Needsfining Framework] from SecondMuse (IFF producers)
-* [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
-* [https://simplysecure.org/blog/ SimplySecure Blog] Great articles about keeping the user at the center of open-source projects, and about design particulars in infosec. SS are the lovely peeps hosting Nina in Berlin in January 2019.
+* '''Copywriting for UI and Screens'''
+** [https://www.plainlanguage.gov/guidelines/concise/ US Digital Service's Plain Language Styleguide] ...an intensely excellent resource, packed with examples!
+* '''Methodologies + Values'''
+** Nice article about user centered [https://medium.com/@dfeldman/writing-notifications-that-dont-suck-60a90256efe5 notification patterns & copywriting] best practices.
+** [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
+** [https://simplysecure.org/blog/ SimplySecure Blog] Great articles about keeping the user at the center of open-source projects, and about design particulars in infosec. 
+** [http://internetfreedom.secondmuse.com/needfinding/ Needsfining Framework] from SecondMuse (IFF producers)
 
 == SecureDrop UX Resources==
 * [https://github.com/freedomofpress/securedrop-ux/wiki/New-Study-Template-Page New Study] template page
@@ -32,7 +36,6 @@ Best practice guides for user-centric decisions and activities for design/resear
 * A smattering of other pages that discuss combined design/research efforts from past [[Journalist-interactions-with-the-journalist-interface|Journalist Interface (web) ux work]]
 * In-progress Personas work for [https://drive.google.com/open?id=18Q9QtgQu_eKm1-2--1oJe5YSbbZeYxdW Source] and Journalist users (''journalist linked artifacts tbd'')
 * Newsroom profiles and journey maps documenting SecureDrop workflows ''linked artifacts tbd''
-* [[Digital tools/resources for research]] (survey, scheduling, recruiting, collaboration, remote research, etc.)
 * [[Redaction Guide]]
 ** Taking notes of a user working with the product, of a user interview, or a straight transcript of either? Awesome! 
 ** Out of respect for research participants it is a UX industry standard to always redact notes and/or transcripts, before sharing with a broader team. For SecureDrop, the need to protect participant and contributor safety is clearly more urgent. 
