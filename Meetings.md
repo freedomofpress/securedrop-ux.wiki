@@ -12,7 +12,7 @@ If you're interested in attending a meeting, please RSVP below. If you're new pl
 Attending: @ninavizz, @redshiftzero, @eloquence, and you?
 
 Meeting (30min) Agenda:
-- **Crit:** [Workstation Briefcase/Export Flow](https://github.com/freedomofpress/securedrop-ux/issues/34#issuecomment-466822625) (follow-up from 07 Feb 1st rev)
+- **Design Review:** [Workstation Briefcase/Export Flow](https://github.com/freedomofpress/securedrop-ux/issues/34#issuecomment-466822625) (follow-up from 07 Feb 1st rev)
 - **Discuss:** _—no items yet—_
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the meeting in the section below with the [meeting page template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
@@ -20,17 +20,17 @@ Meeting (30min) Agenda:
 ---
 ### Past Meetings
 - [**21 February 2019**](../wiki/UX-meeting-20190221)
-  - **Crit:** Workstation Downloads
+  - **Design Review:** Workstation Downloads
 - [**14 February 2019**](../wiki/UX-meeting-20190214) `<valentine>UX, plz to be mine?</valentine>`
-  - **Crit & Discussion:** Source Experience, NoScript issue & user-facing messaging
+  - **Design Review & Discussion:** Source Experience, NoScript issue & user-facing messaging
 - [**07 February 2019**](../wiki/UX-meeting-20190207)
-  - **Crit:** Workstation Briefcase Flow + Network Activity Indicator
+  - **Design Review:** Workstation Briefcase Flow + Network Activity Indicator
   - **Discussion:** Workstation, Seen/Unseen on files?
 - [**30 January 2019**](../wiki/UX-meeting-20190124)
   - **Discussion:** Ongoing grant-ask things, "ecosystem ux" stuff across projects
 - 24 January 2019 `notesfail`
 - [**17 January 2019**](../wiki/UX-meeting-20190117)
-  - **Crit:** Workstation, VisDe progress
+  - **Design Review:** Workstation, VisDe progress
   - **Discussion:** Workstation, logjams & network issues
 
 ## 2018
