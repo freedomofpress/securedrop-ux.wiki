@@ -20,7 +20,10 @@ Best practice guides for user-centric decisions and activities for design/resear
 * [https://digital.gov/2018/12/20/designing-for-translation/ Great article from USDS] on writing and designing for localization
 * Article covering things to do with [https://medium.com/@courtneyjordan/designing-for-all-users-why-you-should-care-about-color-blindness-beabd61943eb Colorblindness & Accessibility]
 * [https://www.nngroup.com/articles/ux-research-goals-to-scenarios/ Planning user research & successful scenario writing], from SusanF of SimplySecure community & Nielson-Norman
-* [https://www.goodreads.com/review/list/59908891-ixda-portland?shelf= IxDA Portland's Goodreads] (curated by Nina & other PDX UX peeps)
+* [https://www.goodreads.com/review/list/59908891-ixda-portland?shelf= IxDA Portland's Goodreads] 
+** Recommended books on various UX topics
+** Curated by Nina & other PDX UX peeps
+** Integrated with Amazon; pls learn about the books on Goodreads or Amazon, but make any purchases from a local used bookstore or from [http://powells.com/ Powells]. :)
 * [[Survey Resources]]
 ** Research proven survey questions, sample surveys, best practice guides, etc.
 * '''Copywriting for UI and Screens'''
