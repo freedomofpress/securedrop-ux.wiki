@@ -14,13 +14,16 @@
   - Seems to have been crafted specifically around corporate scheduling needs, which is beyond user test scheduling needs?
 
 ## Collaboration
-- **Airtable**
-  - Pros: Highly flexible, new/emerging product ppl seem to love, can sort data from surveys
+- [**Airtable**](https://airtable.com)
+  - Pros: Highly flexible, new/emerging product ppl seem to love, can sort data from surveys; has calendaring feature for product roadmaps
   - Cons: Proprietary
-  - Cost?: Yes, don't yet know
-  - Etc:
+  - Cost?: 
+    - Free (Nina has)
+    - [$12 or $24/mo/user packages](https://airtable.com/pricing) packages
+      - Locked/private views only available in $24/mo/user packages
+  - Etc: Adoption hockey-stick akin to Slack's, and similarly broad types of users; clearly worth checking-out
 - **GDocs**
-  - Pros:
+  - Pros: Easy sharing
   - Cons: 
     - Umm, Google
     - No integrated encryption
