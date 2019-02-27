@@ -22,7 +22,7 @@
     - Free (Nina has)
     - [$12 or $24/mo/user packages](https://airtable.com/pricing) packages
       - Locked/private views only available in $24/mo/user packages
-  - Etc: Adoption hockey-stick akin to Slack's, and similarly broad types of users; clearly worth checking-out
+  - Etc: Zeal to adopt akin to Slack's, and similarly broad types of users; clearly worth checking-out
 - **GDocs**
   - Pros: Easy sharing
   - Cons: 
