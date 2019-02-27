@@ -1,9 +1,9 @@
 ## Scheduling
 - [**Calendly**](https://calendly.com/)
   - Pros: Robust—lotsa peeps like
-  - Cons: 
-  - Cost?: Yes
-  - Etc:
+  - Cons: Tracking (for analytics; may dissuade some)
+  - Cost?: [$8/mo/user](https://calendly.com/)
+  - Etc: Seems really built for "teams" and meetings
 - [**Pow-Wow**](http://usepowwow.com/)
   - Pros: Cute & dead simple
   - Cons: Limited
@@ -35,7 +35,7 @@
   - Pros:
     - Widely used, industry standard
   - Cons:
-  - Cost?: 
+  - Cost?: $30/participant (via J.O.)
   - Etc:
 - **Usability Hub**
   - Pros:
@@ -44,10 +44,14 @@
   - Etc:
 - **Optimal Workshop**
   - Pros:
-    - Integrated suite of products that includes a remote testing app, a card-sort tool, and a synthesis thingy
+    - Integrated suite of products that includes a tree-testing tool, remote testing app, a card-sort tool, and a synthesis thingy
     - Cardsort tool appears to be badass, and mshelton may be using it for a training study
+    - Also does recruitment
+    - Tree-testing tool a MUST for sd.org, especially FAQ
   - Cons:
-  - Cost?: 50% non-profit discount, has per-study pricing ($100/study) and free option
+  - Cost?: 
+    - 50% non-profit discount, has per-study pricing ($100/study) and free option
+    - $1000/yr/usr or $100/mo/user (includes 50% non-profit discount) 
   - Etc:
 - [**Focus Vision**](https://www.focusvision.com/)
   - Pros: 
@@ -58,6 +62,14 @@
   - Cost?: Language on website targets major corp orgs, so nervous it may be expensive
   - Etc: Recc'd by SusanF in SimplySecure Slack
 
+## Participant Recruiting
+- [**Userinterviews.com**](https://www.userinterviews.com)
+  - Pros: Automates scheduling, manages recruiting and honoraria awards
+  - Cons: Hosted
+  - Cost?: $30 or $70 per user, with $15/user skip-logic screener
+  - Etc: E.M. Recc'd
+- _Focus Vision_
+- _Optimal Workshop_
 
 ## Survey Tools
 - **Airtable**
@@ -89,3 +101,8 @@
   - Cost?: Yes
   - Etc: Nina has used + adores
   - Nina's fav
+- **Validately**
+  - Pros: 
+  - Cons: Hosted
+  - Cost?: Yes
+  - Etc: Nina's friend Andreas recc'd
