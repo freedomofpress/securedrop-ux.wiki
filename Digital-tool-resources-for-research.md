@@ -11,7 +11,8 @@
   - Etc:
 - _GCal plugin Erik uses?_
 - Acuity?
-  - Seems to have been crafted specifically around corporate scheduling needs, which is beyond user test scheduling needs?
+  - Seems to have been crafted specifically around corporate scheduling needs, or to fit independent tradesperson (hairdresser, carpenter, etc) needs, which are so different/beyond more basic scheduling needs?
+  - [https://acuityscheduling.com/signup.php]($25/mo)
 
 ## Collaboration
 - [**Airtable**](https://airtable.com)
