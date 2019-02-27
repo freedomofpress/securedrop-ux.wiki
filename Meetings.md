@@ -44,7 +44,7 @@ Meeting (30min) Agenda:
 _Note: the below pages all need their links updated to GitHub Markdown format, from MediaWiki. They could also use high-level bullets capturing what was presented or discussed, as is done above. FYI—we'd love the help with this! :)_
 - [[UX meeting 20181213|13 December 2018]]
 - [[UX meeting 20181129|29 November 2018]]
-- no meeting, 22 November 2018 (gobble, gobble!)
+- no meeting, 22 November 2018 (gobble, gobble, American genocide pride day!)
 - [[UX meeting 20181115|15 November 2018]]
 - no meeting, 08 November 2018
 - [[UX meeting 20181101|01 November 2018]]
