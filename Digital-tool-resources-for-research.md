@@ -1,3 +1,18 @@
+## Scheduling
+- [**Calendly**](https://calendly.com/)
+  - Pros: Robust—lotsa peeps like
+  - Cons: 
+  - Cost?: Yes
+  - Etc:
+- [**Pow-Wow]**(http://usepowwow.com/)
+  - Pros: Cute & dead simple
+  - Cons: Limited
+  - Cost?: Yes, but inexpensive
+  - Etc:
+- _GCal plugin Erik uses?_
+- Acuity?
+  - Seems to have been crafted specifically around corporate scheduling needs, which is beyond user test scheduling needs?
+
 ## Collaboration
 - **Airtable**
   - Pros: Highly flexible, new/emerging product ppl seem to love, can sort data from surveys
