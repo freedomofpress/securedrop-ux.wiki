@@ -52,6 +52,7 @@
   - Cost?: 
     - 50% non-profit discount, has per-study pricing ($100/study) and free option
     - $1000/yr/usr or $100/mo/user (includes 50% non-profit discount) 
+    - Nina has free option, which is limited to 10 respondents & 3 tasks per study
   - Etc:
 - [**Focus Vision**](https://www.focusvision.com/)
   - Pros: 
