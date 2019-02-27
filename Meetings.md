@@ -19,7 +19,8 @@ Meeting (30min) Agenda:
      - FPF or news org logo?
      - YOUR LOGO HERE as shipped logo?
        - What exactly should such a piece of FPO art say, that could help inform Sources looking at an SD instance w/o a custom instance-org logo?
-     - Arial (which all machines but Macs default to, anyway, in high security settings)
+     - Change body font to Arial (which all machines but Macs default to, anyway, in high security settings) as starting-point to first item in "Musts" on [SD-UX #42](https://github.com/freedomofpress/securedrop-ux/issues/42)
+        - I'm working with Antonella to get Tor to push the whitelisting fonts expansion forward
    - FAQ item for "How to submit through SecureDrop" per [SD #4087](https://github.com/freedomofpress/securedrop/issues/4087)
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
