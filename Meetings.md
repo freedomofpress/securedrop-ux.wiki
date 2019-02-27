@@ -12,8 +12,15 @@ If you're interested in attending a meeting, please RSVP below. If you're new pl
 Attending: @ninavizz, @redshiftzero, @eloquence, and you?
 
 Meeting (30min) Agenda:
-- **Design Review:** [Workstation Briefcase/Export Flow](https://github.com/freedomofpress/securedrop-ux/issues/34#issuecomment-466822625) (follow-up from 07 Feb 1st rev)
-- **Discuss:** _—no items yet—_
+- **Design Review:** [Workstation Briefcase/Export Flow](https://github.com/freedomofpress/securedrop-ux/issues/34#issuecomment-466822625) (follow-up from [1st rev, 07 Feb](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190207))
+- **Discuss:** Source experience items for 12.1
+   - Add "go back to (task)" link per [SD #4208](https://github.com/freedomofpress/securedrop/issues/4208)
+   - Tweak documentation (per [SD #4086](https://github.com/freedomofpress/securedrop/issues/4086)) to shape new Source mental models more clearly
+     - Address Sources as something more cognitively self-evident than the word "Source"
+     - FPF or news org logo?
+     - YOUR LOGO HERE as shipped logo?
+     - Arial (which all machines but Macs default to, anyway, in high security settings)
+   - FAQ item for "How to submit through SecureDrop" per [SD #4087](https://github.com/freedomofpress/securedrop/issues/4087)
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the meeting in the section below with the [meeting page template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
