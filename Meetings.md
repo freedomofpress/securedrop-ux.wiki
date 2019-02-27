@@ -3,8 +3,7 @@ Come and join our weekly conversation and/or crit, on all things user experience
 
 **Thursdays 17:00 UTC**, at https://meet.jit.si/QuickWizardsDanceHigh
 
-Our next meeting should be shown in the sub-section below, with archives for past meetings listed in the next section.
-If you're interested in attending a meeting, please RSVP below. If you're new please add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
+If you're new please add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
 
 ### Next Meeting
 **28 February 2019**
@@ -23,7 +22,7 @@ Meeting (30min) Agenda:
      - Arial (which all machines but Macs default to, anyway, in high security settings)
    - FAQ item for "How to submit through SecureDrop" per [SD #4087](https://github.com/freedomofpress/securedrop/issues/4087)
 
-> Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the meeting in the section below with the [meeting page template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
+> Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
