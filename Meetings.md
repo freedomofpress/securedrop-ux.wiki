@@ -19,6 +19,7 @@ Meeting (30min) Agenda:
      - Address Sources as something more cognitively self-evident than the word "Source"
      - FPF or news org logo?
      - YOUR LOGO HERE as shipped logo?
+       - What exactly should such a piece of FPO art say, that could help inform Sources looking at an SD instance w/o a custom instance-org logo?
      - Arial (which all machines but Macs default to, anyway, in high security settings)
    - FAQ item for "How to submit through SecureDrop" per [SD #4087](https://github.com/freedomofpress/securedrop/issues/4087)
 
