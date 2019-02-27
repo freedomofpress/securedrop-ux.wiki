@@ -42,7 +42,7 @@
   - Cons:
   - Cost?: 
   - Etc:
-- **Optimal Workshop**
+- [**Optimal Workshop**](https://www.optimalworkshop.com)
   - Pros:
     - Integrated suite of products that includes a tree-testing tool, remote testing app, a card-sort tool, and a synthesis thingy
     - Cardsort tool appears to be badass, and mshelton may be using it for a training study
