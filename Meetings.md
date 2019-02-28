@@ -10,7 +10,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 Attending: @ninavizz, @redshiftzero, @eloquence, @creviera, and you?
 
-Meeting (30min) Agenda:
+Meeting (60min) Agenda:
 - **Design Review:** —tbd—
 - **Discuss:** Discuss 0.12.1 items and Introduce [SD-UX #42](https://github.com/freedomofpress/securedrop-ux/issues/42)
    - Change body font to Arial, as first-step towards the first checkbox on the #42 list (Tor on all machines but Macs default to Arial on HIGH security settings, as it is)?
