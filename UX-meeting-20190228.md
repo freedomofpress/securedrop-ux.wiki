@@ -1,4 +1,15 @@
-Meeting (30min) Agenda:
+# Logistics
+## Time
+17:00-17:30 UTC
+
+## Attending
+- @ninavizz, @eloquence, @redshiftzero, and you?
+
+## Place
+
+https://meet.jit.si/QuickWizardsDanceHigh
+
+# Agenda:
 - **Design Review:** [Workstation Briefcase/Export Flow](https://github.com/freedomofpress/securedrop-ux/issues/34#issuecomment-466822625) (follow-up from [1st rev, 07 Feb](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190207))
 - **Discuss:** Discuss 0.12.1 items and Introduce [SD-UX #42](https://github.com/freedomofpress/securedrop-ux/issues/42)
    - Add "go back to (task)" link per [SD #4208](https://github.com/freedomofpress/securedrop/issues/4208)
