@@ -21,7 +21,9 @@ Meeting (30min) Agenda:
      - YOUR LOGO HERE as shipped logo?
        - What exactly should such a piece of FPO art say, that could help inform Sources looking at an SD instance w/o a custom instance-org logo?
      - sd.org FAQ item for "How to submit through SecureDrop" per [SD #4087](https://github.com/freedomofpress/securedrop/issues/4087)
+- **Shoutouts:** 
      - Need Wagtail survey created for [New Contributor form](https://github.com/freedomofpress/securedrop-ux/wiki/Volunteer-Survey)
+     - Oooh, shiney! Wiki page created for [Research Tools](https://github.com/freedomofpress/securedrop-ux/wiki/Digital-tool-resources-for-research) that includes collaboration, scheduling, survey, participant recruiting, and remote moderation tools.
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
