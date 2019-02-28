@@ -6,7 +6,7 @@ Come and join our weekly conversation and/or crit, on all things user experience
 If you're new please add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
 
 ### Next Meeting
-**28 February 2019**
+[**28 February 2019**](../wiki/UX-meeting-20190228)
 
 Attending: @ninavizz, @redshiftzero, @eloquence, and you?
 
