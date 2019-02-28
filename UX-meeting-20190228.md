@@ -20,3 +20,6 @@ https://meet.jit.si/QuickWizardsDanceHigh
      - YOUR LOGO HERE as shipped logo?
        - What exactly should such a piece of FPO art say, that could help inform Sources looking at an SD instance w/o a custom instance-org logo?
      - sd.org FAQ item for "How to submit through SecureDrop" per [SD #4087](https://github.com/freedomofpress/securedrop/issues/4087)
+- **Shoutouts:** 
+     - Need Wagtail survey created for [New Contributor form](https://github.com/freedomofpress/securedrop-ux/wiki/Volunteer-Survey)
+     - Oooh, shiney! Wiki page created for [Research Tools](https://github.com/freedomofpress/securedrop-ux/wiki/Digital-tool-resources-for-research) that includes collaboration, scheduling, survey, participant recruiting, and remote moderation tools.
