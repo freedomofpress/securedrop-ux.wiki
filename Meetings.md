@@ -8,7 +8,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 ### Next Meeting
 [**07 March 2019**](../wiki/UX-meeting-20190307)
 
-Attending: @ninavizz, @redshiftzero, @eloquence, @creviera, and you?
+Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and you?
 
 Meeting (60min) Agenda:
 - **Design Review:** —tbd—
@@ -27,9 +27,11 @@ Meeting (60min) Agenda:
 ---
 ### Past Meetings
 - [**28 February 2019**](../wiki/UX-meeting-20190228)
+  - **Design Review:** Workstation Briefcase/Export Flow, 2nd rev
+  - **Discussion:** "Go back to (task)" link standardization in Source Experience
 - [**21 February 2019**](../wiki/UX-meeting-20190221)
   - **Design Review:** Workstation Downloads
-- [**14 February 2019**](../wiki/UX-meeting-20190214) `<valentine>UX, plz to be mine?</valentine>`
+- [**14 February 2019**](../wiki/UX-meeting-20190214) `<valentine>SecureDrop users, plz to be mine?</valentine>`
   - **Design Review & Discussion:** Source Experience, NoScript issue & user-facing messaging
 - [**07 February 2019**](../wiki/UX-meeting-20190207)
   - **Design Review:** Workstation Briefcase Flow + Network Activity Indicator
