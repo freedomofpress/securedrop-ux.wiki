@@ -20,7 +20,8 @@ Meeting (60min) Agenda:
 - **Discuss:** 0.12.1 items and Introduce [SD-UX #42](https://github.com/freedomofpress/securedrop-ux/issues/42)
    - Change body font to Arial, as first-step towards the first checkbox on the #42 list (Tor on all machines but Macs default to Arial on HIGH security settings, as it is)?
    - Tweak documentation (per [SD #4086](https://github.com/freedomofpress/securedrop/issues/4086)) to shape new Source mental models more clearly
-     - Address Sources as something more cognitively self-evident than the word "Source"
+     - Address Source users as something more  clear and cognitively self-evident than the word "Source"
+       - De-prioritize linguistic accuracy; prioritize common-language clarity
      - FPF or news org logo?
      - YOUR LOGO HERE as shipped logo?
        - What exactly should such a piece of FPO art say, that could help inform Sources looking at an SD instance w/o a custom instance-org logo?
