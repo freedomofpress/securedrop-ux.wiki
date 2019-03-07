@@ -1,9 +1,11 @@
 In attendance: @john, @harris, @creviera, @redshiftzero, @mikael, @bumbleblue (Eileen!), @ninavizz, @eloquence 
 
-Agenda
-- Clarification/discussion from Eileen on UX audit of Source experience by [SimplySecure](http://simplysecure.org/) with Heartsucker
+## Agenda
+- [Discussion with Eileen](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190307/_edit#eileen-from-simplysecure) of [SimplySecure](http://simplysecure.org/) wrt their Source Experience audit with Heartsucker
+- [Briefcase flow](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190307/_edit#briefcase-3rd-pass) (updated) review
+
 ![pbjt!](https://1b-f.s3.eu-west-1.amazonaws.com/a/52567-5BE31DB5-E961-4082-AE33-79781D41AED9-0-1516518118.gif)
-- Birefcase flow (updated) review
+
 
 ---
 ### Eileen from SimplySecure! 
