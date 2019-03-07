@@ -1,8 +1,17 @@
-In attendance: @john, @harris, @creviera, @redshiftzero, @mikael, @bumbleblue (Eileen!), @ninavizz, @eloquence 
+# Logistics
+## Time
+17:00-17:30 UTC
+
+## Attending: 
+@john, @harris, @creviera, @redshiftzero, @mikael, @bumbleblue (Eileen!), @ninavizz, @eloquence 
 
 ## Agenda
 - [Discussion with Eileen](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190307/_edit#eileen-from-simplysecure) of [SimplySecure](http://simplysecure.org/) wrt their Source Experience audit with Heartsucker
 - [Briefcase flow](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190307/_edit#briefcase-3rd-pass) (updated) review
+
+## Place
+
+https://meet.jit.si/QuickWizardsDanceHigh
 
 ![pbjt!](https://1b-f.s3.eu-west-1.amazonaws.com/a/52567-5BE31DB5-E961-4082-AE33-79781D41AED9-0-1516518118.gif)
 
@@ -63,6 +72,7 @@ I would then expect to see explanations around how the technology works, and the
 
 ---
 ### Briefcase 3rd Pass
+- [UX Repo Issue](https://github.com/freedomofpress/securedrop-ux/issues/34) · [Invision Prototype](https://invis.io/E7QW28V9HCU#/350508109_Export_Begin_Closed)
 - **Erik/Jen:** back/forth discussions between... 
   - how opening a new disp-VM works
   - could/should we do polling to demonstrate file progress?
