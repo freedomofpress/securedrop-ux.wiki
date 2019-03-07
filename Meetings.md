@@ -12,21 +12,18 @@ Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and
 
 Meeting (60min) Agenda:
 - **Design Review:**
-  - [General iconography](https://github.com/freedomofpress/securedrop-ux/issues/17) review (semiotics/styling) for Workstation
-    - Would like to get clear decisions made to start checking things off the metaphorical list :)
-  - Review updates to Briefcase flow, from last meeting
+  - Review updates to [Briefcase flow](https://github.com/freedomofpress/securedrop-ux/issues/34), from last meeting
     - Would like to get closure on this item as a first-pass prior to further testing, to asking to keep discussion focused towards that.
-  - Possible review of [branding/color-schema](https://github.com/freedomofpress/securedrop-ux/issues/36) for Workstation
-- **Discuss:** 0.12.1 items and Introduce [SD-UX #42](https://github.com/freedomofpress/securedrop-ux/issues/42)
-   - Change body font to Arial, as first-step towards the first checkbox on the #42 list (Tor on all machines but Macs default to Arial on HIGH security settings, as it is)?
-   - Tweak documentation (per [SD #4086](https://github.com/freedomofpress/securedrop/issues/4086)) to shape new Source mental models more clearly
-     - Address Source users as something more  clear and cognitively self-evident than the word "Source"
-       - De-prioritize linguistic accuracy; prioritize common-language clarity
-     - FPF or news org logo?
-     - YOUR LOGO HERE as shipped logo?
-       - What exactly should such a piece of FPO art say, that could help inform Sources looking at an SD instance w/o a custom instance-org logo?
-     - sd.org FAQ item for "How to submit through SecureDrop" per [SD #4087](https://github.com/freedomofpress/securedrop/issues/4087)
-- **Shoutouts:**  —tbd—
+- **Discuss:** 
+   - Eileen from SimplySecure will be joining us! 
+     _...for 10min, so we'll shift focus to the below just as soon as she joins!_
+     - Ame and Eileen met with Heartsucker last month, to provide general/expert UX feedback on SecureDrop.
+     - Heartsucker subsequently filed [SD #4086 Org Logo](https://github.com/freedomofpress/securedrop/issues/4086), [SD #4096 Refresh Button](https://github.com/freedomofpress/securedrop/issues/4096#issuecomment-460806930), [SD #4087 "How To Submit" FAQ](https://github.com/freedomofpress/securedrop/issues/4087), and [SD #4083 Glossary «» Terminology](https://github.com/freedomofpress/securedrop/issues/4083), from feedback provided in this meeting.
+     - I (nina) then created [SD-UX #42 Source Quick Fixes](https://github.com/freedomofpress/securedrop-ux/issues/42) to holistically evaluate all quick-fix opportunities to explore in the near-term, understanding that a Source Experience deeper-dive & proper journey mapping exercise is slated for later in the year.
+      - I asked Eileen to join us to provide some context & clarification behind the above topics... and broader motivations/goals influencing why those specific things.
+     
+   - [Workstation Client dev pairity](https://github.com/freedomofpress/securedrop-client/issues/261) work this sprint
+- **Shoutouts:**  Allie/Nina pairing next week! 
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
