@@ -6,8 +6,19 @@
 @john, @harris, @creviera, @redshiftzero, @mikael, @bumbleblue (Eileen!), @ninavizz, @eloquence 
 
 ## Agenda
-- [Discussion with Eileen](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190307/_edit#eileen-from-simplysecure) of [SimplySecure](http://simplysecure.org/) wrt their Source Experience audit with Heartsucker
-- [Briefcase flow](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190307/_edit#briefcase-3rd-pass) (updated) review
+- **Design Review:**
+  - Review updates to [Briefcase flow](https://github.com/freedomofpress/securedrop-ux/issues/34), from last meeting
+    - Would like to get closure on this item as a first-pass prior to further testing, to asking to keep discussion focused towards that.
+- **Discuss:** 
+   - Eileen from SimplySecure 
+     - Ame and Eileen met with Heartsucker last month, to provide general/expert UX feedback on SecureDrop.
+     - Heartsucker subsequently filed [SD #4086 Org Logo](https://github.com/freedomofpress/securedrop/issues/4086), [SD #4096 Refresh Button](https://github.com/freedomofpress/securedrop/issues/4096#issuecomment-460806930), [SD #4087 "How To Submit" FAQ](https://github.com/freedomofpress/securedrop/issues/4087), and [SD #4083 Glossary «» Terminology](https://github.com/freedomofpress/securedrop/issues/4083), from feedback provided in this meeting.
+     - I (nina) then created [SD-UX #42 Source Quick Fixes](https://github.com/freedomofpress/securedrop-ux/issues/42) to holistically evaluate all quick-fix opportunities to explore in the near-term, understanding that a Source Experience deeper-dive & proper journey mapping exercise is slated for later in the year.
+      - I asked Eileen to join us to provide some context & clarification behind the above topics... and broader motivations/goals influencing why those specific things.
+     
+   - [Workstation Client dev pairity](https://github.com/freedomofpress/securedrop-client/issues/261) work this sprint
+- **Shoutouts:**  Allie/Nina pairing next week! 
+
 
 ## Place
 
