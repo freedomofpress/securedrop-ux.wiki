@@ -13,12 +13,13 @@ Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - Workstation Client visual design wrap-up review
-   - Reply: Which one of 3 options?
+   - Workstation [Client visual design](https://github.com/freedomofpress/securedrop-ux/issues/36) wrap-up review
+   - Reply: [Which one of 3](https://github.com/freedomofpress/securedrop-client/issues/268) options?
 - **Discuss:** 
    - Next sprint UX priorities?
+      - Maybe a little love for the Source experience? 😃 
    - Iconography standardization w/in the Web UIs—reasons, benefits, priorities?
-- **Shoutouts:**  A very updated Workstation Content Inventory!
+- **Shoutouts:**  Allie rockin' with progress on [implementing Workstation UX](https://github.com/freedomofpress/securedrop-client/issues/261) into Client code!
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
