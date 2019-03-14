@@ -13,15 +13,18 @@ Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - tbd
+   - _tbd_
 - **Discuss:** 
-   - tbd
+   - _tbd_
 - **Shoutouts:**  
-   - tbd
+   - _tbd_
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- [**14 March 2019**](../wiki/UX-meeting-20190314)
+  - **Design Review:** Client VisDe, 4th rev
+  - **Design Review:** Client Reply + related task-y/network-y communicate-to-user things
 - [**07 March 2019**](../wiki/UX-meeting-20190307)
   - **Design Review:** Workstation Briefcase/Export, 3rd rev
   - **Discussion:** Eileen from SimplySecure joined to review observations from her Source Experience cognitive walkthru with Heartuscker
