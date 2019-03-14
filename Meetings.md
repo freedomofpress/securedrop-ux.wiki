@@ -7,25 +7,17 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**14 March 2019**](../wiki/UX-meeting-20190314)
+[**21 March 2019**](../wiki/UX-meeting-20190321)
 
 Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and you?
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - Workstation [Client visual design](https://github.com/freedomofpress/securedrop-ux/issues/36) review
-   - Workstation [Client Reply](https://github.com/freedomofpress/securedrop-client/issues/268): Which one of three options?
-     - [Option A](https://invis.io/5ZQY2ATPA3S#/351546661_Reply_-_Composing) ...uses footprint of Compose box to show progress.
-     - [Option B](https://invis.io/G9R071M486A#/352181738_Reply_-_Composing) ...frees Compose box for user to compose a new message, while using paradigm explored in last week's Briefcase rev for contextual status messaging.
-     - _Option C_ = Option B, but with multiple concurrent messages sending
+   - tbd
 - **Discuss:** 
-   - Next sprint UX priorities?
-      - Maybe a little love for the Source experience? 😃 
-        - Allie's suggestion to add "View/Hide" eye icon into Source login! 
-   - Nina: Ask Jen for further clarification on Client "file downloaded, but decryption failed" issue
-      - Unsure if: would a stored version of the encrypted file be kept on the Workstation machine, or would someone need to re-download the file after the key issue is fixed on the server or workstation? A little more clarity wd help. 😬 
-- **Shoutouts:**  Allie rockin' with progress on [implementing Workstation UX](https://github.com/freedomofpress/securedrop-client/issues/261) into Client code!
-
+   - tbd
+- **Shoutouts:**  
+   - tbd
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
