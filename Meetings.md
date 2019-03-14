@@ -14,7 +14,7 @@ Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and
 Meeting (60min) Agenda:
 - **Design Review:** 
    - Workstation [Client visual design](https://github.com/freedomofpress/securedrop-ux/issues/36) review
-   - Reply: [Which one of 3](https://github.com/freedomofpress/securedrop-client/issues/268) options?
+   - Workstation Client Reply: [Which one of 3](https://github.com/freedomofpress/securedrop-client/issues/268) options?
      - [Option A](https://invis.io/5ZQY2ATPA3S#/351546661_Reply_-_Composing)
      - [Option B](https://invis.io/G9R071M486A#/352181738_Reply_-_Composing)
      - _Option C_ = Option B, but with multiple concurrent messages sending
