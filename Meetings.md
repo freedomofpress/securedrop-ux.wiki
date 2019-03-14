@@ -14,14 +14,14 @@ Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and
 Meeting (60min) Agenda:
 - **Design Review:** 
    - Workstation [Client visual design](https://github.com/freedomofpress/securedrop-ux/issues/36) review
-   - Workstation Client Reply: [Which one of 3](https://github.com/freedomofpress/securedrop-client/issues/268) options?
+   - Workstation [Client Reply](https://github.com/freedomofpress/securedrop-client/issues/268): Which one of three options?
      - [Option A](https://invis.io/5ZQY2ATPA3S#/351546661_Reply_-_Composing)
      - [Option B](https://invis.io/G9R071M486A#/352181738_Reply_-_Composing)
      - _Option C_ = Option B, but with multiple concurrent messages sending
 - **Discuss:** 
    - Next sprint UX priorities?
       - Maybe a little love for the Source experience? 😃 
-      - Allie's suggestion to add "View/Hide" eye icon into Source login! 
+        - Allie's suggestion to add "View/Hide" eye icon into Source login! 
    - Nina: Ask Jen for further clarification on Client "file downloaded, but decryption failed" issue
       - Unsure if: would a stored version of the encrypted file be kept on the Workstation machine, or would someone need to re-download the file after the key issue is fixed on the server or workstation? A little more clarity wd help. 😬 
 - **Shoutouts:**  Allie rockin' with progress on [implementing Workstation UX](https://github.com/freedomofpress/securedrop-client/issues/261) into Client code!
