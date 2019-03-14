@@ -42,3 +42,19 @@ Design Review: [Reply A](https://projects.invisionapp.com/share/5ZQY2ATPA3S#/scr
   - Users unlikely to click "Sign Out"
   - More probable pattern will be clicking VM window "x" at which time a dialog will need to appear to warn of pending tasks; but current details in Sign Out message too granular
   - Post-force-shut notification not possible
+---
+
+Meeting (60min) Agenda:
+- **Design Review:** 
+   - Workstation [Client visual design](https://github.com/freedomofpress/securedrop-ux/issues/36) review
+   - Workstation [Client Reply](https://github.com/freedomofpress/securedrop-client/issues/268): Which one of three options?
+     - [Option A](https://invis.io/5ZQY2ATPA3S#/351546661_Reply_-_Composing) ...uses footprint of Compose box to show progress.
+     - [Option B](https://invis.io/G9R071M486A#/352181738_Reply_-_Composing) ...frees Compose box for user to compose a new message, while using paradigm explored in last week's Briefcase rev for contextual status messaging.
+     - _Option C_ = Option B, but with multiple concurrent messages sending
+- **Discuss:** 
+   - Next sprint UX priorities?
+      - Maybe a little love for the Source experience? 😃 
+        - Allie's suggestion to add "View/Hide" eye icon into Source login! 
+   - Nina: Ask Jen for further clarification on Client "file downloaded, but decryption failed" issue
+      - Unsure if: would a stored version of the encrypted file be kept on the Workstation machine, or would someone need to re-download the file after the key issue is fixed on the server or workstation? A little more clarity wd help. 😬 
+- **Shoutouts:**  Allie rockin' with progress on [implementing Workstation UX](https://github.com/freedomofpress/securedrop-client/issues/261) into Client code!
