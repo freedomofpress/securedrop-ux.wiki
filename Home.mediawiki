@@ -16,6 +16,10 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 = Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
 == General == 
+* '''[https://www.patternfly.org Patternfly library]'''
+** Sweet resource with great functional examples (and code, and annotated mockups!) of various app and webpage components.
+** No bandwidth to get a designer on it? Find a pattern complete with code, here!
+** Note: these patterns appear to be both open-source and tested, so I would not recommend changing them—unless there is a concrete or functional reason why.
 * [[Digital tool resources for research]] (survey, scheduling, recruiting, collaboration, remote research, etc.)
 * [https://digital.gov/2018/12/20/designing-for-translation/ Great article from USDS] on writing and designing for localization
 * Article covering things to do with [https://medium.com/@courtneyjordan/designing-for-all-users-why-you-should-care-about-color-blindness-beabd61943eb Colorblindness & Accessibility]
