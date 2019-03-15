@@ -43,7 +43,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
   * Oct(ish) 2019: 1.0 Beta release
 
 ## Production UX Outputs
-* [Icons & Artwork as SVGs](https://drive.google.com/open?id=1i7-KGOHGbVbyC4eqoPazXu-W_q_E9D6D)
+* [Icons & Artwork as SVGs](https://github.com/freedomofpress/securedrop-ux/issues/17)
 * [Dummy Content](https://drive.google.com/open?id=16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg)
 * [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
   * DRAFT Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
@@ -58,6 +58,14 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * 1st Research round, [loose findings & interactive wireframes](https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563) from August 2018's Preliminary Journalist Workstation usability study.
 
 # Ongoing Design Things
+**note: Effective 2019 Feb, all ux things are being tracked within this repo's Issues.**
+
+See [Workstation Issues](https://github.com/freedomofpress/securedrop-ux/projects/3), or visit the [UX Meetings](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings) page to see archived notes on past design reviews, or to see what's on the agenda for (and/or possibly RSVP to?) the next design review! 
+
+***
+_All things below here are archives..._
+
+
 > <details><summary><b>Single-Screen Wireframes</b></summary>
 > <table>
 >  <tr>
