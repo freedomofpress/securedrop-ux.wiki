@@ -16,6 +16,7 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 = Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
 == General == 
+* [https://material.io/design/usability/bidirectionality.html#localization Localization L/R layout switcheroo best practices] via the fine folks on the material.io team!
 * '''[https://www.patternfly.org Patternfly library]'''
 ** Sweet resource with great functional examples (and code, and annotated mockups!) of various app and webpage components.
 ** No bandwidth to get a designer on it? Find a pattern complete with code, here!
