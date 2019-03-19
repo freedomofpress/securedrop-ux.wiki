@@ -43,6 +43,7 @@ Design Review: [Reply A](https://projects.invisionapp.com/share/5ZQY2ATPA3S#/scr
   - More probable pattern will be clicking VM window "x" at which time a dialog will need to appear to warn of pending tasks; but current details in Sign Out message too granular
   - Post-force-shut notification not possible
 ---
+---
 
 Meeting (60min) Agenda:
 - **Design Review:** 
