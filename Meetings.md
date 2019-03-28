@@ -7,7 +7,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**21 March 2019**](../wiki/UX-meeting-20190321)
+[**28 March 2019**](../wiki/UX-meeting-20190321)
 
 Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and you?
 
@@ -23,6 +23,7 @@ Meeting (60min) Agenda:
 
 ---
 ### Past Meetings
+- 21 March — _SecureDrop Sprint Planning, no meeting_
 - [**14 March 2019**](../wiki/UX-meeting-20190314)
   - **Design Review:** Client VisDe, 4th rev
   - **Design Review:** Client Reply + related task-y/network-y communicate-to-user things
