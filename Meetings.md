@@ -13,11 +13,12 @@ Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - _tbd_
+   - Visual Design of Qubes Workstation Client
 - **Discuss:** 
-   - _tbd_
+   - _Review intensive meeting, no tangential discussions—unless time for brand and/or Source UI things_
 - **Shoutouts:**  
-   - _tbd_
+   - Lots of updates to the General Resources Section in this wiki, FYI!
+   - Most of the Qubes Workstation client stuff progress, also captured in Meetings notes from the past few months—not so much wiki pages, here. Also, in this repo's Issues. 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
