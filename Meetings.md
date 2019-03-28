@@ -13,7 +13,7 @@ Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - Visual Design of Qubes Workstation Client
+   - Visual Design of Qubes Workstation Client [Invision Proto Here](https://invis.io/8ER62ZZ35RS#/354972627_Cuddly_Antelope_B4_-1-)
 - **Discuss:** 
    - _Review intensive meeting, no tangential discussions—unless time for brand and/or Source UI things_
 - **Shoutouts:**  
