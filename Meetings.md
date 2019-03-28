@@ -7,22 +7,25 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**28 March 2019**](../wiki/UX-meeting-20190321)
+[**04 Apr 2019**](../wiki/UX-meeting-20190404)
 
-Attending: @ninavizz, @redshiftzero, @eloquence, @harrislapiroff, @creviera, and you?
+Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, and you? (Jen & Kushal at IFF)
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - Visual Design of Qubes Workstation Client [Invision Proto Here](https://invis.io/8ER62ZZ35RS#/354972627_Cuddly_Antelope_B4_-1-)
+   - Updates to Visual Design of Qubes Workstation Client, following decisions from last week
 - **Discuss:** 
-   - _Review intensive meeting, no tangential discussions—unless time for brand and/or Source UI things_
+   - _Jen, Kushal, and Heartsucker likely not in attendance, so likely to be a light meeting_
 - **Shoutouts:**  
-   - Lots of updates to the [General Resources section](https://github.com/freedomofpress/securedrop-ux/wiki#resources) in this wiki, FYI!
-   - Most of the design things for the [Qubes workstation client](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3A%22Workstation+Beta%22) stuff has also captured in Meetings notes from the past few months—not so much wiki pages, here. Also, in this repo's Issues. 
+   - TBD
+
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- [**27 March 2019**](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190321)
+  - **Design Review:** Client VisDe, 5th rev
+  - **Discussion:** Moar Client particulars. Client, client, aack—we need to name the client!
 - 21 March — _SecureDrop Sprint Planning, no meeting_
 - [**14 March 2019**](../wiki/UX-meeting-20190314)
   - **Design Review:** Client VisDe, 4th rev
