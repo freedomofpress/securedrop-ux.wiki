@@ -36,6 +36,7 @@ Best practice guides for user-centric decisions and activities for design/resear
 ** Nice article about user centered [https://medium.com/@dfeldman/writing-notifications-that-dont-suck-60a90256efe5 notification patterns & copywriting] best practices.
 ** [https://www.plainlanguage.gov/guidelines/concise/ US Digital Service's Plain Language Styleguide] ...an intensely excellent resource, packed with examples!
 * '''Methodologies + Values'''
+** [https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812 On HCD methodologies] to make user-centric digital products (what SecureDrop is maturing into).
 ** [https://library.gv.com/tagged/user-research GV UX Articles Library] on Medium. No, I don't favor the big-evil-G, they just hire an assload of deeply experienced and prolific UX folks. 😃 
 ** [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
 ** [https://simplysecure.org/blog/ SimplySecure Blog] Great articles about keeping the user at the center of open-source projects, and about design particulars in infosec. 
