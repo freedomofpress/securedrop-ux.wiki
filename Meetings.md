@@ -7,22 +7,30 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**04 Apr 2019**](../wiki/UX-meeting-20190404)
+[**11 Apr 2019**](../wiki/UX-meeting-20190404)
 
-Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, and you? (Jen & Kushal at IFF)
+Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, @redshiftzero, and you? 
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - Updates to Visual Design of Qubes Workstation Client, following decisions from last week
+   - Workstation branding + color schema wrap-up
+   - Source UI: branding applied, here, and prioritizing our Source users in 2019  
 - **Discuss:** 
-   - _Jen, Kushal, and Heartsucker likely not in attendance, so likely to be a light meeting_
-- **Shoutouts:**  
-   - TBD
+   - Evolving the SD brand: Next Steps
+   - Defining SD users: who we think they might be, and who we're shaping this product to serve
+- **Shoutouts:** 
+   - Soraya at EFF shared their internal and Pentagram-delivered brand documentation with me; siked to share, internally!
+   - [NYT UX: Reimagining The Morning Briefing](https://open.nytimes.com/reimagining-the-morning-briefing-655100304624) 
+     - Terrific case-study on user-centric design practices at work in a redesign of the NYT AM newsletter
+   - Conscious Styleguide: https://consciousstyleguide.com/ 
+     - Epic guide to inclusive and empowering writing, with articles on the evolving landscape.
+   - 
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- 04 April 2019 — _No meeting, UX kid sick + Jen/Kushal at IFF_
 - [**27 March 2019**](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190321)
   - **Design Review:** Client VisDe, 5th rev
   - **Discussion:** Moar Client particulars. Client, client, aack—we need to name the client!
