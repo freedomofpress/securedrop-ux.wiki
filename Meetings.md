@@ -14,7 +14,9 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, @redshiftzero, and
 Meeting (60min) Agenda:
 - **Design Review:** 
    - Workstation branding + color schema wrap-up
-   - Source UI: branding applied, here, and prioritizing our Source users in 2019  
+     - Peripheral but relevant: [Workstation VisDe in the Web UI](https://projects.invisionapp.com/share/CXR62ZTYGVE#/screens/353701887)
+   - Source UI: [branding applied, here](https://invis.io/YKR630QNP8M#/353971970_Begin), and prioritizing our Source users in 2019  
+     - [2019 Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap): Where da users? :(
 - **Discuss:** 
    - Evolving the SD brand: Next Steps
    - Defining SD users: who we think they might be, and who we're shaping this product to serve
