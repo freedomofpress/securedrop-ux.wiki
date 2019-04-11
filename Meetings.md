@@ -24,10 +24,14 @@ Meeting (60min) Agenda:
      - Terrific case-study on user-centric design practices at work in a redesign of the NYT AM newsletter
    - Conscious Styleguide: https://consciousstyleguide.com/ 
      - Epic guide to inclusive and empowering writing, with articles on the evolving landscape.
-   - Color Stuff
+   - **Color Stuff**
      - [How hex colors work](https://www.smashingmagazine.com/2012/10/the-code-side-of-color/) (Smashing Mag)
      - [The science of color](https://medium.muz.li/the-science-of-color-contrast-an-expert-designers-guide-33e84c41d156)
+     - [Tiger color](http://www.tigercolor.com/color-lab/color-theory/color-theory-intro.htm) color theory basics
      - Cloudflare Design's [badass color tool](https://cloudflare.design/color/)
+     - Nifty visual pu-pu-platter of [color schemas for known major brands](https://brandcolors.net/)
+     - [WCAG 2.0 Color Guidelines](https://webaim.org/articles/contrast/#sc146) <—Accessibility nerdery
+     - [Color Hexa](https://www.colorhexa.com/0075f7) is Yet Another nifty tool
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
