@@ -19,12 +19,15 @@ Meeting (60min) Agenda:
    - Evolving the SD brand: Next Steps
    - Defining SD users: who we think they might be, and who we're shaping this product to serve
 - **Shoutouts:** 
-   - Soraya at EFF shared their internal and Pentagram-delivered brand documentation with me; siked to share, internally!
+   - Soraya at EFF shared their internal and Pentagram-delivered brand documentation with me; siked to share, internally (check your emails)!
    - [NYT UX: Reimagining The Morning Briefing](https://open.nytimes.com/reimagining-the-morning-briefing-655100304624) 
      - Terrific case-study on user-centric design practices at work in a redesign of the NYT AM newsletter
    - Conscious Styleguide: https://consciousstyleguide.com/ 
      - Epic guide to inclusive and empowering writing, with articles on the evolving landscape.
-   - 
+   - Color Stuff
+     - [How hex colors work](https://www.smashingmagazine.com/2012/10/the-code-side-of-color/) (Smashing Mag)
+     - [The science of color](https://medium.muz.li/the-science-of-color-contrast-an-expert-designers-guide-33e84c41d156)
+     - Cloudflare Design's [badass color tool](https://cloudflare.design/color/)
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
