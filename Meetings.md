@@ -7,14 +7,12 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**11 Apr 2019**](../wiki/UX-meeting-20190411)
+[**18 Apr 2019**](../wiki/UX-meeting-20190418)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, @redshiftzero, and you? 
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - Workstation branding + color schema wrap-up
-     - Peripheral but relevant: [Workstation VisDe in the Web UI](https://projects.invisionapp.com/share/CXR62ZTYGVE#/screens/353701887)
    - Source UI: [branding applied, here](https://invis.io/YKR630QNP8M#/353971970_Begin), and prioritizing our Source users in 2019  
      - [2019 Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap): Where da users? :(
 - **Discuss:** 
@@ -22,23 +20,14 @@ Meeting (60min) Agenda:
    - Defining SD users: who we think they might be, and who we're shaping this product to serve
 - **Shoutouts:** 
    - Soraya at EFF shared their internal and Pentagram-delivered brand documentation with me; siked to share, internally (check your emails)!
-   - [NYT UX: Reimagining The Morning Briefing](https://open.nytimes.com/reimagining-the-morning-briefing-655100304624) 
-     - Terrific case-study on user-centric design practices at work in a redesign of the NYT AM newsletter
-   - Conscious Styleguide: https://consciousstyleguide.com/ 
-     - Epic guide to inclusive and empowering writing, with articles on the evolving landscape.
-   - **Color Stuff**
-     - [How hex colors work](https://www.smashingmagazine.com/2012/10/the-code-side-of-color/) (Smashing Mag)
-     - [The science of color](https://medium.muz.li/the-science-of-color-contrast-an-expert-designers-guide-33e84c41d156)
-     - [Tiger color](http://www.tigercolor.com/color-lab/color-theory/color-theory-intro.htm) color theory basics
-     - Cloudflare Design's [badass color tool](https://cloudflare.design/color/)
-     - Nifty visual pu-pu-platter of [color schemas for known major brands](https://brandcolors.net/)
-     - [WCAG 2.0 Color Guidelines](https://webaim.org/articles/contrast/#sc146) <—Accessibility nerdery
-     - [Color Hexa](https://www.colorhexa.com/0075f7) is Yet Another nifty tool
+   
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- [**11 April 2019**](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-201900404)
+  - **Design Review:** Client color schema & design system refinement
 - 04 April 2019 — _No meeting, UX kid sick + Jen/Kushal at IFF_
 - [**27 March 2019**](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190321)
   - **Design Review:** Client VisDe, 5th rev
