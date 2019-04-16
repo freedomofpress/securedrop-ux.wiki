@@ -7,7 +7,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**11 Apr 2019**](../wiki/UX-meeting-20190404)
+[**11 Apr 2019**](../wiki/UX-meeting-20190411)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, @redshiftzero, and you? 
 
