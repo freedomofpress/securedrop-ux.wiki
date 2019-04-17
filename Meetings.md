@@ -23,7 +23,7 @@ Meeting (60min) Agenda:
      - Who ARE the Source users?
 - **Discuss:** 
    - Evolving the SD brand: Next Steps
-   - Defining SD users: who we think they might be, and who we're shaping this product to serve
+   - Threat Model Co-Creation workshops with different user groups (via SimplySecure Slack)? 
 - **Been Readin' + Shoutouts:** 
    - Soraya at EFF shared their internal and Pentagram-delivered brand documentation with me; siked to share, internally (check your emails)!
    - [Neat article on LTR L10n stuff](https://labs.spotify.com/2019/04/15/right-to-left-the-mirror-world/), shared on Slack by Harris!
