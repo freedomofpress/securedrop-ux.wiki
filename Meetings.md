@@ -9,13 +9,15 @@ If you're new please add an introduction to the team as an agenda item. If there
 ### Next Meeting
 [**25 Apr 2019**](../wiki/UX-meeting-20190418)
 
-**»»» 18th April call is cancelled, as Nina has an external conflict ««« :(**
+**»»» 18th April call is cancelled, as Nina/Erik have an external conflict ««« :(**
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, @redshiftzero, and you? 
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - Source UI: [updated branding applied, basic usability updates made w/in existing experience architecture](https://invis.io/YKR630QNP8M#/353971970_Begin)
+   - Source UI: 
+     - [Tor things & user messaging](https://github.com/freedomofpress/securedrop/issues/4334). Thoughts, issues, concerns? Hoping Kev, Mikael, and David can join for this discussion. 😸 
+     - [Updated branding applied, basic usability updates made w/in existing experience architecture](https://invis.io/YKR630QNP8M#/353971970_Begin)
      - [2019 Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap): Where da users? :(
      - How to get Source users on the 2019 Roadmap
      - Who ARE the Source users?
