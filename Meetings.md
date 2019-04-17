@@ -18,8 +18,8 @@ Meeting (60min) Agenda:
    - Source UI: 
      - [Tor things & user messaging](https://github.com/freedomofpress/securedrop/issues/4334). Thoughts, issues, concerns? Hoping Kev, Mikael, and David can join for this discussion. 😸 
      - [Updated branding applied, basic usability updates made w/in existing experience architecture](https://invis.io/YKR630QNP8M#/353971970_Begin)
-     - [2019 Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap): Where da users? :(
-     - How to get Source users on the 2019 Roadmap
+     - [2019 Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap): Where da users? :( #SadUXKidPanda
+     - Pls to get Source users on the 2019 Roadmap?
      - Who ARE the Source users?
 - **Discuss:** 
    - Evolving the SD brand: Next Steps
