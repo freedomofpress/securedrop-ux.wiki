@@ -29,7 +29,7 @@ Meeting (60min) Agenda:
 
 ---
 ### Past Meetings
-- [**11 April 2019**](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-201900411)
+- [**11 April 2019**](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190411)
   - **Design Review:** Client color schema & design system refinement
 - 04 April 2019 — _No meeting, UX kid sick + Jen/Kushal at IFF_
 - [**27 March 2019**](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190321)
