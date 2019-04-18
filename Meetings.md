@@ -16,7 +16,7 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, @redshiftzero, and
 Meeting (60min) Agenda:
 - **Design Review:** 
    - Source UI: 
-     - [Tor things & user messaging](https://github.com/freedomofpress/securedrop/issues/4334). Thoughts, issues, concerns? Hoping Kev, Mikael, and David can join for this discussion. 😸 
+     - [Tor things & user messaging](https://github.com/freedomofpress/securedrop/issues/4334). The purple banner has not been cutting the mustard, per field observations of David and Kev. How truly critical is it that users adhere to its advisement? Alternatives, or experiential reinforcements? Hoping Kev, Mikael, and David can join for this discussion. 😸 
      - [Updated branding applied, basic usability updates made w/in existing experience architecture](https://invis.io/YKR630QNP8M#/353971970_Begin)
      - [2019 Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap): Where da users? :( #SadUXKidPanda
      - Pls to get Source users on the 2019 Roadmap?
