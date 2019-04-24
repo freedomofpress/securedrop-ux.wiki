@@ -22,7 +22,7 @@ Meeting (60min) Agenda:
      - Pls to get Source users on the 2019 Roadmap?
      - Who ARE the Source users?
        - Who is FPF targeting in its established threat models and product placement?
-       - Who are Source users, in reality—as a potential diversion from who we're targeting?
+       - Who are Source users, in reality—as a likely diversion from who we're targeting?
        - How might we feel about that delta?
 - **Discuss:** 
    - Evolving the SD brand: Next Steps
