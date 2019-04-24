@@ -31,6 +31,7 @@ Meeting (60min) Agenda:
 - **Been Readin' + Shoutouts:** 
    - Soraya at EFF shared their internal and Pentagram-delivered brand documentation with me; siked to share, internally (check your emails)!
    - [Neat article on LTR L10n stuff](https://labs.spotify.com/2019/04/15/right-to-left-the-mirror-world/), shared on Slack by Harris!
+   - [UX Design Principles: a foundation](https://www.interaction-design.org/literature/topics/design-principles) terrific read to get more insight into what spins the gears in a ux practicioner's head, and how non-practitioners can get their ux game on. 
    
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
