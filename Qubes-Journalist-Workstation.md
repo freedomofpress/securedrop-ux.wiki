@@ -79,13 +79,10 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * 1st Research round, [loose findings & interactive wireframes](https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563) from August 2018's Preliminary Journalist Workstation usability study.
 ***
 
-# Ongoing Design Things
-**note: Effective 2019 Feb, all ux things are being tracked within this repo's Issues.**
+## Archived Design Explorations
+**note: Effective 2019 Feb, all ongoing ux tasks are being tracked within this repo's Issues.**
 
 See [Workstation Issues](https://github.com/freedomofpress/securedrop-ux/projects/3), or visit the [UX Meetings](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings) page to see archived notes on past design reviews, or to see what's on the agenda for (and/or possibly RSVP to?) the next design review! 
-
-***
-_All things below here are archives..._
 
 
 > <details><summary><b>Single-Screen Wireframes</b></summary>
