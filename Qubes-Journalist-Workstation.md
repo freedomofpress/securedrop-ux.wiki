@@ -17,7 +17,6 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > Documents will be a click away from being viewed in a [Qubes' Dispoable VM window](https://www.qubes-os.org/doc/dispvm/), and the "Open Document" interaction pattern will seamlessly decrypt docs—additionally relieving that cognitive burden from users. Today's web UI will continue to exist, through at least the end of 2019. Should users desire to keep maintaining a spreadsheet log, that can also be done through a different VM on the same laptop, and with cut-and-paste.
 > </details>
 
-
 ## Related project pages
 * [**SecureDrop Client (the app itself) Repo**](https://github.com/freedomofpress/securedrop-client)
   * Being built in QT; currently in "GUI proof of concept" phase, though quickly moving into something more polished, per the below schedule.
@@ -27,6 +26,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * [**UxR Call for Participation!**](https://securedrop.org/ux-research-cfp/)
   * Securedrop.org webpage with seeder-survey to introduce the Workstation project and solicit journalist volunteer research participants.
   * Sharing through professional orgs supporting Investigative Journalists, and our friends at OpenNews.
+***
 
 ## Timeline
 * Feb 2018: Ideation & research began(ish)
@@ -37,7 +37,6 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * Targeting...
   * Jul 2019: Pilot testing to begin with select customers
   * Q1-2020: GA Release
-***
 
 ## Production Outputs + Feature Prototypes 
 * [Icons & Artwork as SVGs](https://github.com/freedomofpress/securedrop-ux/issues/17)
@@ -48,7 +47,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
   * Where spec'ing in Gherkin is worked out, before cutting-and-pasting final Story content into relevant GitHub Issue w/in the Client repo. No, this author is not a Gherkin rockstar—so any/all critique to make things easier for y'all, is welcome! :)
 > <details><summary><b>Export Functionality</b></summary>
 > <p>.</p>
-> <p>Currently there are 2 solutions for Export; our preferred <a href="https://github.com/freedomofpress/securedrop-client/wiki/Styleguide#export"><em>Briefcase</em> flow</a>, and then the <em>impose device attachment onto our poor users</em> implementation more likely to happen for Beta. Another alternative, will be auto-attaching devices to the [SD-workstation] VM—which may be experience-fudged by the second prototype. Briefcase is our GA preference, tho, as we anticipate a multi-file experience akin to a shopping cart to better meet user needs, than the tedium of navigating menus/dialogs for each exported file.</p>
+> <p>Currently there are 2 solutions for Export; our preferred <a href="https://github.com/freedomofpress/securedrop-client/wiki/Styleguide#export"><em>Briefcase</em> flow</a>, and then the more piecemeal <em>file-by-file</em> implementation more likely to happen for Beta. Should the latter be pursued, auto-attaching devices to the [SD-workstation] VM might be an option. Briefcase is our GA preference, tho, as we anticipate a multi-file experience akin to a shopping cart to better meet user needs, than the tedium of navigating menus/dialogs for each exported file.</p>
 > <p><b><a href="https://projects.invisionapp.com/prototype/DownloadAnimations2-cjsdq65vv000lb50163y2hf5k/play/">» File-By-File Export</b></a> <em>...click link to view prototype.</em>
 > <ul><li><b>General</b></li>
 > <ul><li>This is a VERY old prototype, and its size was optimized to facilitate remote user testing</li>
@@ -69,7 +68,6 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 >   <ul><li>Leave "Encryption" option unchecked (because that functionality will be reserved for Qubes FileManager in preferred <em>Briefcase</em> flow) and click "Export"</b></li>
 >   <li>Click through yellow rectangle arrows, to see UI messaging to user as export happens</li></ul></p>
 > </details>
-***
 
 ## User Research Informing Project
 * **[Q42018 Iterative User Testing](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018))** (findings, participant stats, discussion guides, etc.)
@@ -79,6 +77,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
   * What is the status of a feature (validated or invalidated) in testing? What is its priority? 
 * [Findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from **2018's Journalist Discovery interviews**
 * 1st Research round, [loose findings & interactive wireframes](https://github.com/freedomofpress/securedrop-workstation/issues/117#issuecomment-414409563) from August 2018's Preliminary Journalist Workstation usability study.
+***
 
 # Ongoing Design Things
 **note: Effective 2019 Feb, all ux things are being tracked within this repo's Issues.**
