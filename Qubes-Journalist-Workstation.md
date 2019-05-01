@@ -17,10 +17,6 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > Documents will be a click away from being viewed in a [Qubes' Dispoable VM window](https://www.qubes-os.org/doc/dispvm/), and the "Open Document" interaction pattern will seamlessly decrypt docs—additionally relieving that cognitive burden from users. Today's web UI will continue to exist, through at least the end of 2019. Should users desire to keep maintaining a spreadsheet log, that can also be done through a different VM on the same laptop, and with cut-and-paste.
 > </details>
 
-#### See the latest UX prototype!
-* Links at the top of [this discussion guide page](https://docs.google.com/document/d/1WkGQWtut9tt686wld5CPHltDVmY1J_JEyAtH_kS_aFk/edit?usp=sharing), and click-path w/ available functionality is described towards the end of the above GDoc
-* _Link above updated 11 Dec 2018_
-***
 
 ## Related project pages
 * [**SecureDrop Client (the app itself) Repo**](https://github.com/freedomofpress/securedrop-client)
@@ -39,19 +35,46 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * October 2018: Design & RITE testing sprints begin
 * November 2018: Alpha released & submitted for a security audit
 * Targeting...
-  * Apr 2019: Pilot testing to begin with select customers
-  * Oct(ish) 2019: 1.0 Beta release
+  * Jul 2019: Pilot testing to begin with select customers
+  * Q1-2020: GA Release
+***
 
-## Production UX Outputs
+## Production Outputs + Feature Prototypes 
 * [Icons & Artwork as SVGs](https://github.com/freedomofpress/securedrop-ux/issues/17)
 * [Dummy Content](https://drive.google.com/open?id=16ppERLy-jDlREtwKEmrAT5HCdC3ogcyN_OPsf5HUTQg)
 * [Messages & Text Strings Audit](https://docs.google.com/spreadsheets/d/1JTZ6XTSmtMmoiXEcgnxnHtQczAnjLuRdajbYQxpO2-U/edit?usp=sharing)
   * DRAFT Source-of-truth doc for what language should be used where; examines existing language that may already be in the build, against what's recommended against evidence created from user testing.
 * [Gherkin Sandbox](https://docs.google.com/document/d/1iVsDkh1enNmkfOpNp3PUbgIRsI0vtSZHW1pAP9BS_4E/edit?usp=sharing)
   * Where spec'ing in Gherkin is worked out, before cutting-and-pasting final Story content into relevant GitHub Issue w/in the Client repo. No, this author is not a Gherkin rockstar—so any/all critique to make things easier for y'all, is welcome! :)
+> <details><summary><b>Export Functionality</b></summary>
+> <p>.</p>
+> <p>Currently there are 2 solutions for Export; our preferred <a href="https://github.com/freedomofpress/securedrop-client/wiki/Styleguide#export"><em>Briefcase</em> flow</a>, and then the <em>impose device attachment onto our poor users</em> implementation more likely to happen for Beta. Another alternative, will be auto-attaching devices to the [SD-workstation] VM—which may be experience-fudged by the second prototype. Briefcase is our GA preference, tho, as we anticipate a multi-file experience akin to a shopping cart to better meet user needs, than the tedium of navigating menus/dialogs for each exported file.</p>
+> <p><b><a href="https://projects.invisionapp.com/prototype/DownloadAnimations2-cjsdq65vv000lb50163y2hf5k/play/">» File-By-File Export</b></a> <em>...click link to view prototype.</em>
+> <ul><li><b>General</b></li>
+> <ul><li>This is a VERY old prototype, and its size was optimized to facilitate remote user testing</li>
+> <li>The content on the overlay-guide panel was iterated on 3x, following clear feedback from users in testing.</li>
+> <ul><li>The overlay panel itself may be styled a touch different to align it with the visual design, but the instructional graphics and written content would remain the same.</li>
+> <li>When you see a bright yellow rectangle with a pink arrow over it, click on it—and you will see animation(s) fudged.</li></ul></li></ul>
+> <li><b>Begin:</b> Within <em>benign artichoke</em>...</li>
+> <li><b>Click:</b> "Export" on file wrapper.jpg</li>
+> <ul><li>Prototype assumes user has not already attached a device, and that Qubes cannot auto-attach devices to disp-VMs.</li>
+> <li>If in fact Qubes will be able to attach devices automagically, then the dialog on this screen will appear w/o the attachment messaging bubble(s) in the background.</li></ul> 
+><li><b>Click:</b> "Show Me How" (assuming you want to endeavor the not-automatic-attachment flow)
+>     <ul><li>Follow instructions</li>
+>     <li>Note: It has been noted that the instructions incorrectly advise the user must click on the "+" when in fact the whole bar is acceptable to get the same results. Instructions wd be updated, accordingly.</li></ul>
+>   <li><b>Click:</b> Qubes' attachment widget</li>
+>   <li><b>Click:</b> Sys-USB 2-3: SAFE USB-04</li>
+>   <li><b>Click:</b> sd-workstation (once or twice—until the yellow box w/ pink circle appears)</li>
+>   <li><b>Click:</b> yellow box w/ pink circle, 'till it disappears</li>
+>   <ul><li>Leave "Encryption" option unchecked (because that functionality will be reserved for Qubes FileManager in preferred <em>Briefcase</em> flow) and click "Export"</b></li>
+>   <li>Click through yellow rectangle arrows, to see UI messaging to user as export happens</li></ul></p>
+> </details>
+***
 
 ## User Research Informing Project
-* **In process** **[Iterative User Testing](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018))** (findings, participant stats, discussion guides, etc.)
+* **[Q42018 Iterative User Testing](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018))** (findings, participant stats, discussion guides, etc.)
+  * Last prototype from Q42018's user testing [this discussion guide page](https://docs.google.com/document/d/1WkGQWtut9tt686wld5CPHltDVmY1J_JEyAtH_kS_aFk/edit?usp=sharing), and click-path w/ available functionality is described towards the end of the above GDoc
+  * _Link above updated 11 Dec 2018_
 * [UxR Issues Tracking](https://docs.google.com/spreadsheets/d/1B7B8P9qEcOLT3IoBQS-6LEIb8jxTRNoFuSY1z_kyEbA/edit?usp=sharing)
   * What is the status of a feature (validated or invalidated) in testing? What is its priority? 
 * [Findings report](https://drive.google.com/open?id=1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM) from **2018's Journalist Discovery interviews**
