@@ -7,7 +7,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**25 Apr 2019**](../wiki/UX-meeting-20190418)
+[**25 Apr 2019**](../wiki/UX-meeting-20190425-0502)
 
 **»»» 18th April call is cancelled, as Nina/Erik have an external conflict ««« :(**
 
