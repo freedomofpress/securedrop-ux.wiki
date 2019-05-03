@@ -7,37 +7,29 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**25 Apr 2019**](../wiki/UX-meeting-20190425-0502)
-
-**»»» 18th April call is cancelled, as Nina/Erik have an external conflict ««« :(**
+[**08 May 2019**](../wiki/UX-meeting-20190508)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, @redshiftzero, and you? 
 
 Meeting (60min) Agenda:
 - **Design Review:** 
-   - Source UI: 
-     - [Tor things & user messaging](https://github.com/freedomofpress/securedrop/issues/4334). The purple banner has not been cutting the mustard, per field observations of David and Kev. How truly critical is it that users adhere to its advisement? Alternatives, or experiential reinforcements? Hoping Kev, Mikael, and David can join for this discussion. 😸 
-     - [Updated branding applied, basic usability updates made w/in existing experience architecture](https://invis.io/YKR630QNP8M#/353971970_Begin)
-     - [2019 Roadmap](https://github.com/freedomofpress/securedrop/wiki/Development-Roadmap): Where da users? :( #SadUXKidPanda
-     - Pls to get Source users on the 2019 Roadmap?
-     - Who ARE the Source users?
-       - Who is FPF targeting in its established threat models and product placement?
-       - Who are Source users, in reality—as a likely diversion from who we're targeting?
-       - How might we feel about that delta?
+   - What to name this Client we're creating for the Qubes OS SecureDrop Workstation?
 - **Discuss:** 
-   - Unlikely, given packed agenda items, above... _buuut_
-     - Evolving the SD brand: Next Steps
-     - Threat Model Co-Creation workshops with different user groups (via SimplySecure Slack)? 
+   - Forthcoming user research needs? Sources, newsrooms; interviews, diaries, remote async paid sessions, surveys? 
 - **Been Readin' + Shoutouts:** 
-   - Soraya at EFF shared their internal and Pentagram-delivered brand documentation with me; siked to share, internally (check your emails)!
-   - [Neat article on LTR L10n stuff](https://labs.spotify.com/2019/04/15/right-to-left-the-mirror-world/), shared on Slack by Harris!
-   - [UX Design Principles: a foundation](https://www.interaction-design.org/literature/topics/design-principles) terrific read to get more insight into what spins the gears in a ux practicioner's head, and how non-practitioners can get their ux game on! 
+   - TBD
    
-
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- [**25 Apr + 02 May 2019**](../wiki/UX-meeting-20190425-0502)
+  - **Source UI deep-dive!**
+    - Within the existing experience architecture, what could we improve through small incremental changes?
+    - Changes & ideas reviewed, endeavored by Nina over sporadically over several months to refine visual design system
+    - Addressed recent flags wrt Tor messaging, multi-file uploads, the footer, Codename nomenclature & widget
+    - TL;DR takeaway: Lots of immediately actionable opportunities. We also just need more darn data on Source users. <3 
+- 18 April 2019 — _No meeting, Nina + Erik have external conflict_
 - [**11 April 2019**](https://github.com/freedomofpress/securedrop-ux/wiki/UX-meeting-20190411)
   - **Design Review:** Client color schema & design system refinement
 - 04 April 2019 — _No meeting, UX kid sick + Jen/Kushal at IFF_
