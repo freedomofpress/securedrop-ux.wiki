@@ -7,13 +7,16 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**08 May 2019**](../wiki/UX-meeting-20190508)
+[**16 May 2019**](../wiki/UX-meeting-20190508)
+
+_Much of the team will be away at PyCon, so a UX meeting is unlikely 09 May—but may be convened to discuss more Source UI things?_
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, @redshiftzero, and you? 
 
 Meeting (60min) Agenda:
 - **Design Review:** 
    - What to name this Client we're creating for the Qubes OS SecureDrop Workstation?
+   - tbd?
 - **Discuss:** 
    - Forthcoming user research needs? Sources, newsrooms; interviews, diaries, remote async paid sessions, surveys? 
 - **Been Readin' + Shoutouts:** 
