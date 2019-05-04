@@ -70,6 +70,7 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > </details>
 
 ## User Research Informing Project
+* **[Q22019 Iterative User Testing](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-3rd-Round-(Q2-2019))** (findings, participant stats, discussion guides, etc.)
 * **[Q42018 Iterative User Testing](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018))** (findings, participant stats, discussion guides, etc.)
   * Last prototype from Q42018's user testing [this discussion guide page](https://docs.google.com/document/d/1WkGQWtut9tt686wld5CPHltDVmY1J_JEyAtH_kS_aFk/edit?usp=sharing), and click-path w/ available functionality is described towards the end of the above GDoc
   * _Link above updated 11 Dec 2018_
