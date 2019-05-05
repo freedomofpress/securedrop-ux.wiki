@@ -1,7 +1,7 @@
 ## Meetings
 <details><summary><strong>May 1st:</strong> Nina, Jen, Erik, Allie(ish—1st half)</summary>
 <ul><li>Recap of first round of SecureDrop user Research</li>
-  <ul><li>All remote research—how that worked, how we did post-session synthesis, etc.</li></ul>
+  <ul><li>All remote research—how that worked, how we did post-session synthesis, etc.</li>
   <li>Summarized for Allie; introduced idea of Allie pairing with Nina.</li></ul>
 <li>Questions:</li>
   <ul><li>What can we meaningfully test, in time to inform Beta?</li>
@@ -9,7 +9,8 @@
 <li>How/What/When?</li>
   <ul><li>Do we need in-person testing?</li>
   <li>Do we want to test a live builds?</li>
-  <li>Nina: It would be really valuable to test in person. We need real data on issues that only arise in production (e.g., Tor network).</li></ul>
+  <li>Nina: It would be really valuable to test in person. We need real data on issues that only arise in production (e.g., Tor network).</li>
+  <li>Erik: In-person very challenging to coordinate, likely expensive; let's try to do a combo, and be thoughtful with how we potentially plan in-person (SF, likely best candidate)</li></ul>
 <li>Convo pivot: Export!</li>
   <ul><li>Ugh: what can we really do in time for Beta? What can suck the least?</li>
   <li>UX Kid™ presents the well-received idea of keeping a single per-session [disp-VM] and employing that as the Briefcase; immediately exporting all files in real-time, immediately after the user clicks the "Add/Export/tbd" button.</li> 
