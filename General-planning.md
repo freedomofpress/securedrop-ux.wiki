@@ -19,7 +19,11 @@
 </details>
 
 ## Sources
-Discussion from Footer Things and new Source UI comps, have suggested inexpensive learning about Sources could be of benefit.
+- Discussion from Footer Things and new Source UI comps, have suggested inexpensive learning about Sources could be of benefit.
+- Slack disc w/ Jen/Nina got Jen on board with $25 gift cards as honoraria
 
-## Journalists
-Ohai!
+## Newsrooms
+- Training: Need to get David, Harlo, Olivia, in convo to discuss recent training things.
+- Workstation stuff pre-beta; in discussion/planning
+- Journalists: Survey wd be nice to collect structured data.
+- Admins: We need to do. 
