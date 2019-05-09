@@ -9,8 +9,6 @@ If you're new please add an introduction to the team as an agenda item. If there
 ### Next Meeting
 [**09 May 2019**](../wiki/UX-meeting-20190508)
 
-_Much of the team will be away at PyCon, so a UX meeting is unlikely 09 May—but may be convened to discuss more Source UI things?_
-
 Attending: @ninavizz, @eloquence, @harrislapiroff, @huertanix, maybe Kev and Mickael? 
 08 May Meeting (60min) Agenda:
 - The dev kidz are all at PyCon, so let's continue the Source UI discussions and prioritize 2019 small-byte/iterative next-steps!
