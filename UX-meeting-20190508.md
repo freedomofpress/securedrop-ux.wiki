@@ -2,9 +2,9 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @huertanix, and @Kev
 
 ## 08 May Meeting (60min) Agenda:
 The dev kidz are all at PyCon, so let's continue the Source UI discussions and prioritize 2019 small-byte/iterative next-steps!
-- General feedback on [Source UI design explorations](https://invis.io/YKR630QNP8M) to date
-  - [TorThings](https://invis.io/SBRK5N9G7RP) — proposed message text innacurate
-- [Punchlist on GitHub](https://github.com/freedomofpress/securedrop-ux/issues/42): How does this reflect what everyone else thinks priorities should be?
+- **General feedback on [Source UI design explorations](https://invis.io/YKR630QNP8M)** 
+  - [TorThings](https://invis.io/SBRK5N9G7RP) — proposed message text inaccurate
+- [**Source UI 2019 Punchlist** on GitHub](https://github.com/freedomofpress/securedrop-ux/issues/42): How does this reflect what everyone else thinks iterative-improvement priorities should be?
   - Footer Stuff
     - [Yay, Erik!](https://docs.google.com/document/d/1ft71JmAV8ZnNgqIprKvGW8v8BRCwQuj89QiOFTwC1uY/edit)
   - Multi-file upload support?
@@ -16,15 +16,20 @@ The dev kidz are all at PyCon, so let's continue the Source UI discussions and p
     - CSS only?
       - Fonts
       - Retire FontAwesome (~1,000 lines of code in the CSS!)
+- **Been Readin' + Shoutouts:** 
+   - [Tooltip Best Practices](https://webaim.org/techniques/alttext/) — nifty article from Nielsen Norman, guiding composition of alttext/tooltips (communicate about information, not about function)
 
 ## Notes
 **Parting Action Items:**
 - [ ] Nina to update Punchlist OG comment and to add a new comment, to reflect how we left next-step priorities
-- [ ] Mickael, Harlo, Jen to be consulted with, on _Footer + "Learn More" TL;DR Page_ idea. 
+- [ ] Mickael & Jen to be consulted with, on _Footer + "Learn More" TL;DR Page_ idea. 
   - If all above agree it's a good idea, David/Kev/Erik/Nina to collaborate to suss through what exactly the the Learn More page should say, and how it should say it (between visual and written language, w/in a _Journalist Key_ page template).
   - Nina post-mortem guesstimates a good target for this work would be the 25 June code-freeze for 0.13 release
 - [ ] Nina to do post-mortem snooping on Noto, and open ticket in SD repo with CSS rec for font recommendation
+- [ ] Mickael still needed to provide feedback on interstitial possibility for [TorThings](https://invis.io/SBRK5N9G7RP) bit.
 ---
+
+Note: "General Thoughts" on [Source UI design explorations](https://invis.io/YKR630QNP8M), was again not discussed. If you've come to read this page, your eyes and curiosity are requested to poke through this prototype & provide async feedback to @ninavizz... :)
 
 - Thoughts on **[Punchlist](https://github.com/freedomofpress/securedrop-ux/issues/42)**
   - Kev:
