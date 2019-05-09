@@ -7,26 +7,9 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**09 May 2019**](../wiki/UX-meeting-20190508)
+[**08 May 2019**](../wiki/UX-meeting-20190508)
 
-Attending: @ninavizz, @eloquence, @harrislapiroff, @huertanix, maybe Kev and Mickael? 
-08 May Meeting (60min) Agenda:
-The dev kidz are all at PyCon, so let's continue the Source UI discussions and prioritize 2019 small-byte/iterative next-steps!
-- General feedback on [Source UI design explorations](https://invis.io/YKR630QNP8M) to date
-  - [TorThings](https://invis.io/SBRK5N9G7RP) — proposed message text innacurate
-- [Punchlist on GitHub](https://github.com/freedomofpress/securedrop-ux/issues/42): How does this reflect what everyone else thinks priorities should be?
-  - Footer Stuff
-    - [Yay, Erik!](https://docs.google.com/document/d/1ft71JmAV8ZnNgqIprKvGW8v8BRCwQuj89QiOFTwC1uY/edit)
-  - Multi-file upload support?
-  - Linked-out educational things?
-    - Mirror existing content like docs.securedrop and eff.org/ssd on .onion services
-    - Publish bespoke "About SecureDrop" guide as .onion service that explains alltehthings to non-technie users
-      - Ahem, such as the convoluted "Flag for Reply"
-  - Iterative small-byte other things
-    - CSS only?
-      - Fonts
-      - Retire FontAwesome (~1,000 lines of code in the CSS!)
-
+Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, and you? 
 - **Design Review:** 
    - All things Flag For Reply, with Workstation Client stuff as the basis for a paradigm shift around how we communicate this concept to users
    - What to name this Client we're creating for the Qubes OS SecureDrop Workstation?
@@ -36,17 +19,7 @@ The dev kidz are all at PyCon, so let's continue the Source UI discussions and p
 - **Been Readin' + Shoutouts:** 
    - [Tooltip Best Practices](https://webaim.org/techniques/alttext/) — nifty article from Nielsen Norman, guiding composition of alttext/tooltips (communicate about information, not about function)
 
-### Upcoming Meetings
-16 May Meeting (60min) Agenda:
-- **Design Review:** 
-   - All things Flag For Reply, with Workstation Client stuff as the basis for a paradigm shift around how we communicate this concept to users
-   - What to name this Client we're creating for the Qubes OS SecureDrop Workstation?
-   - tbd?
-- **Discuss:** 
-   - TBD
-- **Been Readin' + Shoutouts:** 
-   - TBD
-
+### Future Meeting(s)
 23 May Meeting (60min) Agenda:
 - Field Insights presentation from David!
    
@@ -54,6 +27,7 @@ The dev kidz are all at PyCon, so let's continue the Source UI discussions and p
 
 ---
 ### Past Meetings
+- [**
 - [**25 Apr + 02 May 2019**](../wiki/UX-meeting-20190425-0502)
   - **Source UI deep-dive!**
     - Within the existing experience architecture, what could we improve through small incremental changes?
