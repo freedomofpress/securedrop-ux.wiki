@@ -7,20 +7,46 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**16 May 2019**](../wiki/UX-meeting-20190508)
+[**09 May 2019**](../wiki/UX-meeting-20190508)
 
 _Much of the team will be away at PyCon, so a UX meeting is unlikely 09 May—but may be convened to discuss more Source UI things?_
 
-Attending: @ninavizz, @eloquence, @harrislapiroff, @creviera, @redshiftzero, and you? 
+Attending: @ninavizz, @eloquence, @harrislapiroff, @huertanix, maybe Kev and Mickael? 
+08 May Meeting (60min) Agenda:
+- The dev kidz are all at PyCon, so let's continue the Source UI discussions and prioritize 2019 small-byte/iterative next-steps!
+  - Footer Stuff
+    - [Yay, Erik!](https://docs.google.com/document/d/1ft71JmAV8ZnNgqIprKvGW8v8BRCwQuj89QiOFTwC1uY/edit)
+  - Linked-out educational things?
+    - Mirror existing content like docs.securedrop and eff.org/ssd on .onion services
+    - Publish bespoke "About SecureDrop" guide as .onion service that explains alltehthings to non-technie users
+      - Ahem, such as the convoluted "Flag for Reply"
+  - Iterative small-byte other things
+    - CSS only?
+      - Fonts
+      - Retire FontAwesome (~1,000 lines of code in the CSS!)
 
-Meeting (60min) Agenda:
 - **Design Review:** 
+   - All things Flag For Reply, with Workstation Client stuff as the basis for a paradigm shift around how we communicate this concept to users
    - What to name this Client we're creating for the Qubes OS SecureDrop Workstation?
    - tbd?
 - **Discuss:** 
    - Forthcoming user research needs? Sources, newsrooms; interviews, diaries, remote async paid sessions, surveys? 
 - **Been Readin' + Shoutouts:** 
+   - [Tooltip Best Practices](https://webaim.org/techniques/alttext/) — nifty article from Nielsen Norman, guiding composition of alttext/tooltips (communicate about information, not about function)
+
+### Upcoming Meetings
+16 May Meeting (60min) Agenda:
+- **Design Review:** 
+   - All things Flag For Reply, with Workstation Client stuff as the basis for a paradigm shift around how we communicate this concept to users
+   - What to name this Client we're creating for the Qubes OS SecureDrop Workstation?
+   - tbd?
+- **Discuss:** 
    - TBD
+- **Been Readin' + Shoutouts:** 
+   - TBD
+
+23 May Meeting (60min) Agenda:
+- Field Insights presentation from David!
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
