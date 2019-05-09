@@ -12,10 +12,12 @@ If you're new please add an introduction to the team as an agenda item. If there
 Attending: @ninavizz, @eloquence, @harrislapiroff, @huertanix, maybe Kev and Mickael? 
 08 May Meeting (60min) Agenda:
 The dev kidz are all at PyCon, so let's continue the Source UI discussions and prioritize 2019 small-byte/iterative next-steps!
-- General feedback on Source UI design explorations to date
+- General feedback on [Source UI design explorations](https://invis.io/YKR630QNP8M) to date
+  - [TorThings](https://invis.io/SBRK5N9G7RP) — proposed message text innacurate
 - [Punchlist on GitHub](https://github.com/freedomofpress/securedrop-ux/issues/42): How does this reflect what everyone else thinks priorities should be?
   - Footer Stuff
     - [Yay, Erik!](https://docs.google.com/document/d/1ft71JmAV8ZnNgqIprKvGW8v8BRCwQuj89QiOFTwC1uY/edit)
+  - Multi-file upload support?
   - Linked-out educational things?
     - Mirror existing content like docs.securedrop and eff.org/ssd on .onion services
     - Publish bespoke "About SecureDrop" guide as .onion service that explains alltehthings to non-technie users
