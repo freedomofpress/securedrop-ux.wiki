@@ -9,19 +9,21 @@ If you're new please add an introduction to the team as an agenda item. If there
 ### Next Meeting
 [**23 May 2019**](../wiki/UX-meeting-20190523)
 
-Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, and you? 
+Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Design Review:** 
-   - All things Flag For Reply, with Workstation Client stuff as the basis for a paradigm shift around how we communicate this concept to users
-   - What to name this Client we're creating for the Qubes OS SecureDrop Workstation?
-   - tbd?
+   - Nope! Guest visit from Training... David to present insights from recent field work.
 - **Discuss:** 
-   - Forthcoming user research needs? Sources, newsrooms; interviews, diaries, remote async paid sessions, surveys? 
+   - When to 1.0 SecureDrop?
+   - Next step decisions for Source UI in `0.14` and beyond 
 - **Been Readin' + Shoutouts:** 
-   - [Tooltip Best Practices](https://webaim.org/techniques/alttext/) — nifty article from Nielsen Norman, guiding composition of alttext/tooltips (communicate about information, not about function)
+   - tbd
 
 ### Future Meeting(s)
-23 May Meeting (60min) Agenda:
-- Field Insights presentation from David!
+**30 May Meeting** _— nope! —_
+_29 May is a release day, so Sprint Planning to happen instead_
+
+**06 June Meeting** (60min) Agenda:
+- None yet!
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
