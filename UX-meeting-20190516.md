@@ -43,4 +43,6 @@ All things [Flag For Reply](https://github.com/freedomofpress/securedrop-ux/issu
 - Remove green/dude/check state of _Source List_ item; behavior will instead be to simply mark Source as `unread`, as soon as Source activity is detected
   - Possibly add clarification blurb above _Reply_ box, to a confused user in `source now keyed` state?
 - Explore single-button option
-- Dual-button preference among team is _Keep/Delete_
+- Dual-button preference among team seems to be _Keep/Delete_, buut...
+  - Erik (in postmortem public Gitter post): "my sense is that there was some recognition that "keep" alone may not be sufficient, "verify" probably doesn't work, and "accept" or "approve" might be good alternatives to "keep"
+but no definite outcome here. ultimately my sense is that if it's between "keep" or "approve" or "accept" we'd all be happy to defer to your final decision"
