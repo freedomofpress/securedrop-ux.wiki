@@ -33,7 +33,7 @@ All things [Flag For Reply](https://github.com/freedomofpress/securedrop-ux/issu
     - ohai, discussion!
     - Erik cites GMail's spam pattern as non-paternalistic/headwhack example of single-button done well
 - **Jen:**
-  - Why the new state in the Source List?
+  - Why the new state in the Source List after source is flagged?
     - Discussion; ensuing consensus = to remove. Not enough value added past bolding and moving to top, potentially confusing as so rarely seen.
   - Why push all lightning-bolt flagged items to the top?
     - Nina clarifies that as not intended, and rather just happenstance in the prototype preso (prototype assumes two DDoS Sources are the latest)
