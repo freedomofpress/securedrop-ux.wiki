@@ -15,6 +15,7 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 - **Discuss:** 
    - When to 1.0 SecureDrop?
    - Next step decisions for Source UI in `0.14` and beyond 
+     - Footer & .onion _TL;DR Safety 411_ page goodness?
 - **Been Readin' + Shoutouts:** 
    - tbd
 
