@@ -7,7 +7,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**08 May 2019**](../wiki/UX-meeting-20190508)
+[**23 May 2019**](../wiki/UX-meeting-20190523)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, and you? 
 - **Design Review:** 
@@ -27,11 +27,11 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, and
 
 ---
 ### Past Meetings
-- [**16 May 2019**](../wiki/UX-meeting-20190425-0509)
+- [**16 May 2019**](../wiki/UX-meeting-20190516)
   - **Flag For Reply** in the Workstation Client
     - How to shift paradigms in communicating about this thing to users?
     - Language, interactions, states, and server behaviors—oh my!
-- [**09 May 2019**](../wiki/UX-meeting-20190425-0509)
+- [**09 May 2019**](../wiki/UX-meeting-20190508)
   - **Moar Source UI**: Let's make some decisions...
     - Focus on TL;DR "How To Stay Safe" page that users may link-to from proposed footer
     - Not many concrete decisions made tho, sadly.
