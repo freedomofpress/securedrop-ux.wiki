@@ -24,7 +24,7 @@ All things [Flag For Reply](https://github.com/freedomofpress/securedrop-ux/issu
     - Clock icon instead, to present semiotic of waiting?
 - **Kev:**
   - Suggests "Approve/Reject"
-  - Erik" "Approve" too loaded
+  - Erik: "Approve" too loaded
   - Kev speaks to this as likening a moderation workflow
   - Erik mostly agrees, but then raises necessity of Source user action lost in that inference
 - **Allie:**
