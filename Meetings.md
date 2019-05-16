@@ -27,7 +27,14 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, and
 
 ---
 ### Past Meetings
-- [**
+- [**16 May 2019**](../wiki/UX-meeting-20190425-0509)
+  - **Flag For Reply** in the Workstation Client
+    - How to shift paradigms in communicating about this thing to users?
+    - Language, interactions, states, and server behaviors—oh my!
+- [**09 May 2019**](../wiki/UX-meeting-20190425-0509)
+  - **Moar Source UI**: Let's make some decisions...
+    - Focus on TL;DR "How To Stay Safe" page that users may link-to from proposed footer
+    - Not many concrete decisions made tho, sadly.
 - [**25 Apr + 02 May 2019**](../wiki/UX-meeting-20190425-0502)
   - **Source UI deep-dive!**
     - Within the existing experience architecture, what could we improve through small incremental changes?
