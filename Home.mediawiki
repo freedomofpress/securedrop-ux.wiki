@@ -15,30 +15,34 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 
 = Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
-== General == 
+== Frontend Dev == 
+* [http://wave.webaim.org/ WebAim] Accessibility tool
 * [https://material.io/design/usability/bidirectionality.html#localization Bi-directionality in Localization best practices] via the fine folks on the material.io team!
 * '''[https://www.patternfly.org Patternfly library]'''
 ** Sweet resource with great functional examples (and code, and annotated mockups!) of various app and webpage components.
 ** No bandwidth to get a designer on it? Find a pattern complete with code, here!
 ** Note: these patterns appear to be both open-source and tested, so I would not recommend changing them—unless there is a concrete or functional reason why.
-* [[Digital tool resources for research]] (survey, scheduling, recruiting, collaboration, remote research, etc.)
-* [https://digital.gov/2018/12/20/designing-for-translation/ Great article from USDS] on writing and designing for localization
+== Experience Design (UxD) == 
 * Article covering things to do with [https://medium.com/@courtneyjordan/designing-for-all-users-why-you-should-care-about-color-blindness-beabd61943eb Colorblindness & Accessibility]
-* [https://www.nngroup.com/articles/ux-research-goals-to-scenarios/ Planning user research & successful scenario writing], from SusanF of SimplySecure community & Nielson-Norman
-* [https://www.goodreads.com/review/list/59908891-ixda-portland?shelf= IxDA Portland's Goodreads] 
-** Recommended books on various UX topics
-** Curated by Nina & other PDX UX peeps
-** Integrated with Amazon; pls learn about the books on Goodreads or Amazon, but make any purchases from a local used bookstore or from [http://powells.com/ Powells]. :)
-* [[Survey Resources]]
-** Research proven survey questions, sample surveys, best practice guides, etc.
+* [https://digital.gov/2018/12/20/designing-for-translation/ Great article from USDS] on writing and designing for localization
 * '''Copywriting for UI and Screens'''
 ** [https://material.io/design/communication/writing.html# Material's quick/clear reference] guide on values and dos/donts
 ** Nice article about user centered [https://medium.com/@dfeldman/writing-notifications-that-dont-suck-60a90256efe5 notification patterns & copywriting] best practices.
 ** [https://www.plainlanguage.gov/guidelines/concise/ US Digital Service's Plain Language Styleguide] ...an intensely excellent resource, packed with examples!
+== Research (UxR) == 
+* [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
+* [[Digital tool resources for research]] (survey, scheduling, recruiting, collaboration, remote research, etc.)
+* [https://www.nngroup.com/articles/ux-research-goals-to-scenarios/ Planning user research & successful scenario writing], from SusanF of SimplySecure community & Nielson-Norman
+* [[Survey Resources]]
+** Research proven survey questions, sample surveys, best practice guides, etc.
+== General Interest ==
+* [https://www.goodreads.com/review/list/59908891-ixda-portland?shelf= IxDA Portland's Goodreads] 
+** Recommended books on various UX topics
+** Curated by Nina & other PDX UX peeps
+** Integrated with Amazon; pls learn about the books on Goodreads or Amazon, but make any purchases from a local used bookstore or from [http://powells.com/ Powells]. :)
 * '''Methodologies + Values'''
 ** [https://medium.com/digital-experience-design/how-to-apply-a-design-thinking-hcd-ux-or-any-creative-process-from-scratch-b8786efbf812 On HCD methodologies] to make user-centric digital products (what SecureDrop is maturing into).
 ** [https://library.gv.com/tagged/user-research GV UX Articles Library] on Medium. No, I don't favor the big-evil-G, they just hire an assload of deeply experienced and prolific UX folks. 😃 
-** [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
 ** [https://simplysecure.org/blog/ SimplySecure Blog] Great articles about keeping the user at the center of open-source projects, and about design particulars in infosec. 
 ** [http://internetfreedom.secondmuse.com/needfinding/ Needsfining Framework] from SecondMuse (IFF producers)
 
