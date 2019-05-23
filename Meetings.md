@@ -10,12 +10,10 @@ If you're new please add an introduction to the team as an agenda item. If there
 [**23 May 2019**](../wiki/UX-meeting-20190523)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
-- **Design Review:** 
-   - Nope! Guest visit from Training... David to present insights from recent field work.
 - **Discuss:** 
-   - When to 1.0 SecureDrop?
-   - Next step decisions for Source UI in `0.14` and beyond 
-     - Footer & .onion _TL;DR Safety 411_ page goodness?
+   - Guest visit from Training... David to present insights from recent field work!
+- **Design Review:** 
+   - 3-Stage iterative rollout of Reply and Network failures for Beta.
 - **Been Readin' + Shoutouts:** 
    - tbd
 
@@ -24,7 +22,9 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 _29 May is a release day, so Sprint Planning to happen instead_
 
 **06 June Meeting** (60min) Agenda:
-- None yet!
+- When to 1.0 SecureDrop?
+   - Next step decisions for Source UI in `0.14` and beyond 
+     - Footer & .onion _TL;DR Safety 411_ page goodness?
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
