@@ -48,7 +48,8 @@ Best practice guides for user-centric decisions and activities for design/resear
 
 == SecureDrop UX Resources==
 * [https://trac.torproject.org/projects/tor/wiki/org/teams/UxTeam TorProject's UX team page]
-** [https://people.torproject.org/~irl/icons/ TorProject icons!!!] New icons we may need to incorporate into SD ux or documentation, should all live here.
+** [https://people.torproject.org/~irl/icons/ TorProject icons] New icons we may need to incorporate into SD ux or documentation, hopefully live here. 
+*** Many of the icons on this page, and everywhere else I've been able to find in +1hr of websurfing, are out of date. They are typically tweaked for sharpness and clarity in display, when moved into production—or, as is the case with Antonella's "New Onion," they're outright absent from here.
 * [https://github.com/freedomofpress/securedrop-ux/wiki/New-Study-Template-Page New Study] template page
 ** Includes outgoing links to current/past study research plans, discussion guides, and other artifacts
 * [https://drive.google.com/open?id=1BEyN9rR-0U4MAIM36A6lAgAeXH7l2rqv Screenshots] from the current ''(Sep 2018)'' Journalist and Source UIs
