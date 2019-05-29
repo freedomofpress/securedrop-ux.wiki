@@ -7,29 +7,33 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**23 May 2019**](../wiki/UX-meeting-20190523)
+No meeting 30 May _— sprint planning good times, instead —_
+
+[**06 Jun 2019**](../wiki/UX-meeting-20190606)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss:** 
-   - Guest visit from Training... David to present insights from recent field work!
+   - When to 1.0 SecureDrop?
+   - Next step decisions for Source UI in `0.14` and beyond 
+     - Footer & .onion _TL;DR Safety 411_ page goodness?
 - **Design Review:** 
-   - 3-Stage iterative rollout of Reply and Network failures for Beta.
+   - nope
 - **Been Readin' + Shoutouts:** 
    - tbd
 
 ### Future Meeting(s)
-**30 May Meeting** _— nope! —_
-_29 May is a release day, so Sprint Planning to happen instead_
+**13 June Meeting** (60min) Agenda:
+- tbd
 
-**06 June Meeting** (60min) Agenda:
-- When to 1.0 SecureDrop?
-   - Next step decisions for Source UI in `0.14` and beyond 
-     - Footer & .onion _TL;DR Safety 411_ page goodness?
+**20 June Meeting** (60min) Agenda:
+- tbd
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- [**23 May 2019**](../wiki/UX-meeting-20190523)
+  - David presents user observations from the training field
 - [**16 May 2019**](../wiki/UX-meeting-20190516)
   - **Flag For Reply** in the Workstation Client
     - How to shift paradigms in communicating about this thing to users?
