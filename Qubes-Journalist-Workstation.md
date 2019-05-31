@@ -9,22 +9,22 @@ Multi-device (6!) experience is confusing and time-involved. Dependence on, [Tai
 ## Solution 
 #### Unified client experience in [Qubes OS](https://www.qubes-os.org/getting-started/) that will require only one laptop—no separate Live USB drives.
 
-Through use of the Qubes OS and its Virtual Machine goodness, today's dependence on multiple hardware touchpoints and software context-shifts will be eliminated to offer a more natural correspondence experience for our non-technical end users. Should this project successfully deploy, the expectation is that today's Journalist web UI will continue to exist, through at least the end of 2019.
+Through use of the Qubes OS and its Virtual Machine goodness, today's dependence on multiple hardware touchpoints and software context-shifts will be eliminated to offer a more natural correspondence experience for our non-technical end users. Should this project successfully deploy, it is desired for today's Web UI for journalists to be phased-out ~2021.
 > <details>
 > <summary> Read More </summary>
 > Qubes OS overcomes today's hardware/software security requirements via multiple VMs on one laptop. Within a VM journalists will be able browse, read, and manage fully decrypted Source submissions in a client app that matches common mental models for messaging.<br><br>
 >
-> Documents will be a click away from being viewed in a [Qubes' Dispoable VM window](https://www.qubes-os.org/doc/dispvm/), and the "Open Document" interaction pattern will seamlessly decrypt docs—additionally relieving that cognitive burden from users. Today's web UI will continue to exist, through at least the end of 2019. Should users desire to keep maintaining a spreadsheet log, that can also be done through a different VM on the same laptop, and with cut-and-paste.
+> Documents will be a click away from being viewed in a [Qubes' Dispoable VM window](https://www.qubes-os.org/doc/dispvm/), and the "Open Document" interaction pattern will seamlessly decrypt docs—additionally relieving that cognitive burden from users. Today's web UI will continue to exist, through at least the end of 2020. Should users desire to keep maintaining a spreadsheet log, that can also be done through a different VM on the same laptop, and with cut-and-paste.
 > </details>
 
 ## Related project pages
 * [**SecureDrop Client (the app itself) Repo**](https://github.com/freedomofpress/securedrop-client)
-  * Being built in QT; currently in "GUI proof of concept" phase, though quickly moving into something more polished, per the below schedule.
+  * Being built in QT; incredibly rough, and slowly maturing from "proof of concept" for an Alpha phase security audit to a usable app for deployment in Q3-2019's beta pilot.
 * [**Qubes Workstation Repo**](https://github.com/freedomofpress/securedrop-workstation)
-  * Qubes-based SecureDrop Journalist Workstation environment for submission handling.
+  * Qubes-based SecureDrop Journalist Workstation environment for the above QT app to run on.
   * This is the code for the integration of the client with Qubes OS, including with the other required VMs.
 * [**UxR Call for Participation!**](https://securedrop.org/ux-research-cfp/)
-  * Securedrop.org webpage with seeder-survey to introduce the Workstation project and solicit journalist volunteer research participants.
+  * Securedrop.org webpage with seeder-survey to introduce the Workstation project and solicit volunteer research participants from the journalism community, who are not existing SecureDrop users.
   * Sharing through professional orgs supporting Investigative Journalists, and our friends at OpenNews.
 ***
 
@@ -35,8 +35,8 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * October 2018: Design & RITE testing sprints begin
 * November 2018: Alpha released & submitted for a security audit
 * Targeting...
-  * Jul 2019: Pilot testing to begin with select customers
-  * Q1-2020: GA Release
+  * Oct 2019: Pilot testing to begin with select customers
+  * Q2-2020: GA Release
 
 ## Production Outputs + Feature Prototypes 
 * [Icons & Artwork as SVGs](https://github.com/freedomofpress/securedrop-ux/issues/17)
