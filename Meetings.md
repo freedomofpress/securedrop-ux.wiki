@@ -15,7 +15,8 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 - **Discuss:** 
    - When to 1.0 SecureDrop?
    - Next step decisions for Source UI in `0.14` and beyond 
-     - Footer & .onion _TL;DR Safety 411_ page goodness?
+     - [SD #4500-3](https://github.com/freedomofpress/securedrop/issues/4500) have been created for color things (CSS and images)—what should be next?
+     - Footer & .onion _TL;DR Safety 411_ page goodness
 - **Design Review:** 
    - nope
 - **Been Readin' + Shoutouts:** 
