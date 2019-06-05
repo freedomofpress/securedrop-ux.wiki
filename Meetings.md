@@ -18,7 +18,10 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 - **Design Review:** 
    - nope
 - **Been Readin' + Shoutouts:** 
-   - tbd
+   - Cross-posted [this from our #training channel](https://know.bishopfox.com/blog/2018/02/hello-world-introducing-the-bishop-fox-cybersecurity-style-guide), to the SimplySecure Slack. Lotsa great discussion!
+     - Make this into a wall poster for newsroom SecureDrop rooms? "I’d almost want to see it in a table format instead like, term, definition, usage"
+     - "The emphasis it seems is on language which has been overlooked for quite some time but is actually a barrier to accessing information"
+     - Lotsa "why PDF?!" discussion, which one poster astutely pointed-out is beneficial to Global South users where connectivity is limited.
 
 ### Future Meeting(s)
 **13 June Meeting** (60min) Agenda:
