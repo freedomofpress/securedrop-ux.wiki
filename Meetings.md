@@ -7,16 +7,14 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-No meeting 30 May _— sprint planning good times, instead —_
-
 [**06 Jun 2019**](../wiki/UX-meeting-20190606)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss:** 
-   - When to 1.0 SecureDrop?
+   - Introduce to get thinking about: When to 1.0 SecureDrop?
+   - [Footer + .onion TL;DR](https://github.com/freedomofpress/securedrop-ux/issues/62) Safety 411_ page goodness
    - Next step decisions for Source UI in `0.14` and beyond 
      - [SD #4500-3](https://github.com/freedomofpress/securedrop/issues/4500) have been created for color things (CSS and images)—what should be next?
-     - Footer & .onion _TL;DR Safety 411_ page goodness
 - **Design Review:** 
    - nope
 - **Been Readin' + Shoutouts:** 
