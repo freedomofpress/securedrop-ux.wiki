@@ -14,7 +14,8 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
    - (5min) Introduce "LearningDesign" as a projects category
      - Print or digital materials created to help guide users in a more consumable, enjoyable, and absorbable fashion than RTD
      - Simplified SD ecosystem map, terminology poster, both treeware examples of good first jabs.
-     - Great volunteer graphic design oppties
+     - Great volunteer graphic design opties
+       - Large community of do-gooder visual/graphic designers; need to get more organized w/ ticketed/labeled projects, before doing any outreach.
    - (10min) Introduce to get thinking about: When to 1.0 SecureDrop?
    - [Footer + .onion TL;DR](https://github.com/freedomofpress/securedrop-ux/issues/62) Safety 411_ page goodness
    - (15min) Next step decisions for Source UI in `0.14` and beyond 
