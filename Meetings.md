@@ -11,9 +11,13 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss:** 
-   - Introduce to get thinking about: When to 1.0 SecureDrop?
+   - (5min) Introduce "LearningDesign" as a projects category
+     - Print or digital materials created to help guide users in a more consumable, enjoyable, and absorbable fashion than RTD
+     - Simplified SD ecosystem map, terminology poster, both treeware examples of good first jabs.
+     - Great volunteer graphic design oppties
+   - (10min) Introduce to get thinking about: When to 1.0 SecureDrop?
    - [Footer + .onion TL;DR](https://github.com/freedomofpress/securedrop-ux/issues/62) Safety 411_ page goodness
-   - Next step decisions for Source UI in `0.14` and beyond 
+   - (15min) Next step decisions for Source UI in `0.14` and beyond 
      - [SD #4500-3](https://github.com/freedomofpress/securedrop/issues/4500) have been created for color things (CSS and images)—what should be next?
 - **Design Review:** 
    - nope
