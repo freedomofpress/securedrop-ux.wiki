@@ -12,7 +12,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss:** 
    - (5min) Introduce "LearningDesign" as a projects category
-     - Print or digital materials created to help guide users in a more consumable, enjoyable, and absorbable fashion than RTD
+     - Print or digital materials created to help guide users in their use of SecureDrop, and in a more easily consumable, enjoyable, and absorbable fashion than RTD
      - Simplified SD ecosystem map, terminology poster, both treeware examples of good first jabs.
      - Great volunteer graphic design opties
        - Large community of do-gooder visual/graphic designers; need to get more organized w/ ticketed/labeled projects, before doing any outreach.
