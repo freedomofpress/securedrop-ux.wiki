@@ -17,7 +17,7 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
      - Great volunteer graphic design opties
        - Large community of do-gooder visual/graphic designers; need to get more organized w/ ticketed/labeled projects, before doing any outreach.
    - (10min) Introduce to get thinking about: When to 1.0 SecureDrop?
-   - [Footer + .onion TL;DR](https://github.com/freedomofpress/securedrop-ux/issues/62) Safety 411_ page goodness
+   - (20min) [Footer + .onion TL;DR](https://github.com/freedomofpress/securedrop-ux/issues/62) Safety 411_ page goodness
    - (15min) Next step decisions for Source UI in `0.14` and beyond 
      - [SD #4500-3](https://github.com/freedomofpress/securedrop/issues/4500) have been created for color things (CSS and images)—what should be next?
 - **Design Review:** 
