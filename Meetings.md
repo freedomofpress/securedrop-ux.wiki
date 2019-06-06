@@ -11,9 +11,10 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss + Review:** 
-   - [Footer + Learn More](https://github.com/freedomofpress/securedrop-ux/issues/62) Safety 411_ page goodness
    - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
-     - [What should be next?](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
+     - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
+   - [Footer + Learn More](https://github.com/freedomofpress/securedrop-ux/issues/62) 
+     - Progress from last week's team review action items?
 - **Been Readin' + Shoutouts:** 
    - TBD
 
