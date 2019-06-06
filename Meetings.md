@@ -7,32 +7,21 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**06 Jun 2019**](../wiki/UX-meeting-20190606)
+[**13 Jun 2019**](../wiki/UX-meeting-20190606)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
-- **Discuss:** 
-   - (5min) Introduce "LearningDesign" as a projects category
-     - Print or digital materials created to help guide users in their use of SecureDrop, and in a more easily consumable, enjoyable, and absorbable fashion than RTD
-     - Simplified SD ecosystem map, terminology poster, both treeware examples of good first jabs.
-     - Great volunteer graphic design opties
-       - Large community of do-gooder visual/graphic designers; need to get more organized w/ ticketed/labeled projects, before doing any outreach.
-   - (10min) Introduce to get thinking about: When to 1.0 SecureDrop?
-   - (20min) [Footer + .onion TL;DR](https://github.com/freedomofpress/securedrop-ux/issues/62) Safety 411_ page goodness
-   - (15min) Next step decisions for Source UI in `0.14` and beyond 
-     - [SD #4500-3](https://github.com/freedomofpress/securedrop/issues/4500) have been created for color things (CSS and images)—[what should be next?](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
-- **Design Review:** 
-   - nope
+- **Discuss + Review:** 
+   - [Footer + Learn More](https://github.com/freedomofpress/securedrop-ux/issues/62) Safety 411_ page goodness
+   - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
+     - [What should be next?](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
 - **Been Readin' + Shoutouts:** 
-   - Cross-posted [this from our #training channel](https://know.bishopfox.com/blog/2018/02/hello-world-introducing-the-bishop-fox-cybersecurity-style-guide), to the SimplySecure Slack. Lotsa great discussion!
-     - Make this into a wall poster for newsroom SecureDrop rooms? "I’d almost want to see it in a table format instead like, term, definition, usage"
-     - "The emphasis it seems is on language which has been overlooked for quite some time but is actually a barrier to accessing information"
-     - Lotsa "why PDF?!" discussion, which one poster astutely pointed-out is beneficial to Global South users where connectivity is limited.
+   - TBD
 
 ### Future Meeting(s)
-**13 June Meeting** (60min) Agenda:
+**20 June Meeting** (60min) Agenda:
 - tbd
 
-**20 June Meeting** (60min) Agenda:
+**27 June Meeting** (60min) Agenda:
 - tbd
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
