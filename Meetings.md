@@ -39,6 +39,12 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 
 ---
 ### Past Meetings
+- [**06 Jun 2019**](../wiki/UX-meeting-20190606)
+  - Source UI footer + Learn More page discussion w/ next-steps
+  - Discussions: 
+    - Need for `informationdesign` label in main SD repo
+    - When to present SD as 1.x version numbering
+- _—No meeting 31 May, sprint planning good times!—_
 - [**23 May 2019**](../wiki/UX-meeting-20190523)
   - David presents user observations from the training field
 - [**16 May 2019**](../wiki/UX-meeting-20190516)
