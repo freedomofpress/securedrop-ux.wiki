@@ -1,5 +1,5 @@
 ## Attendance + Agenda
-Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
+Attending: @ninavizz, @eloquence, @redshiftzero, @creviera, @huertanix, John, Olivia
 - **Discuss:** 
    - (5min) Introduce "LearningDesign" as a projects category
      - Print or digital materials created to help guide users in their use of SecureDrop, and in a more easily consumable, enjoyable, and absorbable fashion than RTD
