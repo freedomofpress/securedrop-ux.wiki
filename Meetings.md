@@ -40,11 +40,12 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 ---
 ### Past Meetings
 - [**06 Jun 2019**](../wiki/UX-meeting-20190606)
-  - Source UI footer + Learn More page discussion w/ next-steps
+  - **Source UI footer + Learn More** page discussion w/ next-steps
   - Discussions: 
     - Creation of `informationdesign` label in main SD repo + outreach/engagement of volunteer design peeps
     - When to present SD as 1.x version numbering
-- _—No meeting 31 May, sprint planning good times!—_
+    - Creation of #4500-3 Issues in SD repo; what their PRs will mean for the product, and likelihood of them making it that far.
+- _- No meeting 31 May, sprint planning good times! -_
 - [**23 May 2019**](../wiki/UX-meeting-20190523)
   - David presents user observations from the training field
 - [**16 May 2019**](../wiki/UX-meeting-20190516)
