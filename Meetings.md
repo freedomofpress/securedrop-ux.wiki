@@ -42,7 +42,7 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 - [**06 Jun 2019**](../wiki/UX-meeting-20190606)
   - Source UI footer + Learn More page discussion w/ next-steps
   - Discussions: 
-    - Need for `informationdesign` label in main SD repo
+    - Creation of `informationdesign` label in main SD repo + outreach/engagement of volunteer design peeps
     - When to present SD as 1.x version numbering
 - _—No meeting 31 May, sprint planning good times!—_
 - [**23 May 2019**](../wiki/UX-meeting-20190523)
