@@ -19,7 +19,7 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
    - (10min) Introduce to get thinking about: When to 1.0 SecureDrop?
    - (20min) [Footer + .onion TL;DR](https://github.com/freedomofpress/securedrop-ux/issues/62) Safety 411_ page goodness
    - (15min) Next step decisions for Source UI in `0.14` and beyond 
-     - [SD #4500-3](https://github.com/freedomofpress/securedrop/issues/4500) have been created for color things (CSS and images)—what should be next?
+     - [SD #4500-3](https://github.com/freedomofpress/securedrop/issues/4500) have been created for color things (CSS and images)—[what should be next?](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
 - **Design Review:** 
    - nope
 - **Been Readin' + Shoutouts:** 
