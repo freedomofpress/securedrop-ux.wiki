@@ -1,8 +1,30 @@
 Attending: David, Nina, Erik, and lots more—I just can't remember! 🗡 
-
+# David Presents: observations from the field!
+## TL;DR Highlights
+- **Updates happen too infrequently**
+  - "many cycles lost in training, to just updating hardware"
+  - "Could we surface an update calendar or the need to update more often, in docs?"
+  - Could we create a maintenence calendar in GCal for Admins to follow?
+  - Could we create something for Firefox to help with this?
+  - ^ If calendar created, including backup reminders wd be good, too!
+- **Password Management**
+  - Wd be good to use one w/ Admin access to user accts to help curmudgeon/flake users
+  - Keypass-X has usability flaws
+  - Reccommending one or two shd be done for Qubes
+- "Dirty" transfer drives a prob, despite solid guidance in training
+  - Team speculation that Qubes' simplification of allthings likely to solve for?
+- **"Tips" circulation and ongoing learning**
+  - How to do?
+  - Training newsletter?
+- **Quickstart Guide**
+  - Many newsrooms have either requested or taken it upon themselves to create a 1-pager 20-step guide
+  - Wd be nice to solicit these getting shared via Redmine or direct email, to kickoff FPF project to consolidate and distribute one, ourselves; nicely designed, security flaws omitted. Shiney. Easy. Could include tips, too.
+- Nautilus file manager in Gnome
+  - Cornucopia of usability probs
+- Discussion of sucky laptops
+  - Desktop shortcuts, frequent workaround
+  - Keyboard shortcuts observed in users working with common software clients, but not moreso than in any other environment
 ## Sloppy, un-formatted notes packed with awesome
-
-### David pesentation:
 - Trainers generally observe, but also write notes
 - Not mentioning clients, specifically... but will speak to org sizes & platforms
 - Common themes:
