@@ -9,7 +9,7 @@ Attending: David, Nina, Erik, and lots more—I just can't remember! 🗡
   - ^ If calendar created, including backup reminders wd be good, too!
 - **Password Management**
   - Wd be good to use one w/ Admin access to user accts to help curmudgeon/flake users
-  - Keypass-X has usability flaws
+  - KeePassX has usability flaws
   - Reccommending one or two shd be done for Qubes
 - "Dirty" transfer drives a prob, despite solid guidance in training
   - Team speculation that Qubes' simplification of allthings likely to solve for?
@@ -60,7 +60,7 @@ Attending: David, Nina, Erik, and lots more—I just can't remember! 🗡
   - Frequency of use does help memory retention.
   - Increased exposure of Linux probable to smooth those bumps?
 - Bulk of learnings shared on FPF private messaging
-- **Usability Issues w/ Keypass-X (password manager built into Tails).**
+- **Usability Issues w/ KeePassX (password manager built into Tails).**
   - Copy and Generate buttons too closely co-located. 
   - David: Which password manager will ship with Qubes?
   - Jen: May make more sense for users to save logins on mobile device or own laptop.
