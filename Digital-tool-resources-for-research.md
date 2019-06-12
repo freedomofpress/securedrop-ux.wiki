@@ -83,6 +83,9 @@
   - Suspecting it's mostly English or all North American; Twitter account has only existed since May 2018, so likely a Seed stage startup? Nifty looking product, though.
 
 ## Survey Tools
+- **[TellForm](https://www.tellform.com/)**
+  - Pros: Self hosted alternative to TypeForm
+  - Cons: Self hosted = FPF mainters needed
 - **Airtable**
   - Pros: Infinitely flexible with how you can sort survey inputs
   - Cons: Not designed as a survey tool, but can do neat things w/ data. Wd be create for use as a user research screener, as an example, but because it's not secure and is cloud-based—grr... (unless we cd design a hack w/ diceware names?)
