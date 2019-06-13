@@ -11,6 +11,10 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss + Review:** 
+   - Learning about newsrooms: 
+      - **DO NOT SHARE THESE LINKS!!!**
+      - Intro: https://securedrop.org/securedrop-user-survey-2019-intro/
+      - Survey itself: https://securedrop.org/securedrop-user-survey-2019/ (red banner is a bug, being worked on)
    - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
      - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
    - [Footer + Learn More](https://github.com/freedomofpress/securedrop-ux/issues/62) 
