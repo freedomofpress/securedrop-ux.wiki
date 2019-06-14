@@ -32,9 +32,11 @@ Best practice guides for user-centric decisions and activities for design/resear
 ** Nice article about user centered [https://medium.com/@dfeldman/writing-notifications-that-dont-suck-60a90256efe5 notification patterns & copywriting] best practices.
 ** [https://www.plainlanguage.gov/guidelines/concise/ US Digital Service's Plain Language Styleguide] ...an intensely excellent resource, packed with examples!
 === Research (UxR) === 
-* [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
+* [https://www.oreilly.com/ideas/how-to-recruit-for-user-research How To Recruit For User Research]
+** Excellent, easily consumable article by O'Reilly with lots of linked-out examples
 * [[Digital tool resources for research]] (survey, scheduling, recruiting, collaboration, remote research, etc.)
 * [https://www.nngroup.com/articles/ux-research-goals-to-scenarios/ Planning user research & successful scenario writing], from SusanF of SimplySecure community & Nielson-Norman
+* [https://uxmag.com/articles/the-rite-way-to-prototype All About RITE Testing]
 * [[Survey Resources]]
 ** Research proven survey questions, sample surveys, best practice guides, etc.
 === General Interest ===
