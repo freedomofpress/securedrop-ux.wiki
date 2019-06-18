@@ -30,7 +30,7 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 
 ---
 ### Past Meetings
-- [**13 Jun 2019**]
+- **13 Jun 2019**
   - Discussed forthcoming [newsroom survey](https://github.com/freedomofpress/securedrop-ux/issues/58#issuecomment-501814728) (notes at link)
   - Discussed Tor alerts in Source UI
 - [**06 Jun 2019**](../wiki/UX-meeting-20190606)
