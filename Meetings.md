@@ -13,6 +13,7 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 - **Discuss + Review:** 
    - General use of iconography in Source UI, and [SD#4535](https://github.com/freedomofpress/securedrop/issues/4535)
      - Rec to standardize to Material UI icons vs Font Awesome
+     - Button icons. Peeps have feels, perhaps to discuss in the broader context of button recommendations for the recommended design update (that has not been fully reviewed by the team, on an aside).
    - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
      - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
    - [Export flow (v3)](https://invis.io/58SJAT0HXTP) for Workstation
