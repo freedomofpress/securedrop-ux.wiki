@@ -13,6 +13,8 @@ Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @hu
 - **Discuss + Review:** 
    - General use of iconography in Source UI, and [SD#4535](https://github.com/freedomofpress/securedrop/issues/4535)
      - Rec to standardize to Material UI icons vs Font Awesome
+       - Nina + Harris discussed, Harris is on board
+       - FA = developer led project, Material = designer led project. Design and development are both crafts; designers don't write or manage code libraries, because the deep domain craft competence required to lead such a project isn't there in a practicioner of a different craft. Devs creating/writing icon libraries create same risks/consequences wrt craft/domain mismatch. 
      - Button icons. Peeps have feels, perhaps to discuss in the broader context of button recommendations for the recommended design update (that has not been fully reviewed by the team, on an aside).
    - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
      - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
