@@ -12,7 +12,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss + Review:** 
    - General use of iconography in Source UI, and [SD#4535](https://github.com/freedomofpress/securedrop/issues/4535)
-     - Also: standardizing to Material UI icons vs Font Awesome
+     - Rec to standardize to Material UI icons vs Font Awesome
    - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
      - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
    - [Export flow (v3)](https://invis.io/58SJAT0HXTP) for Workstation
