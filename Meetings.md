@@ -7,29 +7,32 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**13 Jun 2019**](../wiki/UX-meeting-20190613)
+[**20 Jun 2019**](../wiki/UX-meeting-20190613)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss + Review:** 
-   - SecureDrop survey
+   - General use of iconography in Source UI, and [SD#4535](https://github.com/freedomofpress/securedrop/issues/4535)
+     - Also: standardizing to Material UI icons vs Font Awesome
    - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
      - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
-   - [Footer + Learn More](https://github.com/freedomofpress/securedrop-ux/issues/62) 
-     - Progress from last week's team review action items?
+   - [Export flow (v3)](https://invis.io/58SJAT0HXTP) for Workstation
 - **Been Readin' + Shoutouts:** 
    - TBD
 
 ### Future Meeting(s)
-**20 June Meeting** (60min) Agenda:
-- tbd
-
 **27 June Meeting** (60min) Agenda:
 - tbd
+
+**04 July, No Meeting** 
+- Everyone go love on your pets, today! Fireworks = Pet PTSD. :(
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- [**13 Jun 2019**]
+  - Discussed forthcoming [newsroom survey](https://github.com/freedomofpress/securedrop-ux/issues/58#issuecomment-501814728) (notes at link)
+  - Discussed Tor alerts in Source UI
 - [**06 Jun 2019**](../wiki/UX-meeting-20190606)
   - **Source UI footer + Learn More** page discussion w/ next-steps
   - Discussions: 
