@@ -11,20 +11,16 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss + Review:** 
-   - General use of iconography in Source UI, and [SD#4535](https://github.com/freedomofpress/securedrop/issues/4535)
-     - Rec to standardize to Material UI icons vs Font Awesome
-       - Nina + Harris discussed, Harris is on board
-       - FA = developer led project, Material = designer led project. Design and development are both crafts; designers don't write or manage code libraries, because the deep domain craft competence required to lead such a project isn't there in a practicioner of a different craft. Devs creating/writing icon libraries create same risks/consequences wrt craft/domain mismatch. 
-     - Button icons. Peeps have feels, perhaps to discuss in the broader context of button recommendations for the recommended design update (that has not been fully reviewed by the team, on an aside).
-   - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
-     - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
+   - (10min) Quick Source UI check-in. Review [SD#4535](https://github.com/freedomofpress/securedrop/issues/4535)
    - [Export flow (v3)](https://invis.io/58SJAT0HXTP) for Workstation
 - **Been Readin' + Shoutouts:** 
-   - TBD
+   - [The Behavior Change Wheel](http://www.behaviourchangewheel.com/) - A guide to designing interventions
+   - [Discussing Design](https://www.oreilly.com/library/view/discussing-design/9781491902394/) - Getting ideas for how to structure design reviews to be more inclusive, productive (for all & for the product at large), and dare I say "fun." 
 
 ### Future Meeting(s)
 **27 June Meeting** (60min) Agenda:
-- tbd
+- Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
+  - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
 
 **04 July, No Meeting** 
 - Everyone go love on your pets, today! Fireworks = Pet PTSD. :(
