@@ -8,7 +8,8 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 #### 04 July 2019 —NO MEETING—
-FPF holiday, American Go Splodey day. Go be kind to the US-bound critters who'll be scared out of their wits, come sundown.
+FPF holiday, American Go Splodey day. 
+Go be kind to the US-bound critters who'll be scared out of their wits, come sundown.
 ![Pet luv](https://media.giphy.com/media/yn9OTbe6P9Tgs/giphy.gif)
 
 ### Future Meeting(s)
