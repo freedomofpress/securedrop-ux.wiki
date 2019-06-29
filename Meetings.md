@@ -7,28 +7,24 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**27 Jun 2019**](../wiki/UX-meeting-20190627)
-
-Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
-- **Discuss + Review:** 
-   - (10min) Quick Source UI check-in. Review [SD#4535](https://github.com/freedomofpress/securedrop/issues/4535)
-   - [Export flow (v3)](https://invis.io/58SJAT0HXTP) for Workstation
-- **Been Readin' + Shoutouts:** 
-   - [The Behavior Change Wheel](http://www.behaviourchangewheel.com/) - A guide to designing interventions
-   - [Discussing Design](https://www.oreilly.com/library/view/discussing-design/9781491902394/) - Getting ideas for how to structure design reviews to be more inclusive, productive (for all & for the product at large), and dare I say "fun." 
+#### 04 July 2019 —NO MEETING—
+FPF holiday, American Go Splodey day. Go be kind to the US-bound critters who'll be scared out of their wits, come sundown.
+![Pet luv](https://media.giphy.com/media/yn9OTbe6P9Tgs/giphy.gif)
 
 ### Future Meeting(s)
-**27 June Meeting** (60min) Agenda:
-- Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
-  - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
-
-**04 July, No Meeting** 
-- Everyone go love on your pets, today! Fireworks = Pet PTSD. :(
+**11 July 2019**
+- TBD
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- [**27 Jun 2019**](../wiki/UX-meeting-20190627)
+  - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
+    - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
+- **20 Jun 2019**
+   - (10min) Quick Source UI check-in to review [SD#4535](https://github.com/freedomofpress/securedrop/issues/4535)
+   - [Export flow (v3)](https://github.com/freedomofpress/securedrop-ux/issues/57#issuecomment-504575742) for Workstation (notes at link)
 - **13 Jun 2019**
   - Discussed forthcoming [newsroom survey](https://github.com/freedomofpress/securedrop-ux/issues/58#issuecomment-501814728) (notes at link)
   - Discussed Tor alerts in Source UI
