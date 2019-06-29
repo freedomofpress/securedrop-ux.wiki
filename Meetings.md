@@ -7,7 +7,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-[**20 Jun 2019**](../wiki/UX-meeting-20190613)
+[**27 Jun 2019**](../wiki/UX-meeting-20190627)
 
 Attending: @ninavizz, @eloquence, @harrislapiroff, @redshiftzero, @creviera, @huertanix and you? 
 - **Discuss + Review:** 
