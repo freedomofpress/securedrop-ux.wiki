@@ -88,32 +88,32 @@
 ## Action Items By Individual
 *   **Nina**
     *   Create actionable Issues in SD Repo
-        *   Buttons on Get Codename Page
-        *   Multi-file upload
+        - [ ] Buttons on Get Codename Page
+        - [ ] Multi-file upload
             *   Target launch: post-1.0
             *   Get Jen to link-to past PR
             *   Capture convo had to date
-        *   Reply block improvements w/ move codename widget to top of Submit page
+        - [ ] Reply block improvements w/ move codename widget to top of Submit page
             *   Interdependent things, need to be in same issue
-        *   Clean-up Languages dropdown
+        - [ ] Clean-up Languages dropdown
     *   Create Issues in SD-UX Repo
-        *   Styleguide to launch on SD Wiki with 1.0
+        - [ ] Styleguide to launch on SD Wiki with 1.0
             *   Styleguide for SD App, only; not brand use guidelines
             *   Document colors, text styles, icons, logos, buttons, key interaction patterns
-        *   Active state for Submit
+        - [ ] Active state for Submit
             *   UX/dev collab needed to figure-out what can be done given Javascript limitations
             *   Solution needs to be drafted, after best-approach devised
-        *   Source User Testing
+        - [ ] Source User Testing
             *   WOO!!!
             *   To be done with usertesting.com or userfeel.com
             *   Possible intercept testing, too
             *   Effort needs to be low-cost/high-value
 *   **Erik**
-    *   Tag #4500-3 with “Help Wanted”
-    *   Tag immediately-actionable issues Nina agreed to create in SD Repo  w/ “Help Wanted”
-    *   UxR budget chat w/ T-Dawg
+    - [ ]  Tag #4500-3 with “Help Wanted”
+    - [ ]  Tag immediately-actionable issues Nina agreed to create in SD Repo  w/ “Help Wanted”
+    - [ ]  UxR budget chat w/ Trevor/Conor
 *   **Kushal**
-    *   Check w/ CSS luvin’ friend on interest in doing #4500-3
+    - [ ]  Check w/ CSS luvin’ friend on interest in doing #4500-3
 *   **David**
-    *   Engage w/ peeps in other newsrooms to continue soliciting feedback on updated footer text and SD Risks TL;DR page.
+    - [ ]  Engage w/ peeps in other newsrooms to continue soliciting feedback on updated footer text and SD Risks TL;DR page.
 
