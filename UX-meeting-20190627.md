@@ -9,8 +9,8 @@
   - What should be next? Review Nina's proposed priorities?
     
 ### Been Readin' + Shoutouts:
-- The Behavior Change Wheel - A guide to designing interventions
-- Discussing Design - Getting ideas for how to structure design reviews to be more inclusive, productive (for all & for the product at large), and dare I say "fun."
+- [The Behavior Change Wheel](http://www.behaviourchangewheel.com/) - A guide to designing interventions
+- [Discussing Design](https://www.oreilly.com/library/view/discussing-design/9781491902394/) - Getting ideas for how to structure design reviews to be more inclusive, productive (for all & for the product at large), and dare I say "fun."
 ---
 
 - **Nina:**
