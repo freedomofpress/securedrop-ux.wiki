@@ -1,4 +1,4 @@
-## Meetings
+## Meeting Notes
 <details><summary><strong>May 1st:</strong> Nina, Jen, Erik, Allie(ish—1st half)</summary>
 <ul><li>Recap of first round of SecureDrop user Research</li>
   <ul><li>All remote research—how that worked, how we did post-session synthesis, etc.</li>
@@ -19,6 +19,7 @@
 </details>
 
 ## Sources
+- Q32019 [study happening!](https://github.com/freedomofpress/securedrop-ux/issues/66)!
 - Discussion from Footer Things and new Source UI comps, have suggested inexpensive learning about Sources could be of benefit.
 - Slack disc w/ Jen/Nina got Jen on board with $25 gift cards as honoraria
 
