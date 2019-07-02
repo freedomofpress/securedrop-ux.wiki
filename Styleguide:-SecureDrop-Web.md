@@ -3,6 +3,6 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
 ---
 
 ## Typography
-That unusual font SecureDrop is spelled-out in? It's [Franchise Bold](https://www.whatfontis.com/Franchise-Bold.font?text=SECUREDROP)!
+That unusual font in the SecureDrop lockup? It's [Franchise Bold](https://www.whatfontis.com/Franchise-Bold.font?text=SECUREDROP)!
 ![Franchise Font Family](https://github.com/freedomofpress/securedrop-ux/blob/master/FranchiseFont.png)
 
