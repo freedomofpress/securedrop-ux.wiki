@@ -19,12 +19,11 @@
 </details>
 
 ## Sources
-- Q32019 [study happening!](https://github.com/freedomofpress/securedrop-ux/issues/66)!
+- **Q3-2019** [study happening!](https://github.com/freedomofpress/securedrop-ux/issues/66)!
 - Discussion from Footer Things and new Source UI comps, have suggested inexpensive learning about Sources could be of benefit.
 - Slack disc w/ Jen/Nina got Jen on board with $25 gift cards as honoraria
 
 ## Newsrooms
-- Training: Need to get David, Harlo, Olivia, in convo to discuss recent training things.
-- Workstation stuff pre-beta; in discussion/planning
-- Journalists: Survey wd be nice to collect structured data.
+- Workstation: pre-Beta research in progress
+- Journalists: Q2-2019 Survey deployed. Yet to synthesize data.
 - Admins: We need to do. 
