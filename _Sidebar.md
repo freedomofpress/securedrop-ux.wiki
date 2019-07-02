@@ -6,7 +6,7 @@
 ### Design
 - [Active Design Tasks](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3AUxD)
 - [Qubes Workstation](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation)
-- [DRAFT Styleguide for Source UI](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web)
+- [Styleguide DRAFT for Source UI](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web)
   - _Set to move over to main SD repo when 1.0 is deployed ~09/2019_
 
 ### Research
