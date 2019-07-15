@@ -31,7 +31,8 @@ Best practice guides for user-centric decisions and activities for design/resear
 ** [https://material.io/design/communication/writing.html# Material's quick/clear reference] guide on values and dos/donts
 ** Nice article about user centered [https://medium.com/@dfeldman/writing-notifications-that-dont-suck-60a90256efe5 notification patterns & copywriting] best practices.
 ** [https://www.plainlanguage.gov/guidelines/concise/ US Digital Service's Plain Language Styleguide] ...an intensely excellent resource, packed with examples!
-=== Research (UxR) === 
+=== User Research (UxR) === 
+Applied research to learn about users, and ethnographic or product discovery research to inform what to make and how to make stuff work well for humans.
 * [https://www.oreilly.com/ideas/how-to-recruit-for-user-research How To Recruit For User Research]
 ** Excellent, easily consumable article by O'Reilly with lots of linked-out examples
 * [[Digital tool resources for research]] (survey, scheduling, recruiting, collaboration, remote research, etc.)
