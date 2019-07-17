@@ -17,6 +17,7 @@ Leaving the below here from a few weeks ago, in honor of _Stranger Things S03E08
 
 #### Agenda:
 - **Source Research** update/checkin (10min)
+  - Get your kicks, [on Issue #66!](https://github.com/freedomofpress/securedrop-ux/issues/66)
 - Workstation Happiness!
   - **Skeleton/Loading** user expectations mgmnt [_UX Issue #70_](https://github.com/freedomofpress/securedrop-ux/issues/70)
     - Tor is slow. This we know. How to make client/server things glide across the danceroom floor with the best flow?
