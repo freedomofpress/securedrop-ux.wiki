@@ -1,7 +1,7 @@
 # UX Meetings
 Come and join our weekly conversation and/or crit, on all things user experience for SecureDrop!
 
-**Thursdays 17:00 UTC**, at https://meet.jit.si/QuickWizardsDanceHigh
+**Thursdays 17:00 UTC**, at https://meet.google.com/ekb-kkhf-mrk
 
 If you're new please add an introduction to the team as an agenda item. If there's anything specific you'd like to discuss, please go ahead and add that to the agenda, too. 
 
