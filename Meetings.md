@@ -13,7 +13,7 @@ Leaving the below here from a few weeks ago, in honor of _Stranger Things S03E08
 
 ![Pet luv](https://media.giphy.com/media/yn9OTbe6P9Tgs/giphy.gif)
 
-**Attending:** @ninavizz, @creviera, @redshiftzero, @eloquence, @emkll, and you?
+**Attending:** @ninavizz, @creviera, @redshiftzero, @eloquence, @emkll, @kushaldas, and you?
 
 #### Agenda:
 - **Source Research** update/checkin (10min)
