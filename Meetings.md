@@ -7,28 +7,16 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 17 July 2019 —
-Leaving the below here from a few weeks ago, in honor of _Stranger Things S03E08_ 
-(which everyone needs to see, if not yet seen, cried, or danced on one's sofa to)...
+#### 24 July 2019
 
-![Pet luv](https://media.giphy.com/media/yn9OTbe6P9Tgs/giphy.gif)
-
-**Attending:** @ninavizz, @creviera, @redshiftzero, @eloquence, @emkll, @kushaldas, and you?
+**Attending:** @ninavizz, @creviera, @redshiftzero, @harris, @eloquence, and you?
 
 #### Agenda:
-- **Source Research** update/checkin (10min)
-  - Get your kicks, [on Issue #66!](https://github.com/freedomofpress/securedrop-ux/issues/66)
-- Workstation Happiness!
-  - <strike><b>Skeleton/Loading</b> user expectations mgmnt</strike> 
-    - Tor is slow. This we know. How to make client/server things glide across the danceroom floor with the best flow?
-  - **Export/Print** [_Workstation Epic #290_](https://github.com/freedomofpress/securedrop-workstation/issues/290)
-    - [To review today](https://invis.io/TNT1Q7XGH89#/374579785_Flowzzzz)
-    - For those unfamiliar with these things, there's a lot of Qubes-y non-intuitive background required to kinda understand... recommend peruzing thru the above to get requisite background. UX tickets, linked-to within.
-
-### Future Meeting(s)
 **24 July 2019**
 - Checkin on [SD-1.0 UX Things](https://github.com/freedomofpress/securedrop-ux/issues/73)
   - Tentative UX Freeze for release, 15 Aug; Code freeze, 20 Aug; Release Date, 04 Sept
+### Future Meeting(s)
+—tbd—
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
