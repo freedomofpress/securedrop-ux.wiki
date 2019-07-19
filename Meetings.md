@@ -34,6 +34,9 @@ Leaving the below here from a few weeks ago, in honor of _Stranger Things S03E08
 
 ---
 ### Past Meetings
+- [**17 July 2019**](../wiki/UX-meeting-20190717)
+  - Source UI UxR
+  - Workstation Print/Export
 - [**27 Jun 2019**](../wiki/UX-meeting-20190627)
   - Next step priorities for Source UI beyond beyond [#4500](https://github.com/freedomofpress/securedrop/issues/4500)
     - What should be next? Review Nina's [proposed priorities](https://github.com/freedomofpress/securedrop-ux/issues/42#issuecomment-499555489)?
