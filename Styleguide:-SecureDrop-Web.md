@@ -24,10 +24,10 @@ Icon | Status | Name | 100% Dimensions | Used where?
 ![image](https://user-images.githubusercontent.com/8262612/61999962-61d30580-b081-11e9-84c5-05e2810ac785.png) | [Published](https://drive.google.com/open?id=1XbJvqIJXS07sApjHuLbImZFJHwpBZweU) | `lock-deep-4x.png` | **12x14** | Codename widget lock
 ![image](https://user-images.githubusercontent.com/8262612/61999931-c2ae0e00-b080-11e9-9e16-286c1b9abc54.png) | [Published](https://drive.google.com/open?id=1VdG_eYczlNzucLoGWKVKdEDBvL5Rf9s0) | `refresh-source-sdblu4x.png` | **54x39** | Codename widget, refresh button static
 ![image](https://user-images.githubusercontent.com/8262612/61999937-e83b1780-b080-11e9-982c-3e4c0fc9f8d1.png) | [Published](https://drive.google.com/open?id=1YGAvv2Cydn9RgJgE3pxP1nzEhM-jXhpB) | `refresh-source-grimblu4x.png` | **54x39** | Codename widget, refresh button hover
-![image](https://user-images.githubusercontent.com/8262612/62000059-934cd080-b083-11e9-99af-0a0796acd6fc.png) | Design done | — tbd — | — tbd — | Languages widget, globe
-![image](https://user-images.githubusercontent.com/8262612/62000088-fdfe0c00-b083-11e9-9a3d-d9b1d5e3c745.png) | Design done | — tbd — | — tbd — | Languages widget, arrow
-![image](https://user-images.githubusercontent.com/8262612/62000131-d9eefa80-b084-11e9-8c99-d7f5df57d65f.png) | [Vector Art (SVG)]( .. ) | n/a | n/a | Tor Onion button
-![image](https://user-images.githubusercontent.com/8262612/62000159-3a7e3780-b085-11e9-91c8-71432aa3069d.png) | [Vector Art (SVG)]( .. ) | n/a | n/a | Tor Guard, Open 
+![image](https://user-images.githubusercontent.com/8262612/62000059-934cd080-b083-11e9-99af-0a0796acd6fc.png) | [Published](https://drive.google.com/open?id=1n5AMxnbr2c4Z2mU9iem1wbH7_Lw1jsHe) | `languages-globe.png` | **14x14** | Languages widget, globe
+![image](https://user-images.githubusercontent.com/8262612/62000088-fdfe0c00-b083-11e9-9a3d-d9b1d5e3c745.png) | [Published](https://drive.google.com/open?id=1NA4cX_qptRVPsrL9ExoW9Tykqz4NbVai) | `languages-arrow.png` | **7x3** | Languages widget, arrow
+![image](https://user-images.githubusercontent.com/8262612/62000131-d9eefa80-b084-11e9-8c99-d7f5df57d65f.png) | [Vector Art (SVG)](https://drive.google.com/open?id=1sDtU1v57iyhB3HMkl_EeGT5YkThh1vlf) | n/a | n/a | Tor Onion button
+![image](https://user-images.githubusercontent.com/8262612/62000159-3a7e3780-b085-11e9-91c8-71432aa3069d.png) | [Vector Art (SVG)](https://drive.google.com/open?id=1apXhTI83WvTDmoRNKXI-qEeeDIlaQnv4) | n/a | n/a | Tor Guard, Open 
 
 ## Typography
 That unusual font in the SecureDrop lockup? It's [Franchise Bold](https://www.whatfontis.com/Franchise-Bold.font?text=SECUREDROP)!
