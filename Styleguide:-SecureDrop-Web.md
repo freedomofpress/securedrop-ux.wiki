@@ -15,16 +15,17 @@ To allow for browser scaling w/o image degradation, all PNGs are recommended to 
 ### PNG artwork
 Icon | Status | Name | 100% Dimensions | Used where?
 --- | --- | --- | --- | ---
-![image](https://user-images.githubusercontent.com/8262612/61999754-c93a8680-b07c-11e9-987c-201035db96a5.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `cancelbutt-x-buttonblu2.png` | 9x11 | "Cancel" buttons, static
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1KqfpygCVAm_Ib98YMsaae1I75lcypeGm) | `cancelbutt-x-grimaceblu.png` | 9x11 | "Cancel" buttons, hover
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `sdfavicon32-1x.png` | 27x32 | Browser tab favicon
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `tbd` | tbd | Footer logo
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `logoimg-defaultSD_2019.png` | 500x450 | Default logo product ships with
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `lock-deep-4x.png` | tbd | Codename widget lock
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `refresh-source-sdblu4x.png` | tbd | Codename widget, refresh button static
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `refresh-source-grimblu4x.png` | tbd | Codename widget, refresh button hover
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `cancelbutt-x-grimaceblu.png` | tbd | Languages widget, globe
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `cancelbutt-x-grimaceblu.png` | tbd | Languages widget, arrow
+![image](https://user-images.githubusercontent.com/8262612/61999754-c93a8680-b07c-11e9-987c-201035db96a5.png) | [Published](https://drive.google.com/open?id=1oKaY-p0LXC-WKnJ_4fCwborbXnuT0a9Z) | `cancelbutt-x-buttonblu2.png` | **9x11** | "Cancel" buttons, static
+![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | [Published](https://drive.google.com/open?id=1KqfpygCVAm_Ib98YMsaae1I75lcypeGm) | `cancelbutt-x-grimaceblu.png` | **9x11** | "Cancel" buttons, hover
+![image](https://user-images.githubusercontent.com/8262612/61999968-93e46780-b081-11e9-92fb-581c76dcdce7.png) | [Published](https://drive.google.com/open?id=1hmLVjstkl6A6lmsEWbbOr0_UN-0ioMgX) | `sdfavicon32-1x.png` | **27x32** | Browser tab favicon
+![image](https://user-images.githubusercontent.com/8262612/61999968-93e46780-b081-11e9-92fb-581c76dcdce7.png) | Design done | — tbd — | — tbd — | Footer logo
+![image](https://user-images.githubusercontent.com/8262612/61999977-cdb56e00-b081-11e9-8056-b467cfa97120.png) | [Published](https://drive.google.com/open?id=1rP39Pz5yVGAqRhtRGmimXVotRXHOsE_O) | `logoimg-defaultSD_2019.png` | **500x450** | Default logo product ships with
+![image](https://user-images.githubusercontent.com/8262612/62000029-c5a9fe00-b082-11e9-932c-4a60e87200e7.png) | [Published](https://drive.google.com/open?id=1XsSCWZCMPNUsV60hBDsbn5W-HOa_Ry4A) | `UploadArrow_OneDotOh.png` | **66x56** | Upload icon on "Submit"
+![image](https://user-images.githubusercontent.com/8262612/61999962-61d30580-b081-11e9-84c5-05e2810ac785.png) | [Published](https://drive.google.com/open?id=1XbJvqIJXS07sApjHuLbImZFJHwpBZweU) | `lock-deep-4x.png` | **12x14** | Codename widget lock
+![image](https://user-images.githubusercontent.com/8262612/61999931-c2ae0e00-b080-11e9-9e16-286c1b9abc54.png) | [Published](https://drive.google.com/open?id=1VdG_eYczlNzucLoGWKVKdEDBvL5Rf9s0) | `refresh-source-sdblu4x.png` | **54x39** | Codename widget, refresh button static
+![image](https://user-images.githubusercontent.com/8262612/61999937-e83b1780-b080-11e9-982c-3e4c0fc9f8d1.png) | [Published](https://drive.google.com/open?id=1YGAvv2Cydn9RgJgE3pxP1nzEhM-jXhpB) | `refresh-source-grimblu4x.png` | **54x39** | Codename widget, refresh button hover
+![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | Design done | — tbd — | — tbd — | Languages widget, globe
+![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | Design done | — tbd — | — tbd — | Languages widget, arrow
 
 ## Typography
 That unusual font in the SecureDrop lockup? It's [Franchise Bold](https://www.whatfontis.com/Franchise-Bold.font?text=SECUREDROP)!
