@@ -8,7 +8,7 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
 - Typography
   - Franchise Bold
 ## Icons + Artwork
-SecureDrop's web UIs are uniquely security-sensitive webapps, published as [Onion Services](https://hci.princeton.edu/wp-content/uploads/sites/459/2018/07/sec18-final39-1.pdf) behind `.onion` URLs. The Source UI is especially security-sensitive. As such, all Javascript and SVGs are prohibited in the Source UI. 
+SecureDrop's web UIs are uniquely security-sensitive webapps, published as [Onion Services](https://hci.princeton.edu/wp-content/uploads/sites/459/2018/07/sec18-final39-1.pdf) behind `.onion` URLs. The Source UI is especially security-sensitive. As such, all Javascript and SVGs are prohibited in the Source UI... so all icons are done as transparent PNGs. Within the newsroom UIs, conversely, all icons are done as `font-awesome` glyphs. 
 
 To allow for browser scaling w/o image degradation, all PNGs are recommended to be created at 4x their 100% sizing. To prevent "halos" when clean transparency is required around the artwork, PNGs should be generated from Adobe Illustrator or Photoshop, with no matte and in the `PNG-24` format. For most PNGs however, Sketch's "Export Selected" functionality delivers great results. Remember, type-in the `4x` in place of 1x, in the settings.
 
@@ -24,8 +24,10 @@ Icon | Status | Name | 100% Dimensions | Used where?
 ![image](https://user-images.githubusercontent.com/8262612/61999962-61d30580-b081-11e9-84c5-05e2810ac785.png) | [Published](https://drive.google.com/open?id=1XbJvqIJXS07sApjHuLbImZFJHwpBZweU) | `lock-deep-4x.png` | **12x14** | Codename widget lock
 ![image](https://user-images.githubusercontent.com/8262612/61999931-c2ae0e00-b080-11e9-9e16-286c1b9abc54.png) | [Published](https://drive.google.com/open?id=1VdG_eYczlNzucLoGWKVKdEDBvL5Rf9s0) | `refresh-source-sdblu4x.png` | **54x39** | Codename widget, refresh button static
 ![image](https://user-images.githubusercontent.com/8262612/61999937-e83b1780-b080-11e9-982c-3e4c0fc9f8d1.png) | [Published](https://drive.google.com/open?id=1YGAvv2Cydn9RgJgE3pxP1nzEhM-jXhpB) | `refresh-source-grimblu4x.png` | **54x39** | Codename widget, refresh button hover
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | Design done | — tbd — | — tbd — | Languages widget, globe
-![image](https://user-images.githubusercontent.com/8262612/61999793-abb9ec80-b07d-11e9-8dea-ea937081cc8b.png) | Design done | — tbd — | — tbd — | Languages widget, arrow
+![image](https://user-images.githubusercontent.com/8262612/62000059-934cd080-b083-11e9-99af-0a0796acd6fc.png) | Design done | — tbd — | — tbd — | Languages widget, globe
+![image](https://user-images.githubusercontent.com/8262612/62000088-fdfe0c00-b083-11e9-9a3d-d9b1d5e3c745.png) | Design done | — tbd — | — tbd — | Languages widget, arrow
+![image](https://user-images.githubusercontent.com/8262612/62000131-d9eefa80-b084-11e9-8c99-d7f5df57d65f.png) | [Vector Art (SVG)]( .. ) | n/a | n/a | Tor Onion button
+![image](https://user-images.githubusercontent.com/8262612/62000159-3a7e3780-b085-11e9-91c8-71432aa3069d.png) | [Vector Art (SVG)]( .. ) | n/a | n/a | Tor Guard, Open 
 
 ## Typography
 That unusual font in the SecureDrop lockup? It's [Franchise Bold](https://www.whatfontis.com/Franchise-Bold.font?text=SECUREDROP)!
