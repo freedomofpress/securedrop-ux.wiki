@@ -7,18 +7,20 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 24 July 2019
+#### 31 July 2019
 
-**Attending:** @ninavizz, @creviera, @redshiftzero, @harris, @eloquence, and you?
+**Attending:** @ninavizz, @creviera, @redshiftzero, @harris, @eloquence, @huertanix, and you?
 
 #### Agenda:
-**24 July 2019**
 - Checkin on [SD-1.0 UX Things](https://github.com/freedomofpress/securedrop-ux/issues/73)
   - Tentative UX Freeze for release, 15 Aug; Code freeze, 20 Aug; Release Date, 04 Sept
-- Review [Erik's draft PR](https://github.com/freedomofpress/securedrop/pull/4634) for color schema + logo updates in-progress (whee!)
+- Review Nina's SD Logo Updates
+  - A few options to be presented & reviewed against stated design principles
+  - Subtle updates, but input requested on a few variations
+- Review Erik's latest PR?
 
 #### Been Reading:
-- [Discussing Design: Improving Communication and Collaboration Through Critique](http://shop.oreilly.com/product/0636920033561.do), O'Reilly
+- [Collaborative Product Design](http://shop.oreilly.com/product/0636920057895.do), O'Reilly
 
 ### Future Meeting(s)
 —tbd—
