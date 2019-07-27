@@ -15,6 +15,11 @@ If you're new please add an introduction to the team as an agenda item. If there
 **24 July 2019**
 - Checkin on [SD-1.0 UX Things](https://github.com/freedomofpress/securedrop-ux/issues/73)
   - Tentative UX Freeze for release, 15 Aug; Code freeze, 20 Aug; Release Date, 04 Sept
+- Review [Erik's draft PR](https://github.com/freedomofpress/securedrop/pull/4634) for color schema + logo updates in-progress (whee!)
+
+#### Been Reading:
+- [Discussing Design: Improving Communication and Collaboration Through Critique](http://shop.oreilly.com/product/0636920033561.do), O'Reilly
+
 ### Future Meeting(s)
 —tbd—
    
@@ -22,6 +27,9 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Past Meetings
+- [**24 July 2019**](../wiki/UX-meeting-20190724)
+  - Review 1.0 Release UX Goals
+  - Review Erik's PR-in-progress, of forthcoming color schema & facelift UI changes
 - [**17 July 2019**](../wiki/UX-meeting-20190717)
   - Source UI UxR
   - Workstation Print/Export
