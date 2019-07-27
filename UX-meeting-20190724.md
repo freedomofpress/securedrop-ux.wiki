@@ -1,6 +1,7 @@
 #### 24 July 2019
 
 **Attending:** @ninavizz, @creviera, @eloquence, @huertanix, @rmoll
+
 _Note: Jen on PTO_
 
 #### Agenda:
