@@ -1,15 +1,16 @@
-_This is the beginning of a basic, GH wiki based styleguide, to document allthings in the new 1.0 SD Source UI (in addition to clarifying some ambiguity with how it may impact Admin/Journo web UI things). It is earmarked to move from this repo to the main SD repo, in tandem with release notes for the 1.0 release in September(ish) 2019._
+_This is the beginning of a basic, GH wiki based styleguide, to document allthings in the new 1.0 SD product web UIs (in addition to clarifying some ambiguity with how it may impact Admin/Journo web UI things). It is earmarked to move from this repo to the main SD repo, in tandem with release notes for the 1.0 release in September(ish) 2019._
 
 ---
 # Table Of Contents
-- Icons + Artwork
-  - Overview
-  - PNG Assets Table
-  - SVGs 
+- [Icons + Artwork](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#icons--artwork)
+  - [PNG Assets](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#png-artwork) 
+  - [Scalable Vector Art](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#svg-artwork)
 - Typography
-  - Franchise Bold
-## Icons + Artwork
-SecureDrop's web UIs are uniquely security-sensitive webapps, published as [Onion Services](https://hci.princeton.edu/wp-content/uploads/sites/459/2018/07/sec18-final39-1.pdf) behind `.onion` URLs. The Source UI is especially security-sensitive. As such, all Javascript and SVGs are prohibited in the Source UI... so all icons are done as transparent PNGs. Within the newsroom UIs, conversely, all icons are done as `font-awesome` glyphs. 
+  - In SD Identity (Franchise Bold)
+  - In Product
+  - On Website
+## Icons + Artwork (web product, only)
+SecureDrop's web experiences are uniquely security-sensitive webapps, published as [Onion Services](https://hci.princeton.edu/wp-content/uploads/sites/459/2018/07/sec18-final39-1.pdf) behind `.onion` URLs. The Source UI is especially security-sensitive. As such, all Javascript and SVGs are prohibited in the Source UI... so all icons are done as transparent PNGs. Within the newsroom UIs, conversely, all icons are done as `font-awesome` glyphs. 
 
 To allow for browser scaling w/o image degradation, all PNGs are recommended to be created at 4x their 100% sizing. To prevent "halos" when clean transparency is required around the artwork, PNGs should be generated from Adobe Illustrator or Photoshop, with no matte and in the `PNG-24` format. For most PNGs however, Sketch's "Export Selected" functionality delivers great results. Remember, type-in the `4x` in place of 1x, in the settings.
 
