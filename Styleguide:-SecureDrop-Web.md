@@ -2,10 +2,16 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
 
 ---
 # Table Of Contents
-- [Icons + Artwork](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#icons--artwork)
+- **Components** (tbd)
+  - Buttons
+  - Languages widget
+  - Messaging
+  - Source UI particulars
+  - Newsroom UI particulars
+- [**Icons + Artwork**](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#icons--artwork)
   - [PNG Assets](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#png-artwork) 
   - [Scalable Vector Art](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#svg-artwork)
-- Typography
+- **Typography**
   - In SD Identity (Franchise Bold)
   - In Product
   - On Website
