@@ -4,10 +4,16 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
 # Table Of Contents
 - **Components** (tbd)
   - Buttons
-  - Languages widget
+    - _To do for 1.0 release_
+  - Language selector
+    - _To include for 1.0 release as aspirational to-do_
   - Messaging
+    - TBD as time allows, not a priority
   - Source UI particulars
+    - "Submit" widget
+    - "Get Codename" widget
   - Newsroom UI particulars
+    - Heh... nothing I can think of worth documenting or aspirationally seeking to change in the web UI?
 - [**Icons + Artwork**](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#icons--artwork)
   - [PNG Assets](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#png-artwork) 
   - [Scalable Vector Art](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#svg-artwork)
