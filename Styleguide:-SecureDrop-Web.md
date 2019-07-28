@@ -11,8 +11,8 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
     - To document editorial guidelines as time allows; not a priority
     - To document aspirational styling that descends from Workstation design, as time allows; not a priority
   - Source UI particulars
-    - "Submit" widget
-    - "Get Codename" widget
+    - "Submit" widget (not a priority, hoping to re-do, anyway)
+    - "Get Codename" widget (not a priority, hoping to re-do and to move, anyway)
   - Newsroom UI particulars
     - Heh... nothing I can think of worth documenting or aspirationally seeking to change in the web UI?
 - [**Icons + Artwork**](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#icons--artwork)
