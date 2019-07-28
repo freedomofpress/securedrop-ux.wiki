@@ -8,7 +8,8 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
   - Language selector
     - _To include for 1.0 release as aspirational to-do_
   - Messaging
-    - TBD as time allows, not a priority
+    - To document editorial guidelines as time allows; not a priority
+    - To document aspirational styling that descends from Workstation design, as time allows; not a priority
   - Source UI particulars
     - "Submit" widget
     - "Get Codename" widget
