@@ -4,7 +4,8 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
 # Table Of Contents
 - Icons + Artwork
   - Overview
-  - Assets Table
+  - PNG Assets Table
+  - SVGs 
 - Typography
   - Franchise Bold
 ## Icons + Artwork
@@ -26,8 +27,15 @@ Icon | Status | Name | 100% Dimensions | Used where?
 ![image](https://user-images.githubusercontent.com/8262612/61999937-e83b1780-b080-11e9-982c-3e4c0fc9f8d1.png) | [Published](https://drive.google.com/open?id=1YGAvv2Cydn9RgJgE3pxP1nzEhM-jXhpB) | `refresh-source-grimblu4x.png` | **54x39** | Codename widget, refresh button hover
 ![image](https://user-images.githubusercontent.com/8262612/62000059-934cd080-b083-11e9-99af-0a0796acd6fc.png) | [Published](https://drive.google.com/open?id=1n5AMxnbr2c4Z2mU9iem1wbH7_Lw1jsHe) | `languages-globe.png` | **14x14** | Languages widget, globe
 ![image](https://user-images.githubusercontent.com/8262612/62000088-fdfe0c00-b083-11e9-9a3d-d9b1d5e3c745.png) | [Published](https://drive.google.com/open?id=1NA4cX_qptRVPsrL9ExoW9Tykqz4NbVai) | `languages-arrow.png` | **7x3** | Languages widget, arrow
-![image](https://user-images.githubusercontent.com/8262612/62000131-d9eefa80-b084-11e9-8c99-d7f5df57d65f.png) | [Vector Art (SVG)](https://drive.google.com/open?id=1sDtU1v57iyhB3HMkl_EeGT5YkThh1vlf) | n/a | n/a | Tor Onion button
-![image](https://user-images.githubusercontent.com/8262612/62000159-3a7e3780-b085-11e9-91c8-71432aa3069d.png) | [Vector Art (SVG)](https://drive.google.com/open?id=1apXhTI83WvTDmoRNKXI-qEeeDIlaQnv4) | n/a | n/a | Tor Guard, Open 
+
+### SVG Artwork
+SVGs provided below, as scalable vector art - should it be needed. *shrugs*
+
+Icon | Artwork | Name
+--- | --- | --- 
+![image](https://user-images.githubusercontent.com/8262612/61999977-cdb56e00-b081-11e9-8056-b467cfa97120.png) | [Vector Art ](https://drive.google.com/open?id=1A5paNYfxkeGaROWnJYjN3-9EjZz_vxIc) | SecureDrop Logo 
+![image](https://user-images.githubusercontent.com/8262612/62000131-d9eefa80-b084-11e9-8c99-d7f5df57d65f.png) | [Vector Art ](https://drive.google.com/open?id=1sDtU1v57iyhB3HMkl_EeGT5YkThh1vlf) | Tor Onion button
+![image](https://user-images.githubusercontent.com/8262612/62000159-3a7e3780-b085-11e9-91c8-71432aa3069d.png) | [Vector Art ](https://drive.google.com/open?id=1apXhTI83WvTDmoRNKXI-qEeeDIlaQnv4) | Tor Guard, Open 
 
 ## Typography
 That unusual font in the SecureDrop lockup? It's [Franchise Bold](https://www.whatfontis.com/Franchise-Bold.font?text=SECUREDROP)!
