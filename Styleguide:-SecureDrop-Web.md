@@ -1,9 +1,9 @@
-_This is the beginning of a basic, GH wiki based styleguide, to document allthings in the new 1.0 SD product web UIs (in addition to clarifying some ambiguity with how it may impact Admin/Journo web UI things). It is earmarked to move from this repo to the main SD repo, in tandem with release notes for the 1.0 release in September(ish) 2019._
+_This is the beginning of a basic, GH wiki based styleguide, to document allthings in the new 1.0 SD product web UIs. It is earmarked to move from this repo to the main SD repo, in tandem with release notes for the 1.0 release in September(ish) 2019._
 
 ---
 # Table Of Contents
 - **Components** (tbd)
-  - Buttons
+  - Buttons (Source and Newsroom)
     - _To do for 1.0 release_
   - Language selector
     - _To include for 1.0 release as aspirational to-do_
