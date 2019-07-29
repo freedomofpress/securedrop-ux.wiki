@@ -2,7 +2,7 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
 
 ---
 # Table Of Contents
-- **Colors**
+- [**Colors**](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#colors)
 - **Components** (tbd)
   - Buttons (Source and Newsroom)
     - _To do for 1.0 release_
