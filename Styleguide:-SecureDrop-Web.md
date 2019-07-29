@@ -3,11 +3,11 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
 ---
 # Table Of Contents
 - [**Colors**](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web#colors)
-- **Components** (tbd)
+- **Components** _(tbd)_
   - Buttons (Source and Newsroom)
     - _To do for 1.0 release_
   - Language selector
-    - _To include for 1.0 release as aspirational to-do_
+    - _At some point_
   - Messaging
     - To document editorial guidelines as time allows; not a priority
     - To document aspirational styling that descends from Workstation design, as time allows; not a priority
