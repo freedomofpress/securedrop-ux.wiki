@@ -27,11 +27,11 @@ _This is the beginning of a basic, GH wiki based styleguide, to document allthin
 
 It Is | Hex | Used Where?
 --- | --- | --- 
-![image](https://user-images.githubusercontent.com/8262612/62015677-97035480-b162-11e9-8b06-c6c6a318dadb.png) | `#123456` | static hyperlinx
-![image](https://user-images.githubusercontent.com/8262612/62015594-c8c7eb80-b161-11e9-97d7-772642579c80.png) | `#123456` | most buttons
-![image](https://user-images.githubusercontent.com/8262612/62015633-2f4d0980-b162-11e9-80a9-eb6d966e7b13.png) | `#123456` | button & hyperlinx hover, random things
-![image](https://user-images.githubusercontent.com/8262612/62015733-fb261880-b162-11e9-855e-10112c473f5a.png) | `#123456` | headers, select buttons
-![image](https://user-images.githubusercontent.com/8262612/62015717-e184d100-b162-11e9-9d64-b527870899e7.png) | `#123456` | delete actions, update to OG "urgent red"
+![image](https://user-images.githubusercontent.com/8262612/62015677-97035480-b162-11e9-8b06-c6c6a318dadb.png) | `#0065DB` | static hyperlinx
+![image](https://user-images.githubusercontent.com/8262612/62015594-c8c7eb80-b161-11e9-97d7-772642579c80.png) | `#045FB4` | most buttons
+![image](https://user-images.githubusercontent.com/8262612/62015633-2f4d0980-b162-11e9-80a9-eb6d966e7b13.png) | `#2A319D` | button & hyperlinx hover, random things
+![image](https://user-images.githubusercontent.com/8262612/62015733-fb261880-b162-11e9-855e-10112c473f5a.png) | `#000C6C` | headers, _Select_ buttons
+![image](https://user-images.githubusercontent.com/8262612/62015717-e184d100-b162-11e9-9d64-b527870899e7.png) | `#FF3366` | delete actions, update to OG "urgent red"
 
 ## Icons + Artwork (web product, only)
 SecureDrop's web experiences are uniquely security-sensitive webapps, published as [Onion Services](https://hci.princeton.edu/wp-content/uploads/sites/459/2018/07/sec18-final39-1.pdf) behind `.onion` URLs. The Source UI is especially security-sensitive. As such, all Javascript and SVGs are prohibited in the Source UI... so all icons are done as transparent PNGs. Within the newsroom UIs, conversely, all icons are done as `font-awesome` glyphs. 
