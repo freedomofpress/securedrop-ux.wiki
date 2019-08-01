@@ -7,7 +7,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 31 July 2019
+#### 1 August 2019
 
 **Attending:** @ninavizz, @creviera, @redshiftzero, @harris, @eloquence, @huertanix, and you?
 
