@@ -7,31 +7,15 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 1 August 2019
+#### 8 August 2019
 **Attending:** @ninavizz, @creviera, @redshiftzero, @harris, @eloquence, @huertanix, and you?
-#### Discuss: Rethinking Feedback Cycles wrt UX
-- Has what's been happening for the past year really been working? It could be better...
-  - More focus
-  - Clearer disclosure of intent up-front
-  - Framework to distinguish between challenging a proposed _solution_ vs targeted _design principles_; it's ok to do either, and most productive to channel "subjective" feedback to the latter
-- Proposed better...
-  - **Critique:** What works, what doesn't work, in either a proposed design solution or the design principles the proposal was drafted to solve for—and within tech constraints, opportunities, or other requisites (different from implementation scope). 
-  - **Design Review:** How to get a solution the team agrees maps well to sought goals and targeted design principles, built?
-    - Identify solution inter-dependencies (this needs to happen for that thing to work, in the layout or design), and MoSCoW parts/attributes (if possible) against effort-to-do vs value-delivered of each.
-    - Strategize how to break across sprints, if necessary, with defined scope boundaries for each.
-  - **PR Review:** What did the developer need to do to accomplish the scoped implementation? Does the implementation match agreed-to solution points? Are there issues folks on the dev team need to discuss to get the PR to pass? Do these design changes impact standards that may need updates in the styleguide or other change management stuff for customers or contributors?
-#### Present: 1.0 UI updates, split into "Rev1" and "Rev2"
-- Nina, review Rev1 Design Principles & broader user needs framing (5min)
-- Erik, review PR (20min)
-- Nina, review updates to Design Principles for Rev2 (3.14159min)
-- Nina, review proposed Rev2 Updates
-  - Footer w/o "Learn More" link
-    - "Learn More" page needs more design love, not in scope for 1.0 release
-  - Index page text & layout things
-    - Revisit origins of today's index page, history on how updates in Erik's PR evolved, look at simplified .index solutions to better meet design principles—or, either update design principles or punt 'till later for further discussion.
-  - All: Discuss!
-### Been Reading:
-- [Collaborative Product Design](http://shop.oreilly.com/product/0636920057895.do), O'Reilly
+- Discuss: —TBD—
+- Check-in: SD 1.0 UI Rev2 (erik)
+  - FYI: QA, feature and string freeze for 1.0 = August 20, 2019; Translation Freeze = September 1, 2019; Release = September 4, 2019 (EOD PDT)
+- Present: —TBD—
+
+#### Been Reading:
+—tbd—
 
 ### Future Meeting(s)
 —tbd—
