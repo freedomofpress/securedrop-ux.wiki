@@ -14,7 +14,7 @@
 ## Present: 1.0 UI updates, split into "Rev1" and "Rev2"
 - Nina, review [Rev1 Design principles & broader user needs framing](https://invis.io/FYT9048HR7T) (5min)
   - Note: Link is for a mobile Invision, for meeting participants to view on phones while screensharing. Invision has 3 pages, that may be navigated on ye phone by swiping, or in a desktop browser by hovering outside the mobile phone graphic and clicking on the barely-visible arrows that appear ~200px to the left and right of the phone.
-- Erik, [review rev1 PR](https://github.com/freedomofpress/securedrop/pull/4634) (20min)
+- Erik, [review Rev1 PR](https://github.com/freedomofpress/securedrop/pull/4634) (20min)
   - In progress [Styleguide(ish)](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web) documenting updated styles & with PNG assets
 - Nina, review updates to Design Principles for Rev2 (3.14159min)
 - Nina, review [**proposed Rev2 Updates**](https://invis.io/SUT9P5AEWDF#/376984919_2013_-_Index)
