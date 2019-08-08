@@ -24,6 +24,8 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Past Meetings
+- [**08 Aug 2019**](../wiki/UX-meeting-20190808)
+  - Discussed SD Ecosystem identity updates w/ 1.0 rollout
 - [**01 Aug 2019**](../wiki/UX-meeting-20190801)
   - Discuss UX feedback cycle structure, formats (optimizin' for better collab/results!)
   - Present: 1.0 UI Things (Goals/Design Principles, Rev1 PR review, Rev2 critique)
