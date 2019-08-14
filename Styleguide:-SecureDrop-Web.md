@@ -52,6 +52,8 @@ Icon | Status | Name | 100% Dimensions | Used where?
 ![image](https://user-images.githubusercontent.com/8262612/61999937-e83b1780-b080-11e9-982c-3e4c0fc9f8d1.png) | [Published](https://drive.google.com/open?id=1YGAvv2Cydn9RgJgE3pxP1nzEhM-jXhpB) | `refresh-source-grimblu4x.png` | **54x39** | Codename widget, refresh button hover
 ![image](https://user-images.githubusercontent.com/8262612/62000059-934cd080-b083-11e9-99af-0a0796acd6fc.png) | [Published](https://drive.google.com/open?id=1n5AMxnbr2c4Z2mU9iem1wbH7_Lw1jsHe) | `languages-globe.png` | **14x14** | Languages widget, globe
 ![image](https://user-images.githubusercontent.com/8262612/62000088-fdfe0c00-b083-11e9-9a3d-d9b1d5e3c745.png) | [Published](https://drive.google.com/open?id=1NA4cX_qptRVPsrL9ExoW9Tykqz4NbVai) | `languages-arrow.png` | **7x3** | Languages widget, arrow
+![image](https://user-images.githubusercontent.com/8262612/63056811-b22dce00-be9d-11e9-9371-7b6eb1b1412e.png) | TBD | `languages-arrow.png` | tbd | Codename widget, keyhole
+![image](https://user-images.githubusercontent.com/8262612/63057210-95de6100-be9e-11e9-80c4-02074982ab16.png) | TBD | `languages-arrow.png` | tbd | Inline bang, urgent coral
 
 ### SVG Artwork
 SVGs provided below, as scalable vector art - should it be needed. *shrugs*
