@@ -8,6 +8,7 @@
 
 ## Notes
 ### Get Codename Page/Widget Updates
+- _See linx above_
 - Mickael flagged weirdness of old colors used in Get Codename page and confirmation messaging, in a PR review... which prompted Nina to present these past mockups to Erik as an option to consider squeezing into 1.0.0
 - Overall
   - David: Journalists in on-sites cite that sources often re-submit under different names. What can be done to address that? Also, over-the-shoulder considerations?
