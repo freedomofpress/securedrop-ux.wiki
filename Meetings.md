@@ -7,12 +7,10 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 15 August 2019
+#### 23 August 2019
 **Attending:** @ninavizz, @creviera, @redshiftzero, @harris, @eloquence, @huertanix, and you?
-- Present: Rev2 things for 1.0.0, against our [Source UI design principles](https://invis.io/FYT9048HR7T)... 
-  - [Get Codename page + codename widget](https://invis.io/NBTGT0JC3A9) updates?
+- Present: —TBD—
 - Check-in: SD 1.0 UI Rev2 (erik)
-  - FYI: Logo updates are happening; [this guidelines doc](https://github.com/freedomofpress/securedrop-ux/issues/80) was reviewed
 
 #### Been Reading:
 —tbd—
@@ -24,6 +22,9 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Past Meetings
+- [**15 Aug 2019**](../wiki/UX-meeting-20190815)
+  - Reviewed "Get Codename" page/widget updates for 1.0.0
+  - Discussed in-progress `1.0.0 branding/logo update guidelines` for Redmine circulation
 - [**08 Aug 2019**](../wiki/UX-meeting-20190808)
   - Discussed SD Ecosystem identity updates w/ 1.0 rollout
 - [**01 Aug 2019**](../wiki/UX-meeting-20190801)
