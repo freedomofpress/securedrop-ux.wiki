@@ -9,7 +9,8 @@ If you're new please add an introduction to the team as an agenda item. If there
 ### Next Meeting
 #### 15 August 2019
 **Attending:** @ninavizz, @creviera, @redshiftzero, @harris, @eloquence, @huertanix, and you?
-- Present: Rev2 things; [Get Codename page + codename widget](https://projects.invisionapp.com/share/NBTGT0JC3A9#/screens/379095047) updates?
+- Present: Rev2 things for 1.0.0, against our [Source UI design principles](https://invis.io/FYT9048HR7T)... 
+  - [Get Codename page + codename widget](https://invis.io/NBTGT0JC3A9) updates?
 - Check-in: SD 1.0 UI Rev2 (erik)
   - FYI: Logo updates are happening; [this guidelines doc](https://github.com/freedomofpress/securedrop-ux/issues/80) was reviewed
 
