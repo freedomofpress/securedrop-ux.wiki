@@ -7,12 +7,12 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 8 August 2019
+#### 15 August 2019
 **Attending:** @ninavizz, @creviera, @redshiftzero, @harris, @eloquence, @huertanix, and you?
-- Discuss: —TBD—
+- Present: Rev2 things; [Get Codename page + codename widget](https://projects.invisionapp.com/share/NBTGT0JC3A9#/screens/379095047) updates?
 - Check-in: SD 1.0 UI Rev2 (erik)
-  - FYI: QA, feature and string freeze for 1.0 = August 20, 2019; Translation Freeze = September 1, 2019; Release = September 4, 2019 (EOD PDT)
-- Present: —TBD—
+  - FYI: Logo updates are happening; [this guidelines doc](https://github.com/freedomofpress/securedrop-ux/issues/80) was reviewed
+- Discuss: —TBD—
 
 #### Been Reading:
 —tbd—
