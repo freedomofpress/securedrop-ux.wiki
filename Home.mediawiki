@@ -12,7 +12,7 @@ Open, community-based software projects developing tools for humans real needs, 
 == UX Meetings ==
 Public meetings are scheduled weekly. You don’t need to be a member of the UX team to participate, just show-up and introduce yourself. RSVP's are appreciated, and meeting agendas typically come together on each meeting's wiki page, ad-hoc, the day before.
 * Time: [https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15 16:00-17:00 UTC (9 AM PDT)] every Thursday.
-* Place: https://meet.jit.si/QuickWizardsDanceHigh
+* Place: https://meet.google.com/ekb-kkhf-mrk
 * [[Meetings|Upcoming & Past Meetings (list by date, w/ notes from past meetings)]] 
 
 = Resources =
