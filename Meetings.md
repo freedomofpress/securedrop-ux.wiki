@@ -15,7 +15,14 @@ If you're new please add an introduction to the team as an agenda item. If there
 ...ohell, a lot!
 
 ### Future Meeting(s)
-—tbd—
+#### 19 Sept 2019
+- CANCELLED: Sprint Planning
+#### 26 Sept 2019
+- Synthesis review, Source user testing + Newsroom surveys!
+#### 03 Oct 2019
+- CANCELLED: AllStaff Retreat in progress
+#### 10 Oct 2019
+- —no topic yet—
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
