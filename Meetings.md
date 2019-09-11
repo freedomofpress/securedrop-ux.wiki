@@ -7,13 +7,12 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 23 August 2019
-**Attending:** @ninavizz, @creviera, @redshiftzero, @harris, @eloquence, @huertanix, and you?
-- Present: —TBD—
-- Check-in: SD 1.0 UI Rev2 (erik)
+#### 12 Sept 2019
+**Attending:** @ninavizz, @creviera, @harris, @eloquence, @huertanix, and you? @redshiftzero is OOO
+- Review Q32019-SUI remote testing progress. [Spreadsheet](https://docs.google.com/spreadsheets/d/1Dk7f9bCm9HPAfZk_jHlTNPOvfL3CzAGDmYhCGSCLrQE/edit#gid=1215804299) for reference.
 
 #### Been Reading:
-—tbd—
+...ohell, a lot!
 
 ### Future Meeting(s)
 —tbd—
