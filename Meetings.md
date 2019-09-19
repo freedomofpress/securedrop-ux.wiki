@@ -7,8 +7,9 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 12 Sept 2019
-**Attending:** @ninavizz, @creviera, @harris, @eloquence, @huertanix, and you? @redshiftzero is OOO
+#### 26 Sept 2019
+**Attending:** @ninavizz, @redshiftzero, @creviera, @harris, @eloquence, @huertanix, and you? 
+- Synthesis review, Source user testing + Newsroom surveys!
 - Review Q32019-SUI remote testing progress. [Spreadsheet](https://docs.google.com/spreadsheets/d/1Dk7f9bCm9HPAfZk_jHlTNPOvfL3CzAGDmYhCGSCLrQE/edit#gid=1215804299) for reference.
 
 #### Been Reading:
