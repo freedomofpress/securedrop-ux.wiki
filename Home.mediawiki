@@ -1,6 +1,6 @@
 Once more, but with feeling: '''Please never post information about specific SecureDrop users''' (Sources, Journalists, or Admins) '''to this public wiki.'''
 
-= Community =
+= Contributors =
 Open, community-based software projects developing tools for humans real needs, need user-centered research and design. Compelled to contribute? Read-on, and [[Volunteer-Survey|please do!]]  
 
 * Please review our [https://github.com/freedomofpress/securedrop/blob/develop/CODE_OF_CONDUCT.md Code of Conduct] should you choose to contribute.
@@ -14,6 +14,24 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 * Time: [https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15 16:00-17:00 UTC (9 AM PDT)] every Thursday.
 * Place: https://meet.google.com/ekb-kkhf-mrk
 * [[Meetings|Upcoming & Past Meetings (list by date, w/ notes from past meetings)]] 
+
+= Our Users =
+SecureDrop is a whistleblower submission system run by organizations to solicit, respond to, and to manage anonymous submissions of documents and/or messages from individuals referred to as _Sources_. 
+
+The '''SD Community''' is who makes SecureDrop, in the following roles: ''Auditor'', ''Developer'', ''Maintainer'', ''Designer'', ''Design Researcher'', ''Translator'', or ''Project Manager''. Each release also has assigned to it a ''Release Manger'', ''Translation Manager'', and ''QA Manager''. Roles may be done by a volunteer, FPF staff or FPF contractors. 
+
+Within each organization hosting an instance of SecureDrop there may be one or more individuals engaged with SecureDrop via the following roles: ''Advocate'', ''Installer'', ''SD Admin'', and ''Journalist''.
+
+== Who are Sources? == 
+* [https://drive.google.com/open?id=1mdbXFtLmRo_ee7RLGhoyAgfroLBc56Rv Source User Profiles]  
+* [https://drive.google.com/open?id=1OeVT5_iiwVROHnjkF8gNxlui2zottLQr Source Persona: Karen] 
+* [https://drive.google.com/open?id=1cBsLkW1wTGV5KTvJD2ST8yRrVET4Lw37 Source Research Preso] 
+=== Reference Materials === 
+* [https://www.spj.org/whistleblower/whistleblowers.asp SPJ's Whistleblower Project]
+* [https://en.wikipedia.org/wiki/List_of_whistleblowers Wikipedia "Whistleblowers" page]
+* [https://www.icij.org/blog/2018/07/what-is-a-whistleblower-and-other-faqs-about-whistleblowers/ ICIJ's FAQ Whistleblowers page] 
+* [https://www.bafirm.com/practice-areas/qui-tam-litigation/qui-tam-frequently-asked-questions/who-are-whistleblowers/ Private law firm's FAQ] 
+* [https://www.whistleblowers.org/members_categories/meet-whistleblowers/ "Meet the Whistleblowers" wb.org page] 
 
 = Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
