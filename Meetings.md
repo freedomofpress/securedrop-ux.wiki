@@ -26,6 +26,10 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Past Meetings
+- [**10 Oct 2019**](../wiki/UX-meeting-20191010)
+  - Reviewed research to date informing Source Profiles
+  - Discussed SUI research done in UserFeel
+  - Reviewed "Who's a whistleblower?" page
 - [**15 Aug 2019**](../wiki/UX-meeting-20190815)
   - Reviewed "Get Codename" page/widget updates for 1.0.0
   - Discussed in-progress `1.0.0 branding/logo update guidelines` for Redmine circulation
