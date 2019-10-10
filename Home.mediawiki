@@ -15,7 +15,7 @@ Public meetings are scheduled weekly. You don’t need to be a member of the UX 
 * Place: https://meet.google.com/ekb-kkhf-mrk
 * [[Meetings|Upcoming & Past Meetings (list by date, w/ notes from past meetings)]] 
 
-= Our Users =
+= SecureDrop Users =
 SecureDrop is a whistleblower submission system run by organizations to solicit, respond to, and to manage anonymous submissions of documents and/or messages from individuals referred to as ''Sources''. 
 
 The '''SD Community''' is who makes SecureDrop, in the following roles: ''Auditor'', ''Developer'', ''Maintainer'', ''Designer'', ''Design Researcher'', ''Translator'', or ''Project Manager''. Each release also has assigned to it a ''Release Manger'', ''Translation Manager'', and ''QA Manager''. Roles may be done by a volunteer, FPF staff or FPF contractors. 
