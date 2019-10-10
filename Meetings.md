@@ -12,7 +12,7 @@ If you're new please add an introduction to the team as an agenda item. If there
   - (20min) [What's been learned to date](https://drive.google.com/open?id=1cBsLkW1wTGV5KTvJD2ST8yRrVET4Lw37)
 - **Q32019 SUI User Testing**
   - (5min) [Who we've tested with thus far](https://drive.google.com/open?id=1Dk7f9bCm9HPAfZk_jHlTNPOvfL3CzAGDmYhCGSCLrQE)
-  - (5min) [UserFeel Scripts](https://drive.google.com/open?id=1ctW3SuDpGQFp4kBktoWw2oG5_3qHwKZmWBcEH3OJ9K0)
+  - (5min) [UserFeel Scenarios](https://docs.google.com/document/d/1yYgYL-P4WXIAwFHq_W3hBylbFaVtCdKjRkjVOKE9wms/edit?usp=sharing)
   - (15min) Getting into the mindset of a whistleblower... [hrmm!](https://scene.zeplin.io/project/5cb7d4d1f93bd116d7b25561/screen/5d7b464c5eefcd18e1ead342)
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
