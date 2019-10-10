@@ -1,3 +1,5 @@
+[« Meetings Page](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings)
+
 ## Attending
 Nina, Erik, Allie, Jen, Mickael, David, Harris, John
 
@@ -17,8 +19,14 @@ Nina, Erik, Allie, Jen, Mickael, David, Harris, John
   - Mickael: Would be nice to delve more into risk motivation and opsec inclinations, w/in personas?
   - Nina: Agreed! Not quick nor easy research to do, but def something on the horizon of interest. 
   - Jen: Yeah, these seem like a good start.
-- Whistleblower Mindset
+- **Whistleblower Mindset**
   - Nina presents, outlining how UserFeel tests have gone so far; who UserFeel participants are, and that as asynchronous testers tackling multiple tests per day, they can often have a mechanical sense about just navigating tasks at a superficial level... missing many of the emotive-contextual bits relevant with Source behavior.
   - Erik clarifies that text needs to be edited down A LOT, and Nina agrees; clarifying Zeplin mox as a first pass.
   - Crickets in the crowd. 
   - Erik: Pls folks, take a look at this async and respond to question points Nina has added to Meetings page.
+    - Ask of YOU
+      - What are your general thoughts of the idea of this page?
+      - Where is there value in the written content? Is anything missing?
+      - The images would function in a proper webpage as hover-over reveals. See version behind linky, for what that text wd be (but for all of them in the one mockup).
+      - Thoughts on the whistleblowers used? Missing, redundant, exceesive, awful, etc.?
+
