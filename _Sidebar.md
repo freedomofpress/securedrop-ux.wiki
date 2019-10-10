@@ -4,7 +4,7 @@
   - _Really, we need help from practitioners around the world!_
 
 ### Users
-- [Who Uses SecureDrop](https://github.com/freedomofpress/securedrop-ux/wiki#our-users)
+- [Who Uses SecureDrop](https://github.com/freedomofpress/securedrop-ux/wiki#SecureDrop_Users)
 - [Source User Profiles](https://drive.google.com/open?id=1mdbXFtLmRo_ee7RLGhoyAgfroLBc56Rv)
 
 ### Design
