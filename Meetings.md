@@ -7,20 +7,8 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 10 Oct 2019
-- **Source users** 
-  - (20min) [What's been learned to date](https://drive.google.com/open?id=1cBsLkW1wTGV5KTvJD2ST8yRrVET4Lw37)
-- **Q32019 SUI User Testing**
-  - [Testing Plan](https://docs.google.com/document/d/1Bdg8HqTfNI-0N1iZ2FhQA1inzZnZ0jPVCuJb9G3kHRQ/edit?usp=sharing) (for reference/context only), if interested.
-  - (5min) [Who we've tested with thus far](https://drive.google.com/open?id=1Dk7f9bCm9HPAfZk_jHlTNPOvfL3CzAGDmYhCGSCLrQE)
-  - (5min) [UserFeel Scenarios](https://docs.google.com/document/d/1yYgYL-P4WXIAwFHq_W3hBylbFaVtCdKjRkjVOKE9wms/edit?usp=sharing)
-  - (15min) Getting async testers into a [Whistleblower Mindset](https://scene.zeplin.io/project/5cb7d4d1f93bd116d7b25561/screen/5d7b464c5eefcd18e1ead342)
-    - Objective: [UserFeel](https://www.userfeel.com/) testers are often gig economy folks banging through tests to make a few bucks. We need them to pause a bit more and to understand the mental model we're asking them to get into, while also being proactive to slay dismissives about whistleblowing that mass media have shaped the broader conversation with. This page needs to be about half the text it currently is, should we go live with it in testing.
-    - **Ask of YOU**
-       - What are your general thoughts of the idea of this page?
-       - Where is there value in the written content? Is anything missing?
-       - The images would function in a proper webpage as [hover-over reveals](https://scene.zeplin.io/project/5cb7d4d1f93bd116d7b25561/screen/5d7b464ad18391185d475f8c). See version behind linky, for what that text wd be (but for all of them in the one mockup).
-         - Thoughts on the whistleblowers used? Missing, redundant, exceesive, awful, etc.?
+#### 17 Oct 2019
+—TBD— ...come anyway!
    
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
