@@ -23,7 +23,7 @@ Nina, Erik, Allie, Jen, Mickael, David, Harris, John
   - Nina presents, outlining how UserFeel tests have gone so far; who UserFeel participants are, and that as asynchronous testers tackling multiple tests per day, they can often have a mechanical sense about just navigating tasks at a superficial level... missing many of the emotive-contextual bits relevant with Source behavior.
   - Erik clarifies that text needs to be edited down A LOT, and Nina agrees; clarifying Zeplin mox as a first pass.
   - Crickets in the crowd. 
-  - Erik: Pls folks, take a look at this async and respond to question points Nina has added to Meetings page.
+  - Erik: Pls folks, [take a look at this doc async](https://docs.google.com/document/d/1Q8NdTrfchyKFlStHEBX63QKtl2gX5xGXnB927VeApV8/edit) and respond to the below question points; either as comments, edit suggestions, or DMs to Nina or Erik:
     - Ask of YOU
       - What are your general thoughts of the idea of this page?
       - Where is there value in the written content? Is anything missing?
