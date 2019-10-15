@@ -25,8 +25,9 @@ Nina, Erik, Allie, Jen, Mickael, David, Harris, John
   - Crickets in the crowd. 
   - Erik: Pls folks, [take a look at this doc async](https://docs.google.com/document/d/1Q8NdTrfchyKFlStHEBX63QKtl2gX5xGXnB927VeApV8/edit) and respond to the below question points; either as comments, edit suggestions, or DMs to Nina or Erik:
     - Ask of YOU
-      - What are your general thoughts of the idea of this page?
+      - What are your general thoughts of the idea of [this page](https://scene.zeplin.io/project/5cb7d4d1f93bd116d7b25561/screen/5d7b464c5eefcd18e1ead342)?
+        - Note: This is a link to the page in Zeplin; pls reference this for critique, but leave comments on the GDoc.
       - Where is there value in the written content? Is anything missing?
-      - The images would function in a proper webpage as hover-over reveals. See version behind linky, for what that text wd be (but for all of them in the one mockup).
-      - Thoughts on the whistleblowers used? Missing, redundant, exceesive, awful, etc.?
+      - The images would function in a proper webpage as hover-over reveals. 
+      - Thoughts on the whistleblowers used? Missing, redundant, excessive, awful, etc.?
 
