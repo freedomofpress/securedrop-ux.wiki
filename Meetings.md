@@ -8,9 +8,9 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 #### 24 Oct 2019
-—TBD— ...come anyway!
+—TBD— .
 
-#### Ongoing agenda items to be addressed when none other are urgent
+#### Ongoing agenda items to be addressed when none other are listed, above
 - [**TL;DR Page**](https://github.com/freedomofpress/securedrop-ux/issues/62) for Sources, linked-to from the new SUI footer.
 - **"Who Are Whistleblowers?"** page
   - Created to better frame scenario for UserFeel remote/unmoderated SUI testers
