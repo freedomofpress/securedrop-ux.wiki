@@ -5,7 +5,7 @@ Open, community-based software projects developing tools for humans real needs, 
 
 * Please review our [https://github.com/freedomofpress/securedrop/blob/develop/CODE_OF_CONDUCT.md Code of Conduct] should you choose to contribute.
 * Drop on into the [https://gitter.im/freedomofpress/securedrop SecureDrop channel in Gitter] to introduce yourself & read about current happenings. 
-** Note: As there's only one regular UX contributor atm, it's mostly developer babble... but that one contributor (also the author of this wiki) always loves other friendlies dropping in to say hi! :) 
+** Note: As there's only one regular UX contributor atm, Gitter is mostly developer babble... but that one contributor (also the author of this wiki) always loves other friendlies dropping in to say hi! :) 
 * In the past online discussions have taken place in the [https://forum.securedrop.club/c/ux SecureDrop forums]. 
 * Many occasional SecureDrop ux contributors are also active in the [https://discourse.opensourcedesign.net/ Open Source Design forums].
 
@@ -13,7 +13,7 @@ Open, community-based software projects developing tools for humans real needs, 
 [[Meetings|Public meetings]] are scheduled weekly. You don’t need to be a member of the UX team to participate, just show-up and introduce yourself. RSVP's are appreciated, and meeting agendas typically come together on the [[Meetings|meeting wiki page]], ad-hoc, the day before.
 * Time: [https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15 16:00-17:00 UTC (9 AM PDT)] every Thursday.
 * Place: https://meet.google.com/ekb-kkhf-mrk
-* [[Meetings|Future + Past Meetings, agenda/archives]] 
+* [[Meetings|Archive of past meetings]] 
 
 = SecureDrop Users =
 SecureDrop is a whistleblower submission system run by organizations to solicit, respond to, and to manage anonymous submissions of documents and/or messages from individuals referred to as ''Sources''. 
