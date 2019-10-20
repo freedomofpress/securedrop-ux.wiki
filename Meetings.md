@@ -7,9 +7,20 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### 17 Oct 2019
+#### 24 Oct 2019
 —TBD— ...come anyway!
-   
+
+#### Ongoing agenda items to be addressed when none other are urgent
+- [**TL;DR Page**](https://github.com/freedomofpress/securedrop-ux/issues/62) for Sources, linked-to from the new SUI footer.
+- **"Who Are Whistleblowers?"** page
+  - Created to better frame scenario for UserFeel remote/unmoderated SUI testers
+  - Zeplin mockups...
+    - [Static](https://scene.zeplin.io/project/5cb7d4d1f93bd116d7b25561/screen/5d7b464c5eefcd18e1ead342)
+    - [Hover-over bios](https://scene.zeplin.io/project/5cb7d4d1f93bd116d7b25561/screen/5d7b464ad18391185d475f8c)
+  - [GDoc](https://docs.google.com/document/d/1Q8NdTrfchyKFlStHEBX63QKtl2gX5xGXnB927VeApV8/edit) for contributing feedback and edit suggestions
+- Updated content for Newsroom UI footers.
+- _...when the above three horses have been beaten, give an hour to help frontend code-wrangle some SUI fixes!_
+
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
