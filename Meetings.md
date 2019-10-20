@@ -12,7 +12,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 #### Ongoing agenda items to be addressed when none other are listed, above
 - [**TL;DR Page**](https://github.com/freedomofpress/securedrop-ux/issues/62) for Sources, linked-to from the new SUI footer.
-- **"Who Are Whistleblowers?"** page
+- **"Who's A Whistleblower?"** page
   - Created to better frame scenario for UserFeel remote/unmoderated SUI testers
   - Zeplin mockups...
     - [Static](https://scene.zeplin.io/project/5cb7d4d1f93bd116d7b25561/screen/5d7b464c5eefcd18e1ead342)
