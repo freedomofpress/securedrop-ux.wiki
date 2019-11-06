@@ -2,11 +2,9 @@
 
 Please send a note to securedrop@freedom.press with "Design Volunteer," "Research Volunteer," or "Design AND Research Volunteer" in the subject line.
 
-In your email, please include the following details as brief bullets for our project manager to put into a spreadsheet. There are no right or wrong answers, and this information will never be posted or shared publicly. This information will help FPF project leads keep track of volunteers, as well as to know who's best suited to do which tasks. 
+In your email, please include the following details as brief bullets for our project manager to put into a spreadsheet. There are no right or wrong answers, and **this information will never be posted or shared publicly**. This information will help FPF project leads keep track of volunteers, as well as to know who's best suited to do which tasks. 
 
-Social introductions and more details about yourself, we'd love to hear all about in one of our [[Meetings|weekly ux team meetings]]. If you'd like to RSVP to a forthcoming meeting, please also include that in your introduction email—and review our [[Code of Conduct|https://github.com/freedomofpress/securedrop/blob/develop/CODE_OF_CONDUCT.md]], before you begin participating in meetings or online forums. 
-
-We look forward to working with you!
+Thank you for your interest in contributing to SecureDrop!
 
 ## About Yourself
 - **Name** (how you like to be called) and pronouns
