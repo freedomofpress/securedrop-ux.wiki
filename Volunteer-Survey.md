@@ -23,7 +23,7 @@ Thank you for your interest in contributing to SecureDrop!
   - Personal website with portfolio or case studies, or links to live projects w/ your contributions bulleted
 ## Skill Details
 - **Craft & Activity Skills**
-  - Example relevant craft skills w/ types and depths shown:
+  - Example craft skills w/ desired context could include:
     - Visual design (product), expert; interaction design (product), strong; service design, novice; User research facilitation, novice; Team workshop facilitation, novice; communications and branding design, 3yrs; research facilitation, interested in learning; CSS, can get by; statistical analysis, former career; research planning/recruiting, past job; graphic design, studied in college; etc.
 - **Tool skills**
   - Example tool skills: Framer, expert; Sketch, novice; hand coding HTML/CSS, novice; paper prototyping, strong; etc.
