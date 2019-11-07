@@ -34,6 +34,8 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Past Meetings
+- [**31 Oct 2019**](../wiki/UX-meeting-20191031)
+  - Discuss process for UX reviews of PRs
 - [**10 Oct 2019**](../wiki/UX-meeting-20191010)
   - Reviewed research to date informing Source Profiles
   - Discussed SUI research done in UserFeel
