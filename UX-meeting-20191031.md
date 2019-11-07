@@ -1,5 +1,5 @@
 ## Attending
-@ninavizz, @redshiftzero, @eloquence, @creviera, @rmol
+@ninavizz, @redshiftzero, @eloquence, @creviera, @rmol, @ro, @mshelton
 
 ### **31 Oct 2019**
 - Agenda:
