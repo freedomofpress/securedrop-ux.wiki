@@ -7,28 +7,14 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### **31 Oct 2019**
+#### **07 Nov 2019**
 - Agenda:
-  - **Jen:** Process to get the most for everyone, from UX reviews and input on PRs
-    - _Priority for meeting focus_
-    - Possible example PR/Issues to discuss: 
-      - [SD Core PR 4879:](https://github.com/freedomofpress/securedrop/pull/4879#issuecomment-545217121) WAaid customization of Messages only to upload. 
-      - [Client PR 578:](https://github.com/freedomofpress/securedrop-client/pull/578) Journalist reply errors + support for multi-journalist representation
-      - [Client Issue 593:](https://github.com/freedomofpress/securedrop-client/issues/593) Reply pane polish... Allie/Deeplow?
-  - **SUI Messaging:** [SD Issue 4952, Tor New Identity:](https://github.com/freedomofpress/securedrop/issues/4952) Remove the icon and swap-out a word, or [update messaging style](https://app.zeplin.io/project/5cb7d4d1f93bd116d7b25561/screen/5db9fa95ff8f512c3f7f2271)? 
-     - Going forward, _New Identity_ needs to be treated as a standard bang-alert
-     - WAID PR also has an error page that needs work; implement same styling there, too?
-     - Ok, so then 2 other error pages (passphrase fail + normal file/mssg error)—and what about the Success messaging?
-     - Newsroom UI messaging... ???
-  - **Workstation Export Update:** Discuss options/opportunities, if a path forward might be clear?
-- Hoppy Halloweeeeeeen!!!
-
-![halloween](https://media.giphy.com/media/ukCGNKO2mFgGQDMG8w/giphy.gif)
-
+  - Kwikiee meeting today!
+  - Workstation Client, [_Reply_ box behavior](https://github.com/freedomofpress/securedrop-client/issues/606)
 
 #### Ongoing agenda items to be addressed when none other are listed, above
-- [**TL;DR Page**](https://github.com/freedomofpress/securedrop-ux/issues/62) for Sources, linked-to from the new SUI footer.
 - Ongoing Workstation things
+- [**TL;DR Page**](https://github.com/freedomofpress/securedrop-ux/issues/62) for Sources, linked-to from the new SUI footer.
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
