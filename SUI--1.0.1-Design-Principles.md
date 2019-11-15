@@ -4,6 +4,7 @@
   - **Cultivate credibility + trust with users**
     - Consumer-culture informed credibility expectations and mental models. 
     - Not the forgiving FOSS crowd, intrinsically curious hackers, or older geeks familiar with patterns ubiquitous years ago but not so much now.
+   - Of note: Users do not know what interactions depend on javascript or invasive technologies, vs what we have available in our stack with SD. _Cultivating Trust_ means empathizing with a user's internal red-flag being triggered, because a feature or functionality is not present that they've been trained to expect. 
    - **Follow usability best practices**
      - Consistency, patterns; follow the knowledge.
   - **Prioritize Inclusion**
