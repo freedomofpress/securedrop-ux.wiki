@@ -6,6 +6,8 @@
     - Not the forgiving FOSS crowd, intrinsically curious hackers, or older geeks familiar with patterns ubiquitous years ago but not so much now.
    - **Follow usability best practices**
      - Consistency, patterns; follow the knowledge.
+     - Embrace modern patterns users are accustomed to. 
+       - When a modern pattern requires Javascript, focus on how to still meet the same need w/ CSS/HTML; vs reverting to older patterns not commonly seen anymore.
   - **Prioritize Inclusion**
     - What might work for the widest swath of folks?
     - Written language, translations across languages, semiotics across cultures, color/contrast, legibility, a11y best practices
