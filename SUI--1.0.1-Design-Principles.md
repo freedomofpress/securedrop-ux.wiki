@@ -1,6 +1,9 @@
 ## Design Principles
 - [From 1.0.0 release](https://invis.io/FYT9048HR7T)
 - Going forward...
+  - **Cultivate credibility + trust with users**
+    - Consumer-culture informed credibility expectations and mental models. 
+    - Not the forgiving FOSS crowd, intrinsically curious hackers, or older geeks familiar with patterns ubiquitous years ago but not so much now.
    - **Follow usability best practices**
      - Consistency, patterns; follow the knowledge.
   - **Prioritize Inclusion**
