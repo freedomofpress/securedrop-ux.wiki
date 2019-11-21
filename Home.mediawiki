@@ -33,7 +33,10 @@ Within each organization hosting an instance of SecureDrop there may be one or m
 * [https://www.bafirm.com/practice-areas/qui-tam-litigation/qui-tam-frequently-asked-questions/who-are-whistleblowers/ Private law firm's FAQ] 
 * [https://www.whistleblowers.org/members_categories/meet-whistleblowers/ "Meet the Whistleblowers" wb.org page] 
 == Instance Host (Newsroom) Users ==
-—TBD—   
+* Journalists (profile tbd)
+* Admins (profile tbd)
+* Installer (profile tbd)
+* Advocate (profile tbd)  
 
 = Team Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
