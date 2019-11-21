@@ -9,7 +9,9 @@ If you're new please add an introduction to the team as an agenda item. If there
 ### Next Meeting
 #### **21 Nov 2019**
 - Agenda:
-  - [Qubes things!](https://docs.google.com/document/d/1qcUY4nA-7jP5qSiRRdOzmE_lLJh2J5UCvRpcQa90Iwg/edit#)
+  - **Qubes things!**
+    - Nina drafted [this GDoc](https://docs.google.com/document/d/1qcUY4nA-7jP5qSiRRdOzmE_lLJh2J5UCvRpcQa90Iwg/edit#)
+    - What else stands out to folks? What could be refined or improved in Nina's first-jab/compulsive redesigns (executed through tears)?
 
 #### Ongoing agenda items to be addressed when none other are listed, above
 - Ongoing Workstation things
