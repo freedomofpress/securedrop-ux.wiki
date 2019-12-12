@@ -7,11 +7,17 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### **21 Nov 2019**
+#### **12 Dec 2019**
 - Agenda:
-  - **Qubes things!**
-    - Nina drafted [this GDoc](https://docs.google.com/document/d/1qcUY4nA-7jP5qSiRRdOzmE_lLJh2J5UCvRpcQa90Iwg/edit#)
-    - What else stands out to folks? What could be refined or improved in Nina's first-jab/compulsive redesigns (executed through tears)?
+  - **Workstation Client Delete** (30min)
+    - See [InVision proto](https://invis.io/FSV7J6456WJ#/397210599_Hover)
+    - See design principles to evaluate against (linky tbd)
+    - Where are areas in need of improvement? What works, what does not work?
+  - **Workstation VM Naming** (20min)
+    - Focus of discussion will be around caveats and sought goals for making decision
+      - What is the ordering of the team's goals? What are the caveats?
+    - Nina will share a few quick mockups showing ideas from spreadsheet, realized in the Qubes menu, Devices widget, and in VM windows.
+
 
 #### Ongoing agenda items to be addressed when none other are listed, above
 - Ongoing Workstation things
@@ -21,6 +27,9 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Past Meetings
+- **21 Nov 2019**
+   - Nina drafted [this GDoc](https://docs.google.com/document/d/1qcUY4nA-7jP5qSiRRdOzmE_lLJh2J5UCvRpcQa90Iwg/edit#)
+   - Rad discussion around opportunities and needs within Qubes!
 - [**31 Oct 2019**](../wiki/UX-meeting-20191031)
   - Discuss process for UX reviews of PRs
 - [**10 Oct 2019**](../wiki/UX-meeting-20191010)
