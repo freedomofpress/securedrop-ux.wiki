@@ -7,16 +7,19 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### **12 Dec 2019**
+#### **19 Dec 2019**
+¡¡¡OMG LAST MEETING OF 2019!!!
 - Agenda:
-  - **Workstation Client Delete** (30min)
+  - **Workstation Client Delete** (20min)
     - See [InVision proto](https://invis.io/FSV7J6456WJ#/397210599_Hover)
     - See design principles to evaluate against (linky tbd)
     - Where are areas in need of improvement? What works, what does not work?
-  - **Workstation VM Naming** (20min)
-    - Focus of discussion will be around caveats and sought goals for making decision
-      - What is the ordering of the team's goals? What are the caveats?
-    - Nina will share a few quick mockups showing ideas from spreadsheet, realized in the Qubes menu, Devices widget, and in VM windows.
+  - **Workstation Client Refresh/Sync buh-bye** (15min)
+    - What the client could look and behave like, with the Refresh button gone?
+      - Training users to trust the client can grab its own darn mail, without always being asked to!
+      - Status timestamp? In-progress affordance(s)? Communicating downloading and decrypting processes?
+  - **Whistleblower Advocacy Cards** (20min, Martin!)
+    - Put link here, if any... 
 
 
 #### Ongoing agenda items to be addressed when none other are listed, above
@@ -27,6 +30,8 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Past Meetings
+- **12 Dec 2019**
+  - UX kid sick, meeting canceled. :(
 - **21 Nov 2019**
    - Nina drafted [this GDoc](https://docs.google.com/document/d/1qcUY4nA-7jP5qSiRRdOzmE_lLJh2J5UCvRpcQa90Iwg/edit#)
    - Rad discussion around opportunities and needs within Qubes!
