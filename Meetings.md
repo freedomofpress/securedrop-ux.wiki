@@ -10,11 +10,10 @@ If you're new please add an introduction to the team as an agenda item. If there
 #### **19 Dec 2019**
 ¡¡¡OMG LAST MEETING OF 2019!!!
 - Agenda:
-  - **Workstation Client Delete** (20min)
+  - **Workstation Client Delete** (20min, nina)
     - See [InVision proto](https://invis.io/FSV7J6456WJ#/397210599_Hover)
-    - See design principles to evaluate against (linky tbd)
     - Where are areas in need of improvement? What works, what does not work?
-  - **Workstation Client Refresh/Sync buh-bye** (15min)
+  - **Workstation Client Refresh/Sync buh-bye** (15min, nina)
     - What the client could look and behave like, with the Refresh button gone?
       - Training users to trust the client can grab its own darn mail, without always being asked to!
       - Status timestamp? In-progress affordance(s)? Communicating downloading and decrypting processes?
