@@ -15,6 +15,8 @@ If you're new please add an introduction to the team as an agenda item. If there
     - Qubes/Phoencam puppetry demo with Allie, presenting how the Print and Export functions are currently running in the client w/in Qubes. 
   - **Launcher UX Crit rewind** (20min, nina)
     - Nina/Erik/Mickael did work yesterday, Nina's going to present w/in context of collab best practices.
+  - **Sync Widget area updates** (15min, nina)
+    - Nina/team discuss what's been done, what's remaining.
 
 
 #### Ongoing agenda items to be addressed when none other are listed, above
