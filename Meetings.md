@@ -11,10 +11,12 @@ If you're new please add an introduction to the team as an agenda item. If there
 - Agenda:
   - **UX + Dev Collab Re-center** (5min, nina)
     - We're in the final stretches of the Beta push; some props + reinforcements.
-  - **Workstation Client Print/Export** (20min, allie) _« ...if code wants to behave, which it may well not._
-    - Qubes/Phoencam puppetry demo with Allie, presenting how the Print and Export functions are currently running in the client w/in Qubes. 
+  - <strike>**Workstation Client Print/Export** (20min, allie) _« ...if code wants to behave, which it may well not._
+    - Qubes/Phoencam puppetry demo with Allie, presenting how the Print and Export functions are currently running in the client w/in Qubes.</strike> 
   - **Launcher UX Crit rewind** (20min, nina)
     - Nina/Erik/Mickael did work yesterday, Nina's going to present w/in context of collab best practices.
+    - Mickael did follow-up work yesterday, and will present screenshots.
+    - Team may provide next-steps guidance for Beta release scope.
   - **Sync Widget area updates** (15min, nina)
     - Nina/team discuss what's been done, what's remaining.
 
