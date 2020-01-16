@@ -7,18 +7,14 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### **19 Dec 2019**
-¡¡¡OMG LAST MEETING OF 2019!!!
+#### **16 Jan 2019**
 - Agenda:
-  - **Workstation Client Delete** (20min, nina)
-    - See [InVision proto](https://invis.io/FSV7J6456WJ#/397210599_Hover)
-    - Where are areas in need of improvement? What works, what does not work?
-  - **Workstation Client Refresh/Sync buh-bye** (15min, nina)
-    - What the client could look and behave like, with the Refresh button gone?
-      - Training users to trust the client can grab its own darn mail, without always being asked to!
-      - Status timestamp? In-progress affordance(s)? Communicating downloading and decrypting processes?
-  - **Whistleblower Advocacy Cards** (20min, Martin!)
-    - Put link here, if any... 
+  - **UX + Dev Collab Re-center** (5min, nina)
+    - We're in the final stretches of the Beta push; some props + reinforcements.
+  - **Workstation Client Print/Export** (20min, allie)
+    - Qubes/Phoencam puppetry demo with Allie, presenting how the Print and Export functions are currently running in the client w/in Qubes. 
+  - **Launcher UX Crit rewind** (20min, nina)
+    - Nina/Erik/Mickael did work yesterday, Nina's going to present w/in context of collab best practices.
 
 
 #### Ongoing agenda items to be addressed when none other are listed, above
