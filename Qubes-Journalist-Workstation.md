@@ -18,9 +18,9 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 > </details>
 
 ## Related project pages
-* [**SecureDrop Client (the app itself) Repo**](https://github.com/freedomofpress/securedrop-client)
+* [**SecureDrop Client (the app itself) repo**](https://github.com/freedomofpress/securedrop-client)
   * Being built in QT; incredibly rough, and slowly maturing from "proof of concept" for an Alpha phase security audit to a usable app for deployment in Q3-2019's beta pilot.
-* [**Qubes Workstation Repo**](https://github.com/freedomofpress/securedrop-workstation)
+* [**Qubes Workstation repo**](https://github.com/freedomofpress/securedrop-workstation)
   * Qubes-based SecureDrop Journalist Workstation environment for the above QT app to run on.
   * This is the code for the integration of the client with Qubes OS, including with the other required VMs.
 * [**UxR Call for Participation!**](https://securedrop.org/ux-research-cfp/)
@@ -35,8 +35,8 @@ Through use of the Qubes OS and its Virtual Machine goodness, today's dependence
 * October 2018: Design & RITE testing sprints begin
 * November 2018: Alpha released & submitted for a security audit
 * Targeting...
-  * Oct 2019: Pilot testing to begin with select customers
-  * Q2-2020: GA Release
+  * Feb 2020: Pilot testing to begin with select customers
+  * Q4-2020(?): GA Release, should pilot go smoothly
 
 ## Production Outputs + Feature Prototypes 
 * [Icons & Artwork as SVGs](https://github.com/freedomofpress/securedrop-ux/issues/17)
