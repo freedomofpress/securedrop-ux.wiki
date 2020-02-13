@@ -13,13 +13,13 @@ If you're new please add an introduction to the team as an agenda item. If there
 - Agenda:
   - **"Machine on too long" Notification** (nina)
     - [SD Workstation PR #445](https://github.com/freedomofpress/securedrop-workstation/pull/445) introduces a new 'lil notifier dialog when a computer has been continuously running for too long. 
-#### Shoutouts
-- [Excellent plain language & active voice tips sheet](https://plainlanguage.gov/resources/articles/dash-writing-tips/)
-   - All UI text and end-user facing documentation should follow the above principles. 
   - **Reply Failure**
     - Open questions/needs? Jen/Allie/Erik?
   - **Sync Behavior**
     - Open questions/needs? Jen/Allie/Erik?
+#### Shoutouts
+- [Excellent plain language & active voice tips sheet](https://plainlanguage.gov/resources/articles/dash-writing-tips/)
+   - All UI text and end-user facing documentation should follow the above principles. 
   
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
