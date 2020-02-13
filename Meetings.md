@@ -7,23 +7,20 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Next Meeting
-#### **16 Jan 2019**
-- Agenda:
-  - **UX + Dev Collab Re-center** (5min, nina)
-    - We're in the final stretches of the Beta push; some props + reinforcements.
-  - <strike>**Workstation Client Print/Export** (20min, allie) _« ...if code wants to behave, which it may well not._
-    - Qubes/Phoencam puppetry demo with Allie, presenting how the Print and Export functions are currently running in the client w/in Qubes.</strike> 
-  - **Launcher UX Crit rewind** (20min, nina)
-    - Nina/Erik/Mickael did work yesterday, Nina's going to present w/in context of collab best practices.
-    - Mickael did follow-up work yesterday, and will present screenshots.
-    - Team may provide next-steps guidance for Beta release scope.
-  - **Sync Widget area updates** (15min, nina)
-    - Nina/team discuss what's been done, what's remaining.
 
+#### **13 Feb 2020**
+![image](https://user-images.githubusercontent.com/8262612/74402239-7f2aaf80-4dd8-11ea-8411-4ea67663f4d6.png)
+- Agenda:
+  - **"Machine on too long" Notification** (nina)
+    - [SD Workstation PR #445](https://github.com/freedomofpress/securedrop-workstation/pull/445) introduces a new 'lil notifier dialog when a computer has been continuously running for too long. 
 #### Shoutouts
-- NO MIDNITE "MAKE NINA SMILE" FRONTEND TWEEKS!!!
-  - Nina will smile by imagining devs sleeping, riding motorcycles on ice-free roads, and shuttling small children around town—not unreasonable work/life balance practices. <3
-- [Qubes team asks spreadsheet](https://docs.google.com/spreadsheets/d/1Qik969rpj7eZn-rHaEbHxAANhwq5kN76FuXBwVvl8jY/edit#gid=0) (internal FPF only)
+- [Excellent plain language & active voice tips sheet](https://plainlanguage.gov/resources/articles/dash-writing-tips/)
+   - All UI text and end-user facing documentation should follow the above principles. 
+  - **Reply Failure**
+    - Open questions/needs? Jen/Allie/Erik?
+  - **Sync Behavior**
+    - Open questions/needs? Jen/Allie/Erik?
+  
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
