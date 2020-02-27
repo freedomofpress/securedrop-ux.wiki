@@ -8,15 +8,8 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 
-#### **13 Feb 2020**
-![image](https://user-images.githubusercontent.com/8262612/74402239-7f2aaf80-4dd8-11ea-8411-4ea67663f4d6.png)
-- Agenda:
-  - **"Machine on too long" Notification** (nina)
-    - [SD Workstation PR #445](https://github.com/freedomofpress/securedrop-workstation/pull/445) introduces a new 'lil notifier dialog when a computer has been continuously running for too long. 
-  - **Reply Failure**
-    - Open questions/needs? Jen/Allie/Erik?
-  - **Sync Behavior**
-    - Open questions/needs? Jen/Allie/Erik?
+#### **TBD**
+We're full-steam-ahead getting our Workstation product out the door... stay tuned for updates!
 #### Shoutouts
 - [Excellent plain language & active voice tips sheet](https://plainlanguage.gov/resources/articles/dash-writing-tips/)
    - All UI text and end-user facing documentation should follow the above principles. 
@@ -26,6 +19,9 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 ---
 ### Past Meetings
+- **13 Feb 2019**
+   - "Machine on too long" Notification 
+    - [SD Workstation PR #445](https://github.com/freedomofpress/securedrop-workstation/pull/445)
 - **12 Dec 2019**
   - UX kid sick, meeting canceled. :(
 - **21 Nov 2019**
