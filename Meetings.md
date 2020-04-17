@@ -8,20 +8,17 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 
-#### **12 March**
-_30 Minutes, reduced timebox to allow for dev heads-down time._
-
-Topic: How to prioritize what remains of the Client, to optimise for usability and user expectations management... in what little time remains? Bugs, obviously, come first. What else, though?
-- UI Polish things?
-- Text strings?
-- Export or Print stuff?
-- Expectations management misalignment between the client and users?
-  
+#### **TBD**
+_We are now rolling-out the SecureDrop Workstation as a limited pilot. This has mandated team heads-down mode, fixing bugs as they come up, etc. UX meetings to happen on a week-to-week basis, pls check Gitter for announcements or to ask questions!_ 
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- **16 Apr 2020**
+  - Qubes cut-n-paste!
+  - [**16 Apr 2020**](../wiki/UX-meeting-20200416)
+- _A few done in great haste, and then neglected to be noted for here... sorry!_
 - **13 Feb 2019**
    - "Machine on too long" Notification 
     - [SD Workstation PR #445](https://github.com/freedomofpress/securedrop-workstation/pull/445)
