@@ -15,9 +15,8 @@ _We are now rolling-out the SecureDrop Workstation as a limited pilot. This has 
 
 ---
 ### Past Meetings
-- **16 Apr 2020**
+- [**16 Apr 2020**](../wiki/UX-meeting-20200416)
   - Qubes cut-n-paste!
-  - [**16 Apr 2020**](../wiki/UX-meeting-20200416)
 - _A few done in great haste, and then neglected to be noted for here... sorry!_
 - **13 Feb 2019**
    - "Machine on too long" Notification 
