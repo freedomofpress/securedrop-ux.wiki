@@ -8,13 +8,34 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 
-#### **TBD**
-_We are now rolling-out the SecureDrop Workstation as a limited pilot. This has mandated team heads-down mode, fixing bugs as they come up, etc. UX meetings to happen on a week-to-week basis, pls check Gitter for announcements or to ask questions!_ 
+#### **09 July**
+**Getting Read/Unread's Prototype Built**
+- [UxD Prototyping Tools](https://docs.google.com/spreadsheets/d/1yTc_2pIODQCf6JZagkPu54eoUlj5aL4EpJwUeQQDltQ/edit?usp=sharing)
+  - Tears were shed, laughs were had, desks had foreheads banged on them, but Nina and Allie had some fun, anyway. 
+
+**Learning from our Users**
+- [UxR Plan](https://docs.google.com/document/d/1MrA6cLH86xqzMNfv0PvPGxsKfSGMbOBELR17TIW-q70/edit?usp=sharing)
+  - What should the focus of this study be?
+  - What are we hoping to learn?
+  - Inquiries to make, things to drill into?
+- [UxR Script](https://docs.google.com/document/d/10Gd99F2P8e6XdBSE5RHNS2o_asHOx6Z5-8nNEM1vsS0/edit?usp=sharing)
+  - Prototype link
+  - Intro to set the stage w/ participants
+  - Step-by-step guide for directing users w/ click path(s), prompts, and things to look for in observation
+  - Derivative of priorities identified in UxR Plan, above.
+
+**Critique!**
+- Etherpad TBD
+
+#### **16 July**
+_TBD_ 
 
 > Care to lend a hand with swabbing the decks on the good ship SecureDrop UX? Create a new archive page for the next meeting in the section below (if one does not yet exist), per the [meeting page template](../wiki/Meeting-template) · Link format for new meetings: `[**DD Month YYYY**](../wiki/UX-meeting-YYYYMMDD)` We could also use some help with updating the older links to MarkDown format, from WikiMedia. <3
 
 ---
 ### Past Meetings
+- [**22 Jun 2020**](https://docs.google.com/document/d/12TXpATLT33xIeWj-6kaFKkxZ9dSiRW5GOrcVl26A02Q/edit?usp=sharing)
+  - Client Read/Unread workshop
 - [**16 Apr 2020**](https://docs.google.com/document/d/1gG_Gd3b6bBYmeW8JeTfrFR9bC9MXfOlJbXMvWAGgnOg/edit?usp=sharing)
   - Qubes cut-n-paste!
 - _A few done in great haste, and then neglected to be noted for here... sorry!_
