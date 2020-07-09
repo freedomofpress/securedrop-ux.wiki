@@ -24,8 +24,9 @@ If you're new please add an introduction to the team as an agenda item. If there
   - Step-by-step guide for directing users w/ click path(s), prompts, and things to look for in observation
   - Derivative of priorities identified in UxR Plan, above.
 
-**Critique!**
+**Prototype Critique!**
 - [Etherpad](https://pad.riseup.net/p/securedrop-ux)
+  - Let's talk about how the prototype is currently setup, and provide feedback. Some structure, in Etherpad.
 
 #### **16 July**
 _TBD_ 
