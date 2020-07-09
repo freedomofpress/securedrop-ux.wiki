@@ -27,6 +27,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 **Prototype Critique!**
 - [Etherpad](https://pad.riseup.net/p/securedrop-ux)
   - Let's talk about how the prototype is currently setup, and provide feedback. Some structure, in Etherpad.
+  - Notes from our Read/Unread workshop on the 22nd, [here](https://docs.google.com/document/d/12TXpATLT33xIeWj-6kaFKkxZ9dSiRW5GOrcVl26A02Q/edit?usp=sharing).
 
 #### **16 July**
 _TBD_ 
