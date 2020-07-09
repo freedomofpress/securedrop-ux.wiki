@@ -11,7 +11,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 #### **09 July**
 **Getting Read/Unread's Prototype Built**
 - [UxD Prototyping Tools](https://docs.google.com/spreadsheets/d/1yTc_2pIODQCf6JZagkPu54eoUlj5aL4EpJwUeQQDltQ/edit?usp=sharing)
-  - Tears were shed, laughs were had, desks had foreheads banged on them, but Nina and Allie had some fun, anyway. 
+  - Tears were shed, laughs were had, desktops and foreheads collided, but Nina and Allie had fun—so, there's that. And then [a prototype](https://preview.uxpin.com/424c128901568a57cd533bafd524d5bd8b2e2d3a#/pages/130439612?mode=vidm) (that, cough, needs to be viewed in Chrome) happened! 
 
 **Learning from our Users**
 - [UxR Plan](https://docs.google.com/document/d/1MrA6cLH86xqzMNfv0PvPGxsKfSGMbOBELR17TIW-q70/edit?usp=sharing)
