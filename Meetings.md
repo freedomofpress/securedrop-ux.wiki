@@ -8,27 +8,6 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 
-#### **09 July**
-**Getting Read/Unread's Prototype Built** (15min)
-- [UxD Prototyping Tools](https://docs.google.com/spreadsheets/d/1yTc_2pIODQCf6JZagkPu54eoUlj5aL4EpJwUeQQDltQ/edit?usp=sharing)
-  - Tears were shed, laughs were had, desktops and foreheads collided, but Nina and Allie had fun—so, there's that. And then [a prototype](https://preview.uxpin.com/424c128901568a57cd533bafd524d5bd8b2e2d3a#/pages/130439612?mode=vidm) (that, cough, needs to be viewed in Chrome) happened! 
-
-**Learning from our Users** (10min)
-- [UxR Plan](https://docs.google.com/document/d/1MrA6cLH86xqzMNfv0PvPGxsKfSGMbOBELR17TIW-q70/edit?usp=sharing)
-  - What should the focus of this study be?
-  - What are we hoping to learn?
-  - Inquiries to make, things to drill into?
-- [UxR Script](https://docs.google.com/document/d/10Gd99F2P8e6XdBSE5RHNS2o_asHOx6Z5-8nNEM1vsS0/edit?usp=sharing)
-  - Prototype link
-  - Intro to set the stage w/ participants
-  - Step-by-step guide for directing users w/ click path(s), prompts, and things to look for in observation
-  - Derivative of priorities identified in UxR Plan, above.
-
-**Prototype Critique!** (35min)
-- [Etherpad](https://pad.riseup.net/p/securedrop-ux)
-  - Let's talk about how the prototype is currently setup, and provide feedback. Some structure, in Etherpad.
-  - Notes from our Read/Unread workshop on the 22nd, [here](https://docs.google.com/document/d/12TXpATLT33xIeWj-6kaFKkxZ9dSiRW5GOrcVl26A02Q/edit?usp=sharing).
-
 #### **16 July**
 _TBD_ 
 
@@ -36,6 +15,11 @@ _TBD_
 
 ---
 ### Past Meetings
+- **09 Jul 2020**
+  - [Prototype Crit,](https://docs.google.com/document/d/1mI3920Tfdelu81E7RpbEyZDivEByjyXN901J7MdAu-o/edit?usp=sharing) against...
+    - [UxR Plan](https://docs.google.com/document/d/1MrA6cLH86xqzMNfv0PvPGxsKfSGMbOBELR17TIW-q70/edit?usp=sharing)
+    - [UxR Script](https://docs.google.com/document/d/10Gd99F2P8e6XdBSE5RHNS2o_asHOx6Z5-8nNEM1vsS0/edit?usp=sharing)
+  - Updates from Allie and Nina on explorations into potential [UxD Prototyping Tools.](https://docs.google.com/spreadsheets/d/1yTc_2pIODQCf6JZagkPu54eoUlj5aL4EpJwUeQQDltQ/edit?usp=sharing)
 - [**22 Jun 2020**](https://docs.google.com/document/d/12TXpATLT33xIeWj-6kaFKkxZ9dSiRW5GOrcVl26A02Q/edit?usp=sharing)
   - Client Read/Unread workshop
 - [**16 Apr 2020**](https://docs.google.com/document/d/1gG_Gd3b6bBYmeW8JeTfrFR9bC9MXfOlJbXMvWAGgnOg/edit?usp=sharing)
