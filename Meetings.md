@@ -25,7 +25,7 @@ If you're new please add an introduction to the team as an agenda item. If there
   - Derivative of priorities identified in UxR Plan, above.
 
 **Critique!**
-- Etherpad TBD
+- [Etherpad](https://pad.riseup.net/p/securedrop-ux)
 
 #### **16 July**
 _TBD_ 
