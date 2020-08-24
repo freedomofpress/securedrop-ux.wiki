@@ -164,3 +164,4 @@ Agreement:
 - Initially we'll implement a global state
 - Interpret `is_downloaded` Boolean from the web-based JI in Client (TBD: Should "read/unread by the Client" be reflected in the JI?)
 - "Mark as unread" out of scope for now, to be considered along other user needs identified via MVP response
+- Small work session on refining acceptance criteria consistent with the above (Mickael/Allie/Erik)
