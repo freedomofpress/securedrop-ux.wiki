@@ -16,7 +16,7 @@ _TBD_
 ---
 ### Past Meetings
 - **24 August 2020**
-  - [[Meetings/2020-08-24 - Read Unread Research and Scoping]]
+  - [[Meetings 2020 08 24 (Read Unread)]]
 - **09 Jul 2020**
   - [Prototype Crit,](https://docs.google.com/document/d/1mI3920Tfdelu81E7RpbEyZDivEByjyXN901J7MdAu-o/edit?usp=sharing) against...
     - [UxR Plan](https://docs.google.com/document/d/1MrA6cLH86xqzMNfv0PvPGxsKfSGMbOBELR17TIW-q70/edit?usp=sharing)
