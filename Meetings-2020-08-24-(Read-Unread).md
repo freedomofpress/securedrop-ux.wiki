@@ -1,4 +1,4 @@
-#Read/Unread Resarch & MVP Discussion - August 24, 2020
+# Read/Unread Resarch & MVP Discussion - August 24, 2020
 ## Overview
 **Attendees: Allie, Mickael, Erik, Nina, John**
 
