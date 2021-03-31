@@ -8,7 +8,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 
-#### **2021-03-31**
+#### **2021-04-01**
 
 Overview of Qubes OS application menu usability improvements
 
