@@ -41,7 +41,7 @@
 - **Features:** Content outlining TL;DR opsec risks for sources unwilling to read more thorough documentation
 - **Link:** [InVision](https://invis.io/BYSE8QMEMTC)
 
-### SDW Client "Briefcase" Export 
+### SDW Client "Briefcase" Export (Mar 2019)
 - **For:** Team PoC
 - **Features:** Bulk export w/ a shopping-cart like feature we anti-Capitalist'd as "Briefcase"
 - **Nav Instructions:** I forgot, click & see "hot" areas highlighted.
