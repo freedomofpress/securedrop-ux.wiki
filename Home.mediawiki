@@ -1,7 +1,7 @@
 Once more, but with feeling: '''Please never post information about specific SecureDrop users''' (Sources, Journalists, or Admins) '''to this public wiki.'''
 
-== SecureDrop Prototypes Archive ==
-* [https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive Wiki Page] of noteworthy prototypes created to demonstrate functional ideas, or for user testing.
+= Prototypes Archive =
+* [https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive Wiki Page] of noteworthy prototypes created to demonstrate functional ideas for the Source UI, SecureDrop Workstation, or Journalist Web UI, or for user testing.
 
 = Contributors =
 Open, community-based software projects developing tools for humans real needs, need user-centered research and design. Compelled to contribute? Read-on, and [[Volunteer-Survey|please do!]]  
