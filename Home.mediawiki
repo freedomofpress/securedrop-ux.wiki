@@ -1,5 +1,8 @@
 Once more, but with feeling: '''Please never post information about specific SecureDrop users''' (Sources, Journalists, or Admins) '''to this public wiki.'''
 
+== SecureDrop Prototypes Archive ==
+* [https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive Wiki Page] of noteworthy prototypes created to demonstrate functional ideas, or for user testing.
+
 = Contributors =
 Open, community-based software projects developing tools for humans real needs, need user-centered research and design. Compelled to contribute? Read-on, and [[Volunteer-Survey|please do!]]  
 
@@ -39,9 +42,6 @@ Within each organization hosting an instance of SecureDrop there may be one or m
 * Advocate (profile tbd)  
 
 = Team Resources =
-== SecureDrop Prototypes Archive ==
-A "Greatest Hits" list of iterations on Source and Journalist experiences, from the past few years...
-* [https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive](Prototypes Archive Page)
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
 === Frontend Dev === 
 * [http://wave.webaim.org/ WebAim] Accessibility tool
