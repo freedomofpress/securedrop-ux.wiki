@@ -39,6 +39,9 @@ Within each organization hosting an instance of SecureDrop there may be one or m
 * Advocate (profile tbd)  
 
 = Team Resources =
+== SecureDrop Prototypes Archive ==
+A "Greatest Hits" list from the past few years...
+* [Safe Delete[ (SD Client user testing, Q1-2021)
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
 === Frontend Dev === 
 * [http://wave.webaim.org/ WebAim] Accessibility tool
