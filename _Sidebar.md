@@ -8,6 +8,7 @@
 - [Source User Profiles](https://drive.google.com/open?id=1mdbXFtLmRo_ee7RLGhoyAgfroLBc56Rv)
 
 ### Design
+- [Prototypes Archive](https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive)
 - [Active Design Tasks](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3AUxD)
 - [Qubes Workstation](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation)
 - **SD Core**
