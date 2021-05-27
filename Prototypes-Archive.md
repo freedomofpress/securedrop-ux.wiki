@@ -8,7 +8,7 @@
 
 ### Source UI "Get Codename" Page
 - **For:** Improve new source guidance
-- **Features:** Mostly just copywriting, some small design polish improvements
+- **Features:** Instructive copywriting, update colors, codname semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
 - **Link:** [InVision](https://invis.io/PSZRRKPM5U6)
  - Note: Invision has no hover states nor other animation; it's clicking between static JPGs, essentially
 
