@@ -6,6 +6,12 @@
   - 2nd, Cuddly Antelope, account
 - **Link:** [UXPin](https://preview.uxpin.com/9421d3f55e0495d6894b7c1f92fc1b2e7318c9f1)
 
+### Source UI "Get Codename" Page
+- **For:** Improve new source guidance
+- **Features:** Mostly just copywriting, some small design polish improvements
+- **Link:** [InVision](https://invis.io/PSZRRKPM5U6)
+ - Note: Invision has no hover states nor other animation; it's clicking between static JPGs, essentially
+
 ### JI Safe Delete (Dec 2020)
 - **For:** UxR study (script, tbd)
 - **Features**
