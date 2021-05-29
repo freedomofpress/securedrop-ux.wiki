@@ -44,13 +44,33 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 ### Source "Learn More" Page (Jun 2019)
 - **For:** Team PoC
 - **Features:** Content outlining TL;DR opsec risks for sources unwilling to read more thorough documentation
+- **Nav Instructions:** It's 2 InVision pages; hover over and browser back/forth arrows should appear to navigate between them
 - **Link:** [InVision](https://invis.io/BYSE8QMEMTC)
+
+### SDW Client "Failure" Scenarios (May 2019)
+- **For:** Team PoC
+- **Features:** Error "Log" visible to users, bang icon in Source Widget, 
+- **Nav Instructions:** Pink annotations at top are "hot" links; Error Log should open/close by hexabang icon in UI
+- **Link:** [InVision](https://invis.io/KXS6I4C4QA2#/365766227_Login_Open)
 
 ### SDW Client "Briefcase" Export (Mar 2019)
 - **For:** Team PoC
 - **Features:** Bulk export w/ a shopping-cart like feature we anti-Capitalist'd as "Briefcase"
 - **Nav Instructions:** I forgot, click & see "hot" areas highlighted.
 - **Link:** [InVision](https://invis.io/E7QW28V9HCU)
+
+### Source UI Design Principles
+- For: Team peeps to view on mobile devices, while looking at other prototypes on laptops
+- Features: None; literally, just writing formatted for easy consumption on a mobile phone
+- Link: [InVision](https://invis.io/FYT9048HR7T)
+
+### Early Source UI stuff (Jan 2019)
+- **For:** Team PoC
+- **Features:** A lot; many, in current Source UI, or were early suggestions that were later iterated on to get where the Source UI is, today.
+- **Nav Instructions:** Built-in; everything magenta = annotation
+- **Link:** 
+  - 1st [InVision](https://invis.io/YKR630QNP8M#/353971970_Begin)
+  - 2nd [InVision](https://invis.io/GBT3KSZ89XW)
 
 ### SDW Client (Nov 2018)
 - **For:** Early user feedback
