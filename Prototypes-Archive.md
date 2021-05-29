@@ -1,5 +1,9 @@
 ## FYI
-As prototypes created with visual prototyping tools and to demonstrate specific features or functionalities, many must be navigated exactly as prescribed—else they will break. Most imply multiple features that do not "work," while other features will work, for this same reason. [UXPin](https://www.cmscritic.com/reviews/uxpin-review-elevate-design-with-all-in-one-prototyping-and-wireframing/) prototypes are generated with React code that requires Javascript. Invision prototypes are effectively static JPGs with "hot spots" to navigate to other static JPGs. Invision Studio uses some fancy rendering something I don't know much about, but presume it requires Javascript. Enjoy!
+As prototypes created with visual prototyping tools and to demonstrate specific features or functionalities, all of the below must be navigated exactly as prescribed—else they will break. Most imply multiple features that do not "work," while other features will work, for this same reason. 
+
+[UXPin](https://www.cmscritic.com/reviews/uxpin-review-elevate-design-with-all-in-one-prototyping-and-wireframing/) prototypes are generated with React code that requires Javascript. Invision prototypes are effectively static JPGs with "hot spots" to navigate to other static JPGs. Invision Studio uses some fancy rendering something I don't know much about, but presume it requires Javascript. 
+
+Final design "mockups" are exported to Zeplin, for developers to grab font, hex, and pixel-perfect measurement values from. Yes, I really want to migrate to Figma, eventually. Figma was built to mostly support mobile workflows, however, so does not support hover states—and has vested most of its product development efforts to support things like transitions, that are helpful for consumer mobile apps. Figma also has a broken local/cloud fonts management workflow, that I hope it someday resolves.
 
 ***
 
