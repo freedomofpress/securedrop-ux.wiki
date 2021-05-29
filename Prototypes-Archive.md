@@ -1,5 +1,5 @@
 ## FYI
-As prototypes created with visual prototyping tools and to demonstrate specific features or functionalities, many must be navigated exactly as prescribed—else they will break. Most imply multiple features that do not "work," while other features will work, for this same reason. UXPin prototypes are generated with React code that requires Javascript. Invision prototypes are effectively static JPGs with "hot spots" to navigate to other static JPGs. Invision Studio uses some fancy rendering something I don't know much about, but presume it requires Javascript. Enjoy!
+As prototypes created with visual prototyping tools and to demonstrate specific features or functionalities, many must be navigated exactly as prescribed—else they will break. Most imply multiple features that do not "work," while other features will work, for this same reason. [UXPin](https://www.cmscritic.com/reviews/uxpin-review-elevate-design-with-all-in-one-prototyping-and-wireframing/) prototypes are generated with React code that requires Javascript. Invision prototypes are effectively static JPGs with "hot spots" to navigate to other static JPGs. Invision Studio uses some fancy rendering something I don't know much about, but presume it requires Javascript. Enjoy!
 
 ***
 
@@ -21,7 +21,6 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 - **For:** Improve new source guidance
 - **Features:** Instructive copywriting, update colors, codname semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
 - **Link:** [InVision](https://invis.io/PSZRRKPM5U6)
- - Note: Invision has no hover states nor other animation; it's clicking between static JPGs, essentially
 
 ### JI Safe Delete (Dec 2020)
 - **For:** UxR study (script, tbd)
