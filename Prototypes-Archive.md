@@ -1,12 +1,14 @@
 ## FYI
-As prototypes created with visual prototyping tools and to demonstrate specific features or functionalities, all of the below must be navigated exactly as prescribed—else they will break. Most imply multiple features that do not "work," while other features will work, for this same reason. 
-
-[UXPin](https://www.cmscritic.com/reviews/uxpin-review-elevate-design-with-all-in-one-prototyping-and-wireframing/) prototypes are generated with React code that requires Javascript. Invision prototypes are effectively static JPGs with "hot spots" to navigate to other static JPGs. Invision Studio uses some fancy rendering something I don't know much about, but presume it requires Javascript. 
-
-Final design "mockups" are exported to Zeplin, for developers to grab font, hex, and pixel-perfect measurement values from. Yes, I really want to migrate to Figma, eventually. Figma was built to mostly support mobile workflows, however, so does not support hover states—and has vested most of its product development efforts to support things like transitions, that are helpful for consumer mobile apps. Figma also has a broken local/cloud fonts management workflow, that I hope it someday resolves.
+As prototypes created with visual prototyping tools and to demonstrate specific features or functionalities, all of the below must be navigated exactly as prescribed—else they will break. Most imply multiple features that do not "work," while other features will work, for this same reason. More, at the end.
 
 ***
-
+### SDW Export (May 2021)
+- [Proof-Of-Concept video for research participant](https://drive.google.com/file/d/1umyWiLhj8z12YTsYtt6SRwlh41M5j8LL/view?usp=sharing)
+  - Shows option to export to a sd-sanitize vm, and what that might look like
+- ["2 Directions" video](https://drive.google.com/file/d/1cQ_xu18rKL1sUf__7EZ1V2p9Zfkl7se4/view?usp=sharing)
+  - Shows two options...
+    - One, to allow users to choose from a simple "VM/USB" binary in the Client, and then to pick the VM in the Qubes qrexec dialog.
+    - Two, to allow users to choose either "USB" or from any VMs tagged to show-up in the Client menu—showing users a qrexec dialog with no options in the dropdown.
 ### SDW Safe Delete (Apr 2021)
 - **For:** UxR study 
 - **Features:** Safe Delete from JI, mirrored in Client; "tear" pattern, muted-lilac overlays & cubes spinner
@@ -87,3 +89,10 @@ Final design "mockups" are exported to Zeplin, for developers to grab font, hex,
   - Click into Reply Pane to see "ideas pu-pu-platter" screen w/ Trash Can, Notepad, Waterline, and lots of other implied options
 - **Nav Instructions:** I forgot, click & see "hot" areas highlighted.
 - **Link:** [InVision](https://invis.io/ZWOIRDBDVUM#/324964287_BOOT)
+
+***
+
+
+[UXPin](https://www.cmscritic.com/reviews/uxpin-review-elevate-design-with-all-in-one-prototyping-and-wireframing/) prototypes are generated with React code that requires Javascript. Invision prototypes are effectively static JPGs with "hot spots" to navigate to other static JPGs. Invision Studio uses some fancy rendering something I don't know much about, but presume it requires Javascript. 
+
+Final design "mockups" are exported to Zeplin, for developers to grab font, hex, and pixel-perfect measurement values from. Yes, I really want to migrate to Figma, eventually. Figma was built to mostly support mobile workflows, however, so does not support hover states—and has vested most of its product development efforts to support things like transitions, that are helpful for consumer mobile apps. Figma also has a broken local/cloud fonts management workflow, that I hope it someday resolves.
