@@ -5,7 +5,7 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 ### Source UI "New User" Experience (2021)
 - **For:** Improve new source guidance
 - **Features:** Instructive copywriting, update colors, codname semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
-- **Links:** [InVision (Jan)](https://invis.io/PSZRRKPM5U6) · [InVision (Jun)](https://invis.io/ZH115V9DERP2)
+- **Links:** [InVision (Jun)](https://invis.io/ZH115V9DERP2) · [InVision (Jan)](https://invis.io/PSZRRKPM5U6)
 
 ### SDW Client Export (May 2021)
 - [Proof-Of-Concept video for research participant](https://drive.google.com/file/d/1umyWiLhj8z12YTsYtt6SRwlh41M5j8LL/view?usp=sharing)
