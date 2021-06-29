@@ -23,10 +23,10 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 - **Navigation Instructions:** hover over screen on-click. Invision UI arrows will overlay the screen on each side; use these to navigate. No "hot spots" on screen.
 - **Link:** [InVision](https://invis.io/82112K7OQ5VU)
 
-### Source UI "Get Codename" Page (Jan 2021)
+### Source UI "New User" Experience (2021)
 - **For:** Improve new source guidance
 - **Features:** Instructive copywriting, update colors, codname semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
-- **Link:** [InVision](https://invis.io/PSZRRKPM5U6)
+- **Links:** [InVision (Jan)](https://invis.io/PSZRRKPM5U6) · [InVision (Jun)](https://invis.io/ZH115V9DERP2)
 
 ### JI Safe Delete (Dec 2020)
 - **For:** UxR study (script, tbd)
