@@ -2,14 +2,19 @@
 As prototypes created with visual prototyping tools and to demonstrate specific features or functionalities, all of the below must be navigated exactly as prescribed—else they will break. Most imply multiple features that do not "work," while other features will work, for this same reason. More, at the end.
 
 ***
-### SDW Export (May 2021)
+### Source UI "New User" Experience (2021)
+- **For:** Improve new source guidance
+- **Features:** Instructive copywriting, update colors, codname semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
+- **Links:** [InVision (Jan)](https://invis.io/PSZRRKPM5U6) · [InVision (Jun)](https://invis.io/ZH115V9DERP2)
+
+### SDW Client Export (May 2021)
 - [Proof-Of-Concept video for research participant](https://drive.google.com/file/d/1umyWiLhj8z12YTsYtt6SRwlh41M5j8LL/view?usp=sharing)
   - Shows option to export to a sd-sanitize vm, and what that might look like
 - ["2 Directions" video](https://drive.google.com/file/d/1cQ_xu18rKL1sUf__7EZ1V2p9Zfkl7se4/view?usp=sharing)
   - Shows two options...
     - One, to allow users to choose from a simple "VM/USB" binary in the Client, and then to pick the VM in the Qubes qrexec dialog.
     - Two, to allow users to choose either "USB" or from any VMs tagged to show-up in the Client menu—showing users a qrexec dialog with no options in the dropdown.
-### SDW Safe Delete (Apr 2021)
+### SDW Client Safe Delete (Apr 2021)
 - **For:** UxR study 
 - **Features:** Safe Delete from JI, mirrored in Client; "tear" pattern, muted-lilac overlays & cubes spinner
 - **Navigation Instructions**
@@ -17,18 +22,13 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
   - 2nd, Cuddly Antelope, account
 - **Link:** [UXPin](https://preview.uxpin.com/9421d3f55e0495d6894b7c1f92fc1b2e7318c9f1)
 
-### SDW Tagging (Jan 2021)
+### SDW Client Tagging (Jan 2021)
 - **For:** Team PoC (no idea why this was requested, I'd honestly forgotten about it!)
 - **Features:** Journalist ID tagging, Source tagging, googly-eyes "seen by"
 - **Navigation Instructions:** hover over screen on-click. Invision UI arrows will overlay the screen on each side; use these to navigate. No "hot spots" on screen.
 - **Link:** [InVision](https://invis.io/82112K7OQ5VU)
 
-### Source UI "New User" Experience (2021)
-- **For:** Improve new source guidance
-- **Features:** Instructive copywriting, update colors, codname semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
-- **Links:** [InVision (Jan)](https://invis.io/PSZRRKPM5U6) · [InVision (Jun)](https://invis.io/ZH115V9DERP2)
-
-### JI Safe Delete (Dec 2020)
+### Journalist Web UI: Safe Delete (Dec 2020)
 - **For:** UxR study (script, tbd)
 - **Features**
   - MClemens: (tbd)
@@ -41,12 +41,12 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 - **Nav Instructions:** It's just 2 pages. :)
 - **Link:** [InVision](https://invis.io/29ZFGN4JFKH)
 
-### Read/Unread (Jul 2020)
+### SDW Client Read/Unread (Jul 2020)
 - **For:** UxR study (script, tbd)
 - **Features Shown:** Read/Unread (auto), Mark Read/Unread, Muting, View Filters, User Guide, Seen By
 - **Link:** [UXPin](https://preview.uxpin.com/424c128901568a57cd533bafd524d5bd8b2e2d3a#/pages/130439612)
 
-### Source "Learn More" Page (Jun 2019)
+### Source UI: "Learn More" Page (Jun 2019)
 - **For:** Team PoC
 - **Features:** Content outlining TL;DR opsec risks for sources unwilling to read more thorough documentation
 - **Nav Instructions:** It's 2 InVision pages; hover over and browser back/forth arrows should appear to navigate between them
