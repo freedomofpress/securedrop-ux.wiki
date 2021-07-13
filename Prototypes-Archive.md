@@ -20,7 +20,7 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 - **Navigation Instructions**
   - 1st, Benign Artichoke, files/messages
   - 2nd, Cuddly Antelope, account
-- **Link:** [UXPin](https://preview.uxpin.com/9421d3f55e0495d6894b7c1f92fc1b2e7318c9f1)
+- **Links:** [UXPin](https://preview.uxpin.com/9421d3f55e0495d6894b7c1f92fc1b2e7318c9f1) · [InVision](https://invis.io/6210SXNFEVWJ)
 
 ### SDW Client Tagging (Jan 2021)
 - **For:** Team PoC (no idea why this was requested, I'd honestly forgotten about it!)
