@@ -16,7 +16,7 @@ _Source UI: today's topics are working towards making progress on [#91](https://
   - Kickoff workshop with first synchronous half-hour spent working as a group.
   - At the 35min mark (not a second later or sooner) the workshop will cease as a synchronous activity.
   - Continue working in breakout synchronous-groups or asynchronously, to iterate until satisfaction.
-  - Monday PM or Tuesday AM, those interested will re-convene to agree upon a solution to build for the forthcoming research.
+  - Monday PM or Tuesday AM, those interested will re-convene to complete a design solution to build for the forthcoming research.
 
 ---
 ### Past Meetings
