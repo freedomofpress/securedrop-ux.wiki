@@ -1,5 +1,5 @@
 # UX Meetings
-Come and join our weekly conversation and/or crit, on all things user experience for SecureDrop!
+Come and join our bi-weekly conversation and/or design review, on all things user experience for SecureDrop!
 
 **Thursdays 17:30 UTC**, at https://meet.google.com/ekb-kkhf-mrk
 
@@ -8,9 +8,15 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 
-#### **2021-04-01**
+#### **2021-07-22**
 
-Overview of Qubes OS application menu usability improvements
+_Source UI: today's topics are working towards making progress on [#116](https://github.com/freedomofpress/securedrop-ux/issues/116) and solving for [#91](https://github.com/freedomofpress/securedrop-ux/issues/91)_
+- Discuss: forthcoming Source UI research (15 min)
+- Workshop: Co-design the New Source experience (35 min)
+  - Kickoff workshop with first synchronous half-hour spent working as a group.
+  - At the 35min mark (not a second later or sooner) the workshop will cease as a synchronous activity.
+  - Continue working in breakout synchronous-groups or asynchronously, to iterate until satisfaction.
+  - Monday PM or Tuesday AM, those interested will re-convene to agree upon a solution to build for the forthcoming research.
 
 ---
 ### Past Meetings
