@@ -8,7 +8,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 
-#### **2021-07-22**
+#### **22 Jul 2021**
 
 _Source UI: today's topics are working towards making progress on [#116](https://github.com/freedomofpress/securedrop-ux/issues/116) and solving for [#91](https://github.com/freedomofpress/securedrop-ux/issues/91)_
 - Discuss: forthcoming Source UI research (15 min)
