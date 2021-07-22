@@ -13,7 +13,7 @@
 - [Active Design Tasks](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3AUxD)
 - [Qubes Workstation](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation)
 - **SD Core**
-  - [Design Principles](https://github.com/freedomofpress/securedrop-ux/wiki/SUI--1.0.1-Design-Principles)
+  - [Design Principles](https://invis.io/FYT9048HR7T)
     - _Drafted for SUI, adapt as needed_
   - [Styleguide DRAFT for SUI](https://github.com/freedomofpress/securedrop-ux/wiki/Styleguide:-SecureDrop-Web)
     - _Will move over to SD repo when completed_
