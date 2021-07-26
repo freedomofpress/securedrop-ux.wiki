@@ -16,7 +16,7 @@ _Source UI workshop continuation_
 ---
 ### Past Meetings
 - **22 July 2021**
-  - [[Meetings 2021 07 21 (Source UI Workshop)]]
+  - _Nina presents "How I solve UX problems" in GSlides deck, and then team co-design workshop on Source UI "Generate" page in Figma._ 
     - [Figma file](https://www.figma.com/file/kktYZG5GSyNYVgh5FklHsP/SourceUI%E2%80%94TeamWorkshop?node-id=0%3A1)
     - [UX Problem Solving Framework](https://docs.google.com/presentation/d/1sjfm-BbfVuvJBgSrMEg-dbWXzgLzlYM3Rx_gD9Yxfv0/edit?usp=sharing)
 - **24 August 2020**
