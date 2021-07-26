@@ -8,18 +8,17 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 
-#### **22 Jul 2021**
+#### **12 Aug 2021**
 
-_Source UI: today's topics are working towards making progress on [#91](https://github.com/freedomofpress/securedrop-ux/issues/91) and solving for [#116](https://github.com/freedomofpress/securedrop-ux/issues/116)_
-- Discuss: forthcoming Source UI research (15 min)
-- Workshop: Co-design the New Source experience (35 min)
-  - Kickoff workshop with first synchronous half-hour spent working as a group.
-  - At the 35min mark (not a second later or sooner) the workshop will cease as a synchronous activity.
-  - Continue working in breakout synchronous-groups or asynchronously, to iterate until satisfaction.
-  - Monday PM or Tuesday AM, those interested will re-convene to complete a design solution to build for the forthcoming research.
+_Source UI workshop continuation_
+
 
 ---
 ### Past Meetings
+- **22 July 2021**
+  - [[Meetings 2021 07 21 (Source UI Workshop)]]
+    - [Figma file](https://www.figma.com/file/kktYZG5GSyNYVgh5FklHsP/SourceUI%E2%80%94TeamWorkshop?node-id=0%3A1)
+    - [UX Problem Solving Framework](https://docs.google.com/presentation/d/1sjfm-BbfVuvJBgSrMEg-dbWXzgLzlYM3Rx_gD9Yxfv0/edit?usp=sharing)
 - **24 August 2020**
   - [[Meetings 2020 08 24 (Read Unread)]]
 - **09 Jul 2020**
