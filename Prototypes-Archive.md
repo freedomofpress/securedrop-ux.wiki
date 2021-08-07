@@ -46,6 +46,12 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 - **Features Shown:** Read/Unread (auto), Mark Read/Unread, Muting, View Filters, User Guide, Seen By
 - **Link:** [UXPin](https://preview.uxpin.com/424c128901568a57cd533bafd524d5bd8b2e2d3a#/pages/130439612)
 
+### SDW Client "Export" OG (August 2019)
+- **For:** Team PoC
+- **Features:** Flow-chart at beginning of flow, lots of fun tidbits since de-scoped or done differently 
+- **Nav Instructions:** Click on yellow shapes in upper-right to go back to flow chart; pink arrow, to go forward if no hot spots.
+- **Link:** [InVision](https://projects.invisionapp.com/d/main#/console/17793877/368971639/preview)
+
 ### Source UI: "Learn More" Page (Jun 2019)
 - **For:** Team PoC
 - **Features:** Content outlining TL;DR opsec risks for sources unwilling to read more thorough documentation
