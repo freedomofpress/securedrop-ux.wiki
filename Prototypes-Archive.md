@@ -89,6 +89,12 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 - **Nav Instructions:** I forgot, click around—some fun animations I'd forgotten about!
 - **Link:** [InVision Studio](https://projects.invisionapp.com/prototype/IWS-v16-cjpbsrq2k00gb6j0167b1lau0)
 
+### SDW Client (Oct/Nov 2019)
+- **For:** Early user feedback
+- **Features:** Devices widget how-to wizard, download/decrypt, open dvm
+- **Nav Instructions:** Click through the initial Muybridge photo screens that were created only to orient users through the prototype as a simulation of motion.
+- **Link:** [InVision](https://projects.invisionapp.com/d/main?origin=v7#/projects/prototypes/16066412)
+
 ### SDW Client (Oct 2018)
 - **For:** Early user feedback on 
 - **Features:** Demonstrates Qubes boot, online/offline, login
