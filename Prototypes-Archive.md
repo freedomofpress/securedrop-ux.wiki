@@ -8,9 +8,9 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 - **Links:** [InVision (Jun)](https://invis.io/ZH115V9DERP2) · [InVision (Jan)](https://invis.io/PSZRRKPM5U6)
 
 ### SDW Client Export (May 2021)
-- [Proof-Of-Concept video for research participant](https://drive.google.com/file/d/1umyWiLhj8z12YTsYtt6SRwlh41M5j8LL/view?usp=sharing)
+- [Proof-Of-Concept video](https://drive.google.com/file/d/1umyWiLhj8z12YTsYtt6SRwlh41M5j8LL/view?usp=sharing) (for research participant; shows only one direction)
   - Shows option to export to a sd-sanitize vm, and what that might look like
-- ["2 Directions" video](https://drive.google.com/file/d/1cQ_xu18rKL1sUf__7EZ1V2p9Zfkl7se4/view?usp=sharing)
+- ["2 Directions" video](https://drive.google.com/file/d/1cQ_xu18rKL1sUf__7EZ1V2p9Zfkl7se4/view?usp=sharing) (shared with team)
   - Shows two options...
     - One, to allow users to choose from a simple "VM/USB" binary in the Client, and then to pick the VM in the Qubes qrexec dialog.
     - Two, to allow users to choose either "USB" or from any VMs tagged to show-up in the Client menu—showing users a qrexec dialog with no options in the dropdown.
