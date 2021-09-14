@@ -4,8 +4,14 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 ***
 ### Source UI "New User" Experience (2021)
 - **For:** Improve new source guidance
-- **Features:** Instructive copywriting, update colors, codname semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
-- **Links:** [InVision (Jun)](https://invis.io/ZH115V9DERP2) · [InVision (Jan)](https://invis.io/PSZRRKPM5U6)
+- *2.2.0 Proposed*
+  - **Features:** Instructive copywriting, update colors, codname semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
+  - **Links:** [InVision Team Workshop (Aug 2021) Synthesis](https://invis.io/FX11PDLYU96N#/458294396_IndexMoarSimplified_-_OneDotOh)    
+    - Earlier: [InVision (Jun)](https://invis.io/ZH115V9DERP2) · [InVision (Jan)](https://invis.io/PSZRRKPM5U6)
+- *Longer Term*
+  - **Features:** Rethink Source UI flow to prioritize intuitive ordering of information and broader usability needs (eg: change it up!)
+    - Passphrase before Submit?; `:active` on Submit button; more common text/upload boxes stacking; room for multi-files queued for upload to be listed; Replies?; Single page app?; Kev's "1-2-3 Punch" idea w/ customizable instructions on 1st page?
+  - **Link:** [InVision PostPass (Sep 2021)](https://invis.io/FA11PDGNZDCV) ·  *InVision 1-2-3 Punch (tbd)*
 
 ### SDW Client Export (May 2021)
 - [Proof-Of-Concept video](https://drive.google.com/file/d/1umyWiLhj8z12YTsYtt6SRwlh41M5j8LL/view?usp=sharing) (for research participant; shows only one direction)
