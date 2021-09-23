@@ -11,7 +11,7 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 - *Longer Term*
   - **Features:** Rethink Source UI flow to prioritize intuitive ordering of information and broader usability needs (eg: change it up!)
     - Passphrase before Submit?; `:active` on Submit button; more common text/upload boxes stacking; room for multi-files queued for upload to be listed; Replies?; Single page app?; Kev's "1-2-3 Punch" idea w/ customizable instructions on 1st page?
-  - **Link:** [InVision PostPass (Sep 2021)](https://invis.io/FA11PDGNZDCV) ·  *InVision 1-2-3 Punch (tbd)*
+  - **Link:** [InVision Inverted Flow (Sep 2021)](https://invis.io/FA11PDGNZDCV) ·  *InVision 1-2-3 Punch (tbd)*
 
 ### SDW Client Export (May 2021)
 - [Proof-Of-Concept video](https://drive.google.com/file/d/1umyWiLhj8z12YTsYtt6SRwlh41M5j8LL/view?usp=sharing) (for research participant; shows only one direction)
