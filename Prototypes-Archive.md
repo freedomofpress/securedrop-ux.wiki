@@ -5,13 +5,11 @@ As prototypes created with visual prototyping tools and to demonstrate specific 
 ### Source UI "New User" Experience (2021)
 - **For:** Improve new source guidance
 - *2.2.0 Proposed*
-  - **Features:** Instructive copywriting, update colors, codname semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
-  - **Links:** [InVision Team Workshop (Aug 2021) Synthesis](https://invis.io/FX11PDLYU96N#/458294396_IndexMoarSimplified_-_OneDotOh)    
-    - Earlier: [InVision (Jun)](https://invis.io/ZH115V9DERP2) · [InVision (Jan)](https://invis.io/PSZRRKPM5U6)
-- *Longer Term*
-  - **Features:** Rethink Source UI flow to prioritize intuitive ordering of information and broader usability needs (eg: change it up!)
-    - Passphrase before Submit?; `:active` on Submit button; more common text/upload boxes stacking; room for multi-files queued for upload to be listed; Replies?; Single page app?; Kev's "1-2-3 Punch" idea w/ customizable instructions on 1st page?
-  - **Link:** [InVision Inverted Flow (Sep 2021)](https://invis.io/FA11PDGNZDCV) ·  *InVision 1-2-3 Punch (tbd)*
+  - **Features (Flow Inversion):** Rethink Source UI flow to prioritize intuitive ordering of information and broader usability needs. Wd result in code simplification and potentially improve codename/passphrase comprehension.
+    - Passphrase as receipt; GPG stuff behind hide/show div triggered by graphic link; `:active` on Submit button; more common text/upload boxes stacking; room for multi-files queued for upload to be listed; 1 file at a time clarified, until then; Replies moved to top. Single page app idea + Kev's "1-2-3 Punch" idea w/ customizable instructions on 1st page, yet to explore. 
+   - **Links:** [Figma! (Oct 2021)](https://www.figma.com/proto/AHHIWMYmggdK7fTt3RvG4T/SUI_FlowInversion?page-id=0%3A1&node-id=0%3A2&viewport=241%2C48%2C1&scaling=min-zoom&starting-point-node-id=0%3A36) · [InVision (Sep 2021)](https://invis.io/FA11PDGNZDCV) 
+  - **Features (Current Flow):** Instructive copywriting, update colors, codename semiotics (lock), codename widget on "Submit" page, Source UI design principles, footer update w/ links
+  - **Links:** [[InVision Team Workshop (Aug 2021) Synthesis](https://invis.io/FX11PDLYU96N#/458294396_IndexMoarSimplified_-_OneDotOh), [InVision (Jun)](https://invis.io/ZH115V9DERP2) · [InVision (Jan)](https://invis.io/PSZRRKPM5U6)
 
 ### SDW Client Export (May 2021)
 - [Proof-Of-Concept video](https://drive.google.com/file/d/1umyWiLhj8z12YTsYtt6SRwlh41M5j8LL/view?usp=sharing) (for research participant; shows only one direction)
