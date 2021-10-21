@@ -21,7 +21,7 @@ process burden of composing their own content & coding their own page—especial
     - Encryption key _not_ as downloadable .asc but instead as copy/paste'able text from a single hide/show div.
 - 2.1 has been released—next steps to get this into either testing, a limited pilot, or both?
   - Pilot value would be to generate concrete metrics to socialize to newsrooms around spam & codename incident reduction.
-If we have time:
+- If we have time:
   - Landing Page [design iteration updated](https://www.figma.com/proto/h2HXXdNtTcWK3bk1sK6q5H/NYWorld?page-id=8%3A99&node-id=8%3A294&viewport=241%2C48%2C0.25&scaling=min-zoom&starting-point-node-id=8%3A294), per above learnings.
     - Goal: To eventually share in the docs a downloadable HTML/CSS package, validated by 2 rounds of testing. Also to spare newsrooms the 
 
