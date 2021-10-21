@@ -11,8 +11,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 #### **21 Oct 2021**
 - Source UI Research Findings
   - Deep-dive revisit resulted in [report](https://docs.google.com/document/d/1YCpW8vNsu33tHB6_jDXrdlauC8y01AEbGX7h1PiKMsA/edit?usp=sharing) and completed [spreadsheet synthesis](https://docs.google.com/spreadsheets/d/1Dk7f9bCm9HPAfZk_jHlTNPOvfL3CzAGDmYhCGSCLrQE/edit?usp=sharing).
-  - Landing Page [design iteration updated](https://www.figma.com/proto/h2HXXdNtTcWK3bk1sK6q5H/NYWorld?page-id=8%3A99&node-id=8%3A294&viewport=241%2C48%2C0.25&scaling=min-zoom&starting-point-node-id=8%3A294), per above learnings.
-    - Goal: To eventually share in the docs a downloadable HTML/CSS package, validated by 2 rounds of testing. Also to spare newsrooms the process burden of composing their own content & coding their own page—especially as lone-soldier IT folks have proven to be more normal than not.
+process burden of composing their own content & coding their own page—especially as lone-soldier IT folks have proven to be more normal than not.
 - Source UI Next Steps
   - ["Flow Inversion" direction](https://www.figma.com/proto/AHHIWMYmggdK7fTt3RvG4T/SI_FlowInversion?page-id=0%3A1&node-id=0%3A2&viewport=241%2C48%2C0.12&scaling=min-zoom&starting-point-node-id=0%3A2) by Nina to demonstrate:
     - Successful first submission
@@ -22,7 +21,9 @@ If you're new please add an introduction to the team as an agenda item. If there
     - Encryption key _not_ as downloadable .asc but instead as copy/paste'able text from a single hide/show div.
 - 2.1 has been released—next steps to get this into either testing, a limited pilot, or both?
   - Pilot value would be to generate concrete metrics to socialize to newsrooms around spam & codename incident reduction.
-
+If we have time:
+  - Landing Page [design iteration updated](https://www.figma.com/proto/h2HXXdNtTcWK3bk1sK6q5H/NYWorld?page-id=8%3A99&node-id=8%3A294&viewport=241%2C48%2C0.25&scaling=min-zoom&starting-point-node-id=8%3A294), per above learnings.
+    - Goal: To eventually share in the docs a downloadable HTML/CSS package, validated by 2 rounds of testing. Also to spare newsrooms the 
 
 
 ---
