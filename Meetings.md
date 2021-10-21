@@ -11,6 +11,7 @@ If you're new please add an introduction to the team as an agenda item. If there
 #### **21 Oct 2021**
 - (5-10min) **GlobalLeaks UxR Share-Out**
   - Allie, Nina, and Conor met with Ngoc from Simply Secure, for a share-out of what their team learned from working with GlobalLeaks.
+  - Majority of their work was on Admin/Journo UI experience(s); only friends & family evaluation w/ SI
   - [Report here](https://raw.githubusercontent.com/simplysecure/resources/master/documentation/GlobaLeaks%20Report_May%202020.pdf)
 - (5-10min) **Source UI UxR Findings**
   - Deep-dive revisit resulted in [report](https://docs.google.com/document/d/1YCpW8vNsu33tHB6_jDXrdlauC8y01AEbGX7h1PiKMsA/edit?usp=sharing) and completed [spreadsheet synthesis](https://docs.google.com/spreadsheets/d/1Dk7f9bCm9HPAfZk_jHlTNPOvfL3CzAGDmYhCGSCLrQE/edit?usp=sharing).
