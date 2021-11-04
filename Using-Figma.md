@@ -4,14 +4,34 @@ Figma is a tool we are working our way into, for UX/dev collaboration. In order 
 2. Accept the invite, create creds, yadda yadda.
 3. Go to [Figma.com](http://www.figma.com) to log in.
 4. Once logged-in, your view should mimic the UI shown below.
-
-![FigmaGuide](https://user-images.githubusercontent.com/8262612/140416462-bfb23469-2424-4001-9e61-f29d3e1d919e.png)
+5. All "Projects" have README files. Please find and read before diving into any files for edits.
+![figmaagain](https://user-images.githubusercontent.com/8262612/140421011-3b9d5500-807c-4fd9-ab03-b65cf255fcd6.png)
 
 ## FAQ
 **Q:** This is great! How can I provide feeback to what I'm seeing?
-**A:** Hooray! Click on the speech-bubble UI widget in the top bar, and leave a comment. If you @ whomevers attention you want, they'll get a notification. Just like GitHub, but with fruit metaphors instead of confusing flatware/arbory/traffic metaphors.
+<br/><b>A:</b> Hooray! Click on the speech-bubble UI widget in the top bar, and leave a comment. If you @ whomevers attention you want, they'll get a notification. Just like GitHub, but with fruit metaphors instead of confusing flatware/arbory/traffic metaphors.
 
 **Q:** I can't find any of the editing controls.
-**A:** If you clicked on a link in an issue, or for a prototype, and it looks like the below—you're only looking at the prototype. Log in as explained above, and you will see the SecureDrop project.
+<br/><b>A:</b>If you clicked on a link in an issue, or for a prototype, and it looks like the below—you're only looking at the prototype. Log in as explained above, and you will see the SecureDrop project.
 ![FigmaProto](https://user-images.githubusercontent.com/8262612/140418594-cf8c60b7-27b1-4ada-9fab-7529f6ec4575.png)
+
+
+**Q:** I still can't find any of the editing controls!
+<br/><b>A:</b> When you're logged in they should be to the far right in a column. 
+<details><summary>Check it out...</summary>
+In the far right column there is a big 'ol panel. It has 3 tabs at the top, "Design," "Prototype," and "Inspect."
+If you need to troubleshoot a prototype, look at things with the "Prototype" tab selected.
+If you want to edit text or make new shapes or change colors and stuff, have the "Design" tab selected.
+If you're looking for CSS values or measurements, have the "Inspection" tab selected. 
+<img width="1384" alt="Screen Shot 2021-11-04 at 2 19 33 PM" src="https://user-images.githubusercontent.com/8262612/140422106-2e084a77-2d2d-478b-98a6-c019bd146c26.png">
+<img width="1431" alt="Screen Shot 2021-11-04 at 2 20 13 PM" src="https://user-images.githubusercontent.com/8262612/140422110-7f9346b5-3c52-4b41-8214-775b0bd5f63d.png">
+<img width="1431" alt="Screen Shot 2021-11-04 at 2 20 33 PM" src="https://user-images.githubusercontent.com/8262612/140422114-5e1ef5dc-69a6-40c6-b08a-459516abd46e.png">
+</details>
+
+**Q:** How can I get back to that groovy picker page with all the SecureDrop projects on it?
+<br/><b>A:</b> Navigating their usability-challenged web UI is how! Sorry this part of things stinks so much. Hoping they get a Linux client, soon. (sighs) see screenshot. May The Force be with you!
+
+<img width="746" alt="Screen Shot 2021-11-04 at 2 18 20 PM" src="https://user-images.githubusercontent.com/8262612/140422098-03401af7-4be8-4737-9112-d9284dab283a.png">
+
+
 
