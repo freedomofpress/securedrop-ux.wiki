@@ -8,6 +8,7 @@
 - [Source User Profiles](https://drive.google.com/open?id=1mdbXFtLmRo_ee7RLGhoyAgfroLBc56Rv)
 
 ### Design
+- [Figma Guide](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma)
 - [Prototypes Archive](https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive)
   - Random things by nina, over the months and through the iterations
 - [Active Design Tasks](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3AUxD)
