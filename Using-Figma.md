@@ -4,7 +4,7 @@ Figma is a tool we are working our way into, for UX/dev collaboration. In order 
 2. Accept the invite, create creds, yadda yadda.
 3. Go to [Figma.com](http://www.figma.com) to log in.
 4. Once logged-in, your view should mimic the UI shown below.
-5. All "Projects" have README files. Please find and read before diving into any files for edits.
+5. All "Projects" have README files; named README and showing as giant pink rectangles with white text, in the preview. Please find and read before diving into any files for edits.
 ![figmaagain](https://user-images.githubusercontent.com/8262612/140421011-3b9d5500-807c-4fd9-ab03-b65cf255fcd6.png)
 
 ## FAQ
