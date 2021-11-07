@@ -8,11 +8,19 @@ Figma is a tool we are working our way into, for UX/dev collaboration. In order 
 ![figmaagain](https://user-images.githubusercontent.com/8262612/140421011-3b9d5500-807c-4fd9-ab03-b65cf255fcd6.png)
 
 ## FAQ
-**Q:** This is great! How can I provide feeback to what I'm seeing?
+**Q:** This is great! How can I provide feedback to what I'm seeing?
 <br/><b>A:</b> Hooray! Click on the speech-bubble UI widget in the top bar, and leave a comment. If you @ whomevers attention you want, they'll get a notification. Just like GitHub, but with fruit metaphors instead of confusing flatware/arbory/traffic metaphors.
 
+**Q:** I find the comments hard to follow—halp?
+<br/><b>A:</b> It's not just you—they kinda are! Some tips: Whenever there's a red-dot on the speech bubble on left of the top-bar, you have unseen comments. Likewise, new comments are always shown at the bottom of a thread. So, you kinda have to hunt for them. Look for the red dots. When there's a red dot at the top of the far right panel or on the bubble at the top left, you have unseen comments. Each comment thread is numbered, too—so the big numbers next to the dots, are those numbers. Not the number of comments on each thread.<details><summary>Check it out...</summary>
+<br/>
+Comment `#3` and `#5` are shown, below. Comment `#5` has one reply, and Comment `#3` has three replies. Comments with comments, it confusing! <br/>
+<img width="300" align="top" alt="you got comments" src="https://user-images.githubusercontent.com/8262612/140657300-015fff4d-21f0-4e7d-bc68-baa223ff1f60.png">
+<img width="400" align="top" alt="comments thread" src="https://user-images.githubusercontent.com/8262612/140658708-813d2475-15c2-4186-b255-ab63a9835ec1.png">
+
+
 **Q:** I can't find any of the editing controls.
-<br/><b>A:</b>If you clicked on a link in an issue, or for a prototype, and it looks like the below—you're only looking at the prototype. Log in as explained above, and you will see the SecureDrop project.
+<br/><b>A:</b> If you clicked on a link in an issue, or for a prototype, and it looks like the below—you're only looking at the prototype. Log in as explained above, and you will see the SecureDrop project.
 ![FigmaProto](https://user-images.githubusercontent.com/8262612/140418594-cf8c60b7-27b1-4ada-9fab-7529f6ec4575.png)
 
 
