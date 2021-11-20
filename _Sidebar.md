@@ -4,8 +4,8 @@
   - _Really, we need help from practitioners around the world!_
 
 ### Users
-- [Who Uses SecureDrop](https://github.com/freedomofpress/securedrop-ux/wiki#SecureDrop_Users)
-- [Source User Profiles](https://drive.google.com/open?id=1mdbXFtLmRo_ee7RLGhoyAgfroLBc56Rv)
+- [Who Uses SecureDrop](https://github.com/freedomofpress/securedrop-ux/wiki/Users)
+- Personas, service design, and more!
 
 ### Design
 - [Figma Guide](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma)
