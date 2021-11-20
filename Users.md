@@ -23,20 +23,19 @@ Unfortunately, FOSS has yet to make itself known in the Service Design realm—s
 </details>
 
 ## Front-stage (Source) Users
+  - [Source User Profiles (below) PDF](https://drive.google.com/open?id=1mdbXFtLmRo_ee7RLGhoyAgfroLBc56Rv)
+  - [Source Persona: Karen](https://drive.google.com/open?id=1OeVT5_iiwVROHnjkF8gNxlui2zottLQr)
+  - [Source Research Preso](https://drive.google.com/open?id=1cBsLkW1wTGV5KTvJD2ST8yRrVET4Lw37)
+![SDpersonas022](https://user-images.githubusercontent.com/8262612/142741585-6c8062b1-099b-4f91-ad1d-e7e24cb7e46f.png)
 
-  - [Source User Profiles](https://drive.google.com/open?id=1mdbXFtLmRo_ee7RLGhoyAgfroLBc56Rv)
-  - [Source Persona:
-    Karen](https://drive.google.com/open?id=1OeVT5_iiwVROHnjkF8gNxlui2zottLQr)
-  - [Source Research
-    Preso](https://drive.google.com/open?id=1cBsLkW1wTGV5KTvJD2ST8yRrVET4Lw37)
 
 ## Backstage (Newsroom) Users
-
+![BackstageSD](https://user-images.githubusercontent.com/8262612/142741345-229bc8b6-1cf0-42bc-adbf-89098742b36b.png)
   - [Backstage User Profiles](https://drive.google.com/open?id=1mdbXFtLmRo_ee7RLGhoyAgfroLBc56Rv)
-  - Journalists (unique profile tbd)
-  - Admins (unique profile tbd)
-  - Installer (unique profile tbd)
-  - Advocate (unique profile tbd)
+  - Journalists (persona tbd)
+  - Admins (persona tbd)
+  - Installer (persona tbd)
+  - Advocate (persona tbd)
 
 ### Reference Materials
 
