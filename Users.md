@@ -10,36 +10,16 @@ commonly studied service design experiences. "Front Stage" and
 
 <details>
 
-<summary>How is that relevant to SecureDrop?</summary>B2B2C ecosystems
-(what SecureDrop is—though also free and open source\!) are spoken to as
-having "front-stage" users and "backstage" users in their service
-experiences; the customer's customers are "front stage" users, and the
-customers themselves are "backstage" users of software systems. The
-complete experience—documentation, landing page, servers, Redmine, thumb
-drives and laptops—is qualified as a "service experience." As such,
-speaking to SecureDrop touchpoints in these terms, can center how we
-think about SecureDrop stuff more on the humans, and less on the code.
-Which is hard, when so many humans need to work so hard on just the
-code, to make SecureDrop possible\!
+<summary>How is that relevant to SecureDrop?</summary>
+<br/>
+B2B2C ecosystems (what SecureDrop is—though also free and open source!) are spoken to as having "front-stage" users and "backstage" users in their service experiences; the customer's customers are "front stage" users, and the customers themselves are "backstage" users of software systems. The complete experience—documentation, landing page, servers, Redmine, thumb drives and laptops—is qualified as a "service experience." As such, speaking to SecureDrop touchpoints in these terms, can center how we think about SecureDrop stuff more on the humans, and less on the code. Which is hard, when so many humans need to work so hard on just thecode, to make SecureDrop possible!
 
-SecureDrop is a whistleblower submission system run by organizations to
-solicit, respond to, and to manage anonymous submissions of documents
-and/or messages from individuals referred to as *Sources*. In service
-design terms, their experience is considered the *font-stage*
-experience.
+SecureDrop is a whistleblower submission system run by organizations to solicit, respond to, and to manage anonymous submissions of documents
+and/or messages from individuals referred to as *Sources*. In service design terms, their experience is considered the *font-stage* experience.
 
-Within each organization hosting an instance of SecureDrop there may be
-one or more individuals engaged with SecureDrop via the following roles:
-*Advocate*, *Installer*, *SD Admin*, *SD Journalist,* and *Journalism
-team*.
+Within each organization hosting an instance of SecureDrop there may be one or more individuals engaged with SecureDrop via the following roles: *Advocate*, *Installer*, *SD Admin*, *SD Journalist,* and *Journalism team*.
 
-Unfortunately, FOSS has yet to make itself known in the Service Design realm—so maker communities are not spoken to in any of the publicly available stuff on Service Design. The **SD Community** is who makes SecureDrop, in the following roles:
-*Auditor*, *Developer*, *Maintainer*, *Tester*, *Designer*, *Design
-Researcher*, *Translator*, or *Project Manager*. Each release also has
-assigned to it a *Release Manger*, *Translation Manager*, and *QA
-Manager*. Roles may be endeavored by a volunteer, FPF staff or FPF
-contractors.
-
+Unfortunately, FOSS has yet to make itself known in the Service Design realm—so maker communities are not spoken to in any of the publicly available stuff on Service Design. The **SD Community** is who makes SecureDrop, in the following roles: *Auditor*, *Developer*, *Maintainer*, *Tester*, *Designer*, *Design Researcher*, *Translator*, or *Project Manager*. Each release also has assigned to it a *Release Manger*, *Translation Manager*, and *QA Manager*. Roles may be endeavored by a volunteer, FPF staff or FPF contractors.
 </details>
 
 ## Front-stage (Source) Users
