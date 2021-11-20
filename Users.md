@@ -5,12 +5,13 @@ SecureDrop?
 discipline of looking at *allthethings* people encounter in a task, that
 multiple systems coming together make possible. Making a doctor's
 appointment, riding a bus, and parking your car in a garage, are three
-commonly studied service design experiences. "Front Stage" and
-"Backstage" are terms that speak to user roles in service experiences.
+commonly studied service design experiences. 
+
+"Front Stage" and "Backstage" are terms that speak to user roles in service experiences.
 
 <details>
 
-<summary>How is that relevant to SecureDrop?</summary>
+<summary>How does this apply to SecureDrop & who uses it?</summary>
 <br/>
 B2B2C ecosystems (what SecureDrop is—though also free and open source!) are spoken to as having "front-stage" users and "backstage" users in their service experiences; the customer's customers are "front stage" users, and the customers themselves are "backstage" users of software systems. The complete experience—documentation, landing page, servers, Redmine, thumb drives and laptops—is qualified as a "service experience." As such, speaking to SecureDrop touchpoints in these terms, can center how we think about SecureDrop stuff more on the humans, and less on the code. Which is hard, when so many humans need to work so hard on just thecode, to make SecureDrop possible!
 
