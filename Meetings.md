@@ -16,7 +16,7 @@ Call-Outs:
   - Export All (in-progress)
 
 1. [Design principles for SecureDrop](https://github.com/freedomofpress/securedrop-ux/wiki#design-principles) (10-15min)
-   - Nina to present general scoop on Design Principles
+   - Nina to present [general scoop](https://docs.google.com/presentation/d/1XGoFyLe_o6LDoLP9Ed9ENz2ML21hpD8nxt9F5JUBzrY/edit?usp=sharing) on Design Principles
    - Review what were created for SD in 2019, that was recently updated
    - Do we want to revisit or update these? If "Yes," let's do that next gathering!
 
