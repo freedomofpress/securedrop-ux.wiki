@@ -8,31 +8,19 @@ If you're new please add an introduction to the team as an agenda item. If there
 ---
 ### Next Meeting
 
-#### **21 Oct 2021**
-- (5-10min) **GlobalLeaks UxR Share-Out**
-  - Allie, Nina, and Conor met with Ngoc from Simply Secure, for a share-out of what their team learned from working with GlobalLeaks.
-  - Majority of their work was on Admin/Journo UI experience(s); only friends & family evaluation w/ SI
-  - [Report here](https://raw.githubusercontent.com/simplysecure/resources/master/documentation/GlobaLeaks%20Report_May%202020.pdf)
-- (5-10min) **Source UI UxR Findings**
-  - Deep-dive revisit resulted in [report](https://docs.google.com/document/d/1YCpW8vNsu33tHB6_jDXrdlauC8y01AEbGX7h1PiKMsA/edit?usp=sharing) and completed [spreadsheet synthesis](https://docs.google.com/spreadsheets/d/1Dk7f9bCm9HPAfZk_jHlTNPOvfL3CzAGDmYhCGSCLrQE/edit?usp=sharing).
-process burden of composing their own content & coding their own page—especially as lone-soldier IT folks have proven to be more normal than not.
-- (Priority) **Source UI Next Steps**
-  - ["Flow Inversion" direction](https://www.figma.com/proto/AHHIWMYmggdK7fTt3RvG4T/SI_FlowInversion?page-id=0%3A1&node-id=0%3A2&viewport=241%2C48%2C0.12&scaling=min-zoom&starting-point-node-id=0%3A2) by Nina to demonstrate:
-    - Successful first submission
-    - Submission w/ Error
-    - `:active` state fudged with GIF as a shown div & page reload cancelling-out
-    - TL;DR page as hide/show div, with tentative text carried over from prior workshopping
-    - Encryption key _not_ as downloadable .asc but instead as copy/paste'able text from a single hide/show div.
-  - 2.1 has been released—next steps to get this into either testing, a limited pilot, or both?
-    - UserFeel eval w/ HTML or Figma before ever sharing w/ customers?
-    - Pilot value would be to generate concrete metrics to socialize to newsrooms around spam & codename incident reduction.
-      - Pilot would be easier and less overhead than a fully localized Feature Flag version.
-      - Would also offer opportunity for usability feedback on content, before translators invest a lot of work.
-    - Feature Flag version
-      - In Admin panel, would enable orgs to turn on or off—which we should do, regardless, as some orgs will likely need to adapt their LPs to use screenshots/language from new UI.
-- If we have time:
-  - Landing Page [design iteration updated](https://www.figma.com/proto/h2HXXdNtTcWK3bk1sK6q5H/NYWorld?page-id=8%3A99&node-id=8%3A294&viewport=241%2C48%2C0.25&scaling=min-zoom&starting-point-node-id=8%3A294), per above learnings.
-    - Goal: To eventually share in the docs a downloadable HTML/CSS package, validated by 2 rounds of testing. Also to spare newsrooms the 
+#### **02 Dec 2021**
+Call-Outs: 
+- New items on the Prototypes Page! 
+  - SDW Design System (in-progress; thx for the nudge to Gonzalo!)
+  - Seen By (in-progress)
+  - Export All (in-progress)
+
+1. [Design principles for SecureDrop](https://github.com/freedomofpress/securedrop-ux/wiki#design-principles) (10-15min)
+   - Nina to present general scoop on Design Principles
+   - Review what were created for SD in 2019, that was recently updated
+   - Do we want to revisit or update these? If "Yes," let's do that next gathering!
+
+2. "["Inversion" SI with Replies](https://www.figma.com/proto/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?page-id=400%3A1937&node-id=400%3A2359&viewport=241%2C48%2C0.5&scaling=min-zoom&starting-point-node-id=400%3A2359) (40min)
 
 
 ---
