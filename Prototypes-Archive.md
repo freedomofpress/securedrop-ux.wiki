@@ -2,6 +2,26 @@
 As prototypes created with visual prototyping tools and to demonstrate specific features or functionalities, all of the below must be navigated exactly as prescribed—else they will break. Most imply multiple features that do not "work," while other features will work, for this same reason. Also, this is just a "Greatest Hits" page. If there is a prototype you recall and it is not here, just ping and ask! :)
 
 ***
+### SDW Client Seen By & Download
+- **For:** Adding "Seen By" feature into the Files display
+- [Figma Design File](https://www.figma.com/file/YejZGCIGZikX55LDcfvcYY/Client-%E2%89%A5-Q4-2021?node-id=321%3A40064) ·  [Figma Prototype](https://www.figma.com/proto/YejZGCIGZikX55LDcfvcYY/Client-%E2%89%A5-Q4-2021?page-id=321%3A39615&node-id=321%3A40064&viewport=241%2C48%2C1&scaling=scale-down&starting-point-node-id=321%3A40064)
+
+### SDW Export All
+- **For:** 
+  - Primary: So users may export alltehthings for a Source from the Kebab menu
+  - Secondary: To standardize design things for all dialogs, from Printing to Deletion to all Export screens
+  - Tertiary: To standardize the export experience in such a fashion that will scale nicely when Export to VM is implemented
+    - ...so, yes, Export to VM will be designed, both for per-file and per-source, once per-source to USB is finished; and small updates to the per-file to USB experience, will also be a part of the per-source to USB delivery.
+- [Figma Design File](https://www.figma.com/file/YejZGCIGZikX55LDcfvcYY/Client-%E2%89%A5-Q4-2021?node-id=276%3A38672) · [Figma Prototype](https://www.figma.com/proto/YejZGCIGZikX55LDcfvcYY/Client-%E2%89%A5-Q4-2021?page-id=259%3A78578&node-id=300%3A39280&viewport=241%2C48%2C0.5&scaling=min-zoom&starting-point-node-id=276%3A38672)
+  - Includes variations on the menu language and icon design, as well as a flow chart
+  - 2 different flows prototyped thus far; both accessible from pink text after completing the initial flow from the menu
+
+
+### SDW Design System
+- **For:** Standardizing visual and interactive design decisions across client components
+- *To be implemented on a component-by-component basis, as is easiest for developers, once completed*
+- *very* in progress! [Figma Design File](https://www.figma.com/file/vs52zFnp5zpEHfCnTI0R3U/SDW-Design-System?node-id=1%3A51)
+
 ### Source UI "New User" Experience (2021)
 - **For:** Improve new source guidance
 - *2.2.0 Proposed*
