@@ -4,7 +4,7 @@ Once more, but with feeling: '''Please never post information about specific Sec
 * [https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive Wiki Page] of noteworthy prototypes created to demonstrate functional ideas for the Source UI, SecureDrop Workstation, or Journalist Web UI, or for user testing.
 
 = Design Principles =
-What are we trying to achieve in design solutions? What are measures with which to guide our approach to design for a user experience? Below is our approach, to date. 
+What are we trying to achieve in design solutions? What are measures with which to guide our approach to design for a user experience? Below is our approach, to date. The below are also a living forest to be put to use to guide our work, so if a thing needs to tweak—twerk that tweak (or something)! Nina's earlier presentation on design principles + w/ resources, [https://docs.google.com/presentation/d/1XGoFyLe_o6LDoLP9Ed9ENz2ML21hpD8nxt9F5JUBzrY/edit?usp=sharing is here].
 
 '''1. Design for users'''
 Whistleblowers are a wide and varied group of humans. Likewise, newsrooms are wide and varied—and our Newsroom personas factor those variances in. Check in with the [https://github.com/freedomofpress/securedrop-ux/wiki/Users Who Are Our Users? page] early and often!
