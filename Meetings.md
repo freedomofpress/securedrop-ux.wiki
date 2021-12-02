@@ -10,10 +10,12 @@ If you're new please add an introduction to the team as an agenda item. If there
 
 #### **02 Dec 2021**
 Call-Outs: 
-- New items on the Prototypes Page! 
+- New items on the [Prototypes Page](https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive)! 
   - SDW Design System (in-progress; thx for the nudge to Gonzalo!)
   - Seen By (in-progress)
   - Export All (in-progress)
+- New Dangerzone!
+  - Micah says it's awesome, I have yet to test/download; Docker dependency _almost_ removed... next release!
 
 1. [Design principles for SecureDrop](https://github.com/freedomofpress/securedrop-ux/wiki#design-principles) (10-15min)
    - Nina to present [general scoop](https://docs.google.com/presentation/d/1XGoFyLe_o6LDoLP9Ed9ENz2ML21hpD8nxt9F5JUBzrY/edit?usp=sharing) on Design Principles
