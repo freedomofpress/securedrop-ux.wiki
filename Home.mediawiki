@@ -13,7 +13,7 @@ Whistleblowers are a wide and varied group of humans. Likewise, newsrooms are wi
 Behavior. What the user cognitively consumes, and connects to behavioral actions. Knowledge-informing text is for articles, not in-app text. Martin should be an especially good person to guide this, having done user research. 
 
 '''3. Seek to contain chaos/confusion in all visual or written language choices.'''
-Reduce cognitive friction, cultivate calm. Written language(s), visual language, semiotics; the complete experience journey.
+Reduce cognitive friction, cultivate calm. Written language(s), visual language, semiotics; the complete experience journey. Especially challenging when expected Javascript elements being absent, can… well, create confusion. 
 
 '''4. Clear, human, humble, neutral'''
 Aesthetics should be visually appealing and easy to consume, without calling attention to the artifacts themselves.
