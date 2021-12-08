@@ -50,6 +50,7 @@ The below videos are being created by Nina, as ~5min videos to learn from. If vi
 
 ### Videos
 - SecureDrop UX in Figma (tbd)
+  - _Need to find a specific thing? Start here!_
   - How Files are organized
   - How Pages are organized within each File 
   - "Prototype" vs "Design" files <br/>
@@ -60,6 +61,12 @@ The below videos are being created by Nina, as ~5min videos to learn from. If vi
 - Cutting Art (tbd)
   - How to find the correct art to create needed assets from
   - How to export PNGs, SVGs in Figma
+- Getting Specs For Code, From Figma (tbd)
+  - Pixel specs for placement of objects against each other
+    - How big an object should be; padding, etc.
+  - Font size, weight, character/letter spacing, line height
+    - _note: yeah, font management in Figma is irritating; how to reconcile font conflicts/issues_
+  - Color: sometimes a value comes from transparency of a layer, other times it's a named color from the design system, other times it's a unique hex
 - "I want to see how it'll work!" (tbd)
   - Getting to Prototypes from Design Files
 - "I want to mess around with a design" (tbd)
