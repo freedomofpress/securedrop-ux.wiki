@@ -49,27 +49,27 @@ If you're looking for CSS values or measurements, have the "Inspection" tab sele
 The below videos are being created by Nina, as ~5min videos to learn from. If videos already exist in the Figma community that accurately reflect how we're doing things, I'll put them there, too!
 
 ### Videos
-- SecureDrop UX in Figma (tbd)
+- **SecureDrop UX in Figma** (tbd)
   - _Need to find a specific thing? Start here!_
   - How Files are organized
   - How Pages are organized within each File 
   - "Prototype" vs "Design" files <br/>
-- Centralized Assets (tbd)
+- **Centralized Assets** (tbd)
   - Introduction to SecureDrop Design System
   - How centralized design libraries + assets for SecureDrop exist in our Figmaverse
   - How _Components_ are organized into _Variants_ with Figma, to demonstrate states
-- Cutting Art (tbd)
+- **Cutting Art** (tbd)
   - How to find the correct art to create needed assets from
   - How to export PNGs, SVGs in Figma
-- Getting Specs For Code, From Figma (tbd)
+- **Getting Specs For Code, From Figma** (tbd)
   - Pixel specs for placement of objects against each other
     - How big an object should be; padding, etc.
   - Font size, weight, character/letter spacing, line height
     - _note: yeah, font management in Figma is irritating; how to reconcile font conflicts/issues_
   - Color: sometimes a value comes from transparency of a layer, other times it's a named color from the design system, other times it's a unique hex
-- "I want to see how it'll work!" (tbd)
+- _**"I want to see how it'll work!"**_ (tbd)
   - Getting to Prototypes from Design Files
-- "I want to mess around with a design" (tbd)
+- _**"I want to mess around with a design"**_ (tbd)
   - This is good! You will learn and get ideas. :)
   - How to create "sandbox" files w/o messing-up a prototype
   - How to "create" your own prototype
