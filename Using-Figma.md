@@ -1,9 +1,8 @@
-# This Page
 - [Getting Started](...)
 - [FAQ](...)
 - [Tutorial Videos](...)
 
-## Figma Guide
+## Getting Started
 Figma is a tool we are working our way into, for UX/dev collaboration. In order to use it, please follow the below steps.
 1. Erik or Nina will invite you to join the _SecureDrop_ project on Figma. If we have not yet, please request an invitation from us, directly. Spam folders, yay!
 2. Accept the invite, create creds, yadda yadda.
