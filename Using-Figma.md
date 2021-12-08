@@ -64,9 +64,9 @@ The below videos are being created by Nina, as ~5min videos to learn from. If vi
   - Getting to Prototypes from Design Files
 - "I want to mess around with a design" (tbd)
   - This is good! You will learn and get ideas. :)
-    - UX practitioners are not keepers of some guarded skill. Design is a craft, and like code, it takes years of practicing a craft to do it well and in an informed fasion—but everybody is also a designer, in reality. Application vs practice, and chinrubbing galore. TL;DR, in an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, yet we also respect that the sandboxes are all open for others from other disciplines to come over and play in our own. Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners; and at the same time, nobody is an "expert;" only "skilled practitioners." Respect/reciprocity in balance. :)
   - How to create "sandbox" files w/o messing-up a prototype
   - How to "create" your own prototype
+  - General Aside: UX practitioners are not keepers of some guarded skill. Design is a craft, and like code, it takes years of practicing a craft to do it well and in an informed fasion—but everybody is also a designer, in reality. Application vs practice, and chinrubbing galore. TL;DR, in an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, yet we also respect that the sandboxes are all open for others from other disciplines to come over and play in that of our own practiced craft. Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners; and at the same time, nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect/reciprocity in balance. :)
 
 
 
