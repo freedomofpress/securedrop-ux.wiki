@@ -1,6 +1,6 @@
-- [Getting Started](...)
-- [FAQ](...)
-- [Tutorial Videos](...)
+- [Getting Started](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#getting-started)
+- [FAQ](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#FAQ)
+- [Tutorial Videos](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#tutorials!)
 
 ## Getting Started
 Figma is a tool we are working our way into, for UX/dev collaboration. In order to use it, please follow the below steps.
