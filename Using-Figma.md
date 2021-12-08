@@ -1,3 +1,8 @@
+# This Page
+- [Getting Started](...)
+- [FAQ](...)
+- [Tutorial Videos](...)
+
 ## Figma Guide
 Figma is a tool we are working our way into, for UX/dev collaboration. In order to use it, please follow the below steps.
 1. Erik or Nina will invite you to join the _SecureDrop_ project on Figma. If we have not yet, please request an invitation from us, directly. Spam folders, yay!
@@ -40,6 +45,9 @@ If you're looking for CSS values or measurements, have the "Inspection" tab sele
 <br/><b>A:</b> Navigating their usability-challenged web UI is how! Sorry this part of things stinks so much. Hoping they get a Linux client, soon. (sighs) see screenshot. May The Force be with you!
 
 <img width="746" alt="Screen Shot 2021-11-04 at 2 18 20 PM" src="https://user-images.githubusercontent.com/8262612/140422098-03401af7-4be8-4737-9112-d9284dab283a.png">
+
+## Tutorials!
+The below videos are being created by Nina, as ~5min videos to learn from. If videos already exist in the Figma community that accurately reflect how we're doing things, I'll put them there, too!
 
 
 
