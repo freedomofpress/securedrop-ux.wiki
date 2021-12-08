@@ -1,6 +1,6 @@
 - [Getting Started](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#getting-started)
 - [FAQ](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#FAQ)
-- [Tutorial Videos](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#tutorials!)
+- [Tutorial Videos](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#tutorials)
 
 ## Getting Started
 Figma is a tool we are working our way into, for UX/dev collaboration. In order to use it, please follow the below steps.
@@ -47,6 +47,26 @@ If you're looking for CSS values or measurements, have the "Inspection" tab sele
 
 ## Tutorials!
 The below videos are being created by Nina, as ~5min videos to learn from. If videos already exist in the Figma community that accurately reflect how we're doing things, I'll put them there, too!
+
+### Videos
+- SecureDrop UX in Figma (tbd)
+  - How Files are organized
+  - How Pages are organized within each File 
+  - "Prototype" vs "Design" files <br/>
+- Centralized Assets (tbd)
+  - Introduction to SecureDrop Design System
+  - How centralized design libraries + assets for SecureDrop exist in our Figmaverse
+  - How _Components_ are organized into _Variants_ with Figma, to demonstrate states
+- Cutting Art (tbd)
+  - How to find the correct art to create needed assets from
+  - How to export PNGs, SVGs in Figma
+- "I want to see how it'll work!" (tbd)
+  - Getting to Prototypes from Design Files
+- "I want to mess around with a design" (tbd)
+  - This is good! You will learn and get ideas. :)
+    - UX practitioners are not keepers of some guarded skill. Design is a craft, and like code, it takes years of practicing a craft to do it well and in an informed fasion—but everybody is also a designer, in reality. Application vs practice, and chinrubbing galore. TL;DR, in an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, yet we also respect that the sandboxes are all open for others from other disciplines to come over and play in our own. Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners; and at the same time, nobody is an "expert;" only "skilled practitioners." Respect/reciprocity in balance. :)
+  - How to create "sandbox" files w/o messing-up a prototype
+  - How to "create" your own prototype
 
 
 
