@@ -1,6 +1,7 @@
 - [Getting Started](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#getting-started)
 - [FAQ](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#FAQ)
 - [Tutorial Videos](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#tutorials)
+_(...including tips on how to translate Figma design files into the closest-to-intentions code, possible!)_
 
 ## Getting Started
 Figma is a tool we are working our way into, for UX/dev collaboration. In order to use it, please follow the below steps.
@@ -67,6 +68,8 @@ The below videos are being created by Nina, as ~5min videos to learn from. If vi
   - Font size, weight, character/letter spacing, line height
     - _note: yeah, font management in Figma is irritating; how to reconcile font conflicts/issues_
   - Color: sometimes a value comes from transparency of a layer, other times it's a named color from the design system, other times it's a unique hex
+  - Additional Reading
+    - "Design" grids and CSS grids are very different; learning how, will help developers interpret a designer's intent, more than almost any other skill. No, none of us ever talk with the nomenclature these articles offer, we just speak to "grids" as systems, and "columns" as content objects with "gutters" the space between columns. [UXPlanet article](https://uxplanet.org/grids-in-graphic-design-a-quick-history-and-5-top-tips-29c8c0650d18) · [Thinking With Type article](http://thinkingwithtype.com/grid/#topbar)
 - _**"I want to see how it'll work!"**_ (tbd)
   - Getting to Prototypes from Design Files
 - _**"I want to mess around with a design"**_ (tbd)
