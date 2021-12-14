@@ -50,7 +50,7 @@ If you're looking for CSS values or measurements, have the "Inspection" tab sele
 The below videos are being created by Nina, as ~10-5min videos to learn from. If videos already exist in the Figma community that accurately reflect how we're doing things, I'll put them there, too! Sorry, they'd each be a lot shorter if I were a pro at doing learning materials. 
 
 ### Videos
-- **SecureDrop UX in Figma** (10:27)
+- **[SecureDrop UX in Figma](https://drive.google.com/file/d/1Iq3ue5qsgrM4j37BarLuE_HiVqP5_4y6/view?usp=sharing)** (10:27)
   - _Need to find a specific thing? Start here!_
   - How Files are organized
   - How Pages are organized within each File 
