@@ -54,7 +54,7 @@ The below videos are being created by Nina, as ~10-5min videos to learn from. If
   - _Need to find a specific thing? Start here!_
   - How Files are organized
   - How Pages are organized within each File 
-  - High-level navigating the Figma Browser UI
+  - High-level navigating the Figma's UI in the browser
 - **[_Design_ vs _Prototype_ Files](https://drive.google.com/file/d/1xhj68AXMhmU8EiJyB1I-ioBJ-OSL2P-p/view?usp=sharing)** (7:51)
   - Why's it matter?
     - Ya work with and grab assets from one, and click-through to experience what a user might, in the other!
