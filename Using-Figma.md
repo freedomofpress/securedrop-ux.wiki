@@ -61,13 +61,13 @@ The below videos are being created by Nina, as ~10-5min videos to learn from. If
   - How to navigate each
   - How to re-size prototypes (and more generally, how to use the Figma UI in prototypes)
   - Figma does not do sound, nor cursor/Tab keyboard clicks... but can demonstrate keyboard shortcuts and mouse actions. 
+- **Cutting Art** (10:16)
+  - How to find the correct art to create needed assets from
+  - How to export PNGs, SVGs in Figma
 - **Centralized Assets** (tbd)
   - Introduction to SecureDrop Design System
   - How centralized design libraries + assets for SecureDrop exist in our Figmaverse
   - How _Components_ are organized into _Variants_ with Figma, to demonstrate states
-- **Cutting Art** (tbd)
-  - How to find the correct art to create needed assets from
-  - How to export PNGs, SVGs in Figma
 - **Getting Specs For Code, From Figma** (tbd)
   - Pixel specs for placement of objects against each other
     - How big an object should be; padding, etc.
