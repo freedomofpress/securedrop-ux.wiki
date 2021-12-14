@@ -55,15 +55,16 @@ The below videos are being created by Nina, as ~10-5min videos to learn from. If
   - How Files are organized
   - How Pages are organized within each File 
   - High-level navigating the Figma Browser UI
-- **_Design_ vs _Prototype_ Files** (7:51)
+- **[_Design_ vs _Prototype_ Files](https://drive.google.com/file/d/1xhj68AXMhmU8EiJyB1I-ioBJ-OSL2P-p/view?usp=sharing)** (7:51)
   - Why's it matter?
     - Ya work with and grab assets from one, and click-through to experience what a user might, in the other!
   - How to navigate each
   - How to re-size prototypes (and more generally, how to use the Figma UI in prototypes)
   - Figma does not do sound, nor cursor/Tab keyboard clicks... but can demonstrate keyboard shortcuts and mouse actions. 
-- **Cutting Art** (10:16)
+- **[Cutting Art](https://drive.google.com/file/d/1Iq3ue5qsgrM4j37BarLuE_HiVqP5_4y6/view?usp=sharing)** (10:16)
   - How to find the correct art to create needed assets from
   - How to export PNGs, SVGs in Figma
+  - Don't forget! Cut those PNGs at 300% their 100% size, to factor-in high pixel-density displays
 - **Centralized Assets** (tbd)
   - Introduction to SecureDrop Design System
   - How centralized design libraries + assets for SecureDrop exist in our Figmaverse
