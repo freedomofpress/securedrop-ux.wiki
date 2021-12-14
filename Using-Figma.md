@@ -47,14 +47,20 @@ If you're looking for CSS values or measurements, have the "Inspection" tab sele
 <img width="746" alt="Screen Shot 2021-11-04 at 2 18 20 PM" src="https://user-images.githubusercontent.com/8262612/140422098-03401af7-4be8-4737-9112-d9284dab283a.png">
 
 ## Tutorials!
-The below videos are being created by Nina, as ~5min videos to learn from. If videos already exist in the Figma community that accurately reflect how we're doing things, I'll put them there, too!
+The below videos are being created by Nina, as ~10-5min videos to learn from. If videos already exist in the Figma community that accurately reflect how we're doing things, I'll put them there, too! Sorry, they'd each be a lot shorter if I were a pro at doing learning materials. 
 
 ### Videos
-- **SecureDrop UX in Figma** (tbd)
+- **SecureDrop UX in Figma** (10:27)
   - _Need to find a specific thing? Start here!_
   - How Files are organized
   - How Pages are organized within each File 
   - "Prototype" vs "Design" files <br/>
+- **_Design_ vs _Prototype_ Files** (7:51)
+  - Why's it matter?
+    - Ya work with and grab assets from one, and click-through to experience what a user might, in the other!
+  - How to navigate each
+  - How to re-size prototypes (and more generally, how to use the Figma UI in prototypes)
+  - Figma does not do sound, nor cursor/Tab keyboard clicks... but can demonstrate keyboard shortcuts and mouse actions. 
 - **Centralized Assets** (tbd)
   - Introduction to SecureDrop Design System
   - How centralized design libraries + assets for SecureDrop exist in our Figmaverse
