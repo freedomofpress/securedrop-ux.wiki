@@ -8,9 +8,10 @@ Figma is a tool we are working our way into, for UX/dev collaboration. In order 
 1. **Ask Erik to invite you to join the _SecureDrop_ project on Figma.** Spam folders, yay!
 2. Find the email, click on the thing in the email that should take you to [Figma.com](http://www.figma.com) to log in.
 4. Once you've created credentials and have logged-in, your view should mimic the UI shown below.
-5. All "Projects" have README files; named README and showing as giant pink rectangles with white text, in the preview. Please find and read before diving into any files for edits.
+5. Custom [tutorial videos to navigating the SecureDrop Figma](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#tutorials) stuff, are at the bottom of the page—check 'em out as you have the time! There's also an [FAQ](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#FAQ) if you're slapping your forehead and just want a quick answer. Finally, there's the Figma channel in Slack (FPF internal) or Gitter!
+6. All "Projects" have README files; named README and showing as giant pink rectangles with white text, in the preview. Please find and read before diving into any files for edits.
 ![figmaagain](https://user-images.githubusercontent.com/8262612/140421011-3b9d5500-807c-4fd9-ab03-b65cf255fcd6.png)
-6. If so inclined to actually play around with things in Figma, that will require a paid "editor" seat. The cost is $15/mo per editor, just ask Erik and he'll likely be down to add you for a month (or longer if you make use of it). _Designer here coughs and adds, the more developers using Figma as editors, the merrier!_
+7. If so inclined to actually play around with things in Figma, that will require a paid "editor" seat. The cost is $15/mo per editor, just ask Erik and he'll likely be down to add you for a month (or longer if you make use of it). _Designer here coughs and adds, the more developers using Figma as editors, the merrier!_
 
 ## FAQ
 **Q:** This is great! How can I provide feedback to what I'm seeing?
