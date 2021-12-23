@@ -5,17 +5,17 @@ _(...including tips on how to translate Figma design files into the closest-to-i
 
 ## Getting Started
 Figma is a tool we are working our way into, for UX/dev collaboration. In order to use it, please follow the below steps.
-1. **Ask Erik to invite you to join the _SecureDrop_ project on Figma.** Spam folders, yay!
-2. Find the email, click on the thing in the email that should take you to [Figma.com](http://www.figma.com) to log in.
-4. Once you've created credentials and have logged-in, your view should mimic the UI shown below.
+1. **Ask Erik to invite you to join the _SecureDrop_ project on Figma.** Check spam folders, yay!
+2. Find the email, click on the thing in the email that should take you to [Figma.com](http://www.figma.com) to create credentials + log in.
+4. Once you're logged-in, your view should mimic the UI shown below.
 5. Custom [tutorial videos to navigating the SecureDrop Figma](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#tutorials) stuff, are at the bottom of the page—check 'em out as you have the time! There's also an [FAQ](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#FAQ) if you're slapping your forehead and just want a quick answer. Finally, there's the Figma channel in Slack (FPF internal) or Gitter!
 6. All "Projects" have README files; named README and showing as giant pink rectangles with white text, in the preview. Please find and read before diving into any files for edits.
 ![figmaagain](https://user-images.githubusercontent.com/8262612/140421011-3b9d5500-807c-4fd9-ab03-b65cf255fcd6.png)
 7. If so inclined to actually play around with things in Figma, that will require a paid "editor" seat. The cost is $15/mo per editor, just ask Erik and he'll likely be down to add you for a month (or longer if you make use of it). _Designer here coughs and adds, the more developers using Figma as editors, the merrier!_
 
 ## FAQ
-**Q:** This is great! How can I provide feedback to what I'm seeing?
-<br/><b>A:</b> Hooray! Click on the speech-bubble UI widget in the top bar, and leave a comment. If you @ whomevers attention you want, they'll get a notification. Just like GitHub, but with fruit metaphors instead of confusing flatware/arbory/traffic metaphors.
+**Q:** This is great! How can I provide feedback to works in progress?
+<br/><b>A:</b> Hooray! Click on the speech-bubble UI widget in the top bar, and leave a comment. If you @ whomever's attention you want, they'll get a notification. 
 
 **Q:** I find the comments hard to follow—halp?
 <br/><b>A:</b> It's not just you—they kinda are! Some tips: Whenever there's a red-dot on the speech bubble on left of the top-bar, you have unseen comments. Likewise, new comments are always shown at the bottom of a thread. So, you kinda have to hunt for them. Look for the red dots. When there's a red dot at the top of the far right panel or on the bubble at the top left, you have unseen comments. Each comment thread is numbered, too—so the big numbers next to the dots, are those numbers. Not the number of comments on each thread.<details><summary>Check it out...</summary>
@@ -43,12 +43,12 @@ If you're looking for CSS values or measurements, have the "Inspection" tab sele
 </details>
 
 **Q:** How can I get back to that groovy picker page with all the SecureDrop projects on it?
-<br/><b>A:</b> Navigating their usability-challenged web UI is how! Sorry this part of things stinks so much. Hoping they get a Linux client, soon. (sighs) see screenshot. May The Force be with you!
+<br/><b>A:</b>Navigating Figma's web UI can be a bit of a bear with some high level things. Hoping they get a Linux client, soon. (sighs) see screenshot. May The Force be with you!
 
 <img width="746" alt="Screen Shot 2021-11-04 at 2 18 20 PM" src="https://user-images.githubusercontent.com/8262612/140422098-03401af7-4be8-4737-9112-d9284dab283a.png">
 
 ## Tutorials!
-The below videos are being created by Nina, as ~10-5min videos to learn from. If videos already exist in the Figma community that accurately reflect how we're doing things, I'll put them there, too! Sorry, they'd each be a lot shorter if I were a pro at doing learning materials. 
+The below videos are being created by Nina, as ~5-20min videos to learn from. If videos already exist in the Figma community that accurately reflect how we're doing things, I'll put them there, too! Sorry, they'd each be a lot shorter if I were a pro at doing learning materials. 
 
 ### Videos
 - **[SecureDrop UX in Figma](https://drive.google.com/file/d/1Iq3ue5qsgrM4j37BarLuE_HiVqP5_4y6/view?usp=sharing)** (10:27)
@@ -66,10 +66,16 @@ The below videos are being created by Nina, as ~10-5min videos to learn from. If
   - How to find the correct art to create needed assets from
   - How to export PNGs, SVGs in Figma
   - Don't forget! Cut those PNGs at 300% their 100% size, to factor-in high pixel-density displays
-- **Centralized Assets** (tbd)
+- **Components** (22:24)
+  - How centralized design assets for SecureDrop exist in our Figmaverse
+  - How _Components_ are organized into _Variants_ with Figma, for interactive states
+  - Making Components
+    - IMPORTANT: for text overrides to persist across states, the same text-object needs to be used across all variants; so, you cannot cut-and-paste other text elements into variants after they've been created, and expect those pasted text objects to change, too. 
+  - When to use one-off vs a centralized Components
+    - Forgot to mention in tutorial: change a thing in a component, the change persists across all instances. _That_ is why!
+    - So, good for iterating upon a thing that repeats a lot on a page or across pages in a prototype.
+    - When centralized components change, then all of those changes automagically persist across all prototypes using the edited Component.
   - Introduction to SecureDrop Design System
-  - How centralized design libraries + assets for SecureDrop exist in our Figmaverse
-  - How _Components_ are organized into _Variants_ with Figma, to demonstrate states
 - **Getting Specs For Code, From Figma** (tbd)
   - Pixel specs for placement of objects against each other
     - How big an object should be; padding, etc.
