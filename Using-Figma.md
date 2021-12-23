@@ -43,7 +43,7 @@ If you're looking for CSS values or measurements, have the "Inspection" tab sele
 </details>
 
 **Q:** How can I get back to that groovy picker page with all the SecureDrop projects on it?
-<br/><b>A:</b>Navigating Figma's web UI can be a bit of a bear with some high level things. Hoping they get a Linux client, soon. (sighs) see screenshot. May The Force be with you!
+<br/><b>A:</b> Navigating Figma's web UI can be a bit of a bear with some high level things. Hoping they get a Linux client, soon. (sighs) see screenshot, below; find the Figma "F" in the top left, click on it, and navigate "Back To Files." May The Force be with you!
 
 <img width="746" alt="Screen Shot 2021-11-04 at 2 18 20 PM" src="https://user-images.githubusercontent.com/8262612/140422098-03401af7-4be8-4737-9112-d9284dab283a.png">
 
