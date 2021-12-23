@@ -73,7 +73,7 @@ The below videos are being created by Nina, as ~5-20min videos to learn from. If
   - Making Components
     - IMPORTANT: for text overrides to persist across states, the same text-object needs to be used across all variants; so, you cannot cut-and-paste other text elements into variants after they've been created, and expect those pasted text objects to change, too. 
   - When to use one-off vs a centralized Components
-    - Forgot to mention in tutorial: change a thing in a component, the change persists across all instances. _That_ is why!
+    - Forgot to mention in tutorial: change a thing in a component, the change persists across all instances. _That_ is why sometimes sketching with temporary/one-off components can be helpful!
     - So, good for iterating upon a thing that repeats a lot on a page or across pages in a prototype.
     - When centralized components change, then all of those changes automagically persist across all prototypes using the edited Component.
   - Introduction to SecureDrop Design System
