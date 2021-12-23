@@ -66,7 +66,8 @@ The below videos are being created by Nina, as ~5-20min videos to learn from. If
   - How to find the correct art to create needed assets from
   - How to export PNGs, SVGs in Figma
   - Don't forget! Cut those PNGs at 300% their 100% size, to factor-in high pixel-density displays
-- **Components** (22:24)
+- **[Components](https://drive.google.com/file/d/14ZbtWhXDejrzDZHlCkI4j1JLhNfYraBU/view?usp=sharing)** (22:24)
+  - _NOTE: Audio is terrible. Will re-record and update link at some point._
   - How centralized design assets for SecureDrop exist in our Figmaverse
   - How _Components_ are organized into _Variants_ with Figma, for interactive states
   - Making Components
@@ -76,6 +77,10 @@ The below videos are being created by Nina, as ~5-20min videos to learn from. If
     - So, good for iterating upon a thing that repeats a lot on a page or across pages in a prototype.
     - When centralized components change, then all of those changes automagically persist across all prototypes using the edited Component.
   - Introduction to SecureDrop Design System
+- **[Make a Sandbox page & go to town!](https://drive.google.com/file/d/18lkmYsU8wbdoqWVCXAeuMpf887Bd5wiM/view?usp=sharing)** (21:28)
+  - This is good! You will learn and get ideas. :)
+  - How to create "sandbox" files w/o messing-up a prototype (first 5min)
+  - How to work with Components in an isolated sandbox (~10-15min marks)
 - **Getting Specs For Code, From Figma** (tbd)
   - Pixel specs for placement of objects against each other
     - How big an object should be; padding, etc.
@@ -90,7 +95,11 @@ The below videos are being created by Nina, as ~5-20min videos to learn from. If
   - This is good! You will learn and get ideas. :)
   - How to create "sandbox" files w/o messing-up a prototype (first 5min)
   - How to work with Components in an isolated sandbox (~10-15min marks)
-  - General Aside: UX practitioners are not keepers of some guarded skill or innate talent. Design is a _craft_, no different from code; it takes years of practicing a craft to do it well or in an informed fashion. Yet everybody is also a designer, in reality. Application vs practice, and chinrubbing galore. TL;DR, in an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, yet we also respect that the sandboxes are all open for others from other disciplines to come over and play in that of our own practiced craft. Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners; and at the same time, nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect/reciprocity in balance. :)
+
+
+***
+
+_General Aside:_ UX practitioners are not keepers of some guarded skill or innate talent. Design is a _craft_, no different from code; it takes years of practicing a craft to do it well or in an informed fashion. Yet everybody is also a designer, in reality. Application vs practice, and chinrubbing galore. TL;DR, in an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, yet we also respect that the sandboxes are all open for others from other disciplines to come over and play in that of our own practiced craft. Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners; and at the same time, nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect/reciprocity in balance. :)
 
 
 
