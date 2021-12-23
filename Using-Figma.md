@@ -91,15 +91,13 @@ The below videos are being created by Nina, as ~5-20min videos to learn from. If
     - "Design" grids and CSS grids are very different; learning how, will help developers interpret a designer's intent, more than almost any other skill. No, none of us ever talk with the nomenclature these articles offer, we just speak to "grids" as systems, and "columns" as content objects with "gutters" the space between columns. [UXPlanet article](https://uxplanet.org/grids-in-graphic-design-a-quick-history-and-5-top-tips-29c8c0650d18) · [Thinking With Type article](http://thinkingwithtype.com/grid/#topbar)
 - _**"I want to see how it'll work!"**_ (tbd)
   - Getting to Prototypes from Design Files
-- **[Make a Sandbox page & go to town!](https://drive.google.com/file/d/18lkmYsU8wbdoqWVCXAeuMpf887Bd5wiM/view?usp=sharing)** (21:28)
-  - This is good! You will learn and get ideas. :)
-  - How to create "sandbox" files w/o messing-up a prototype (first 5min)
-  - How to work with Components in an isolated sandbox (~10-15min marks)
 
 
 ***
 
-_General Aside:_ UX practitioners are not keepers of some guarded skill or innate talent. Design is a _craft_, no different from code; it takes years of practicing a craft to do it well or in an informed fashion. Yet everybody is also a designer, in reality. Application vs practice, and chinrubbing galore. TL;DR, in an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, yet we also respect that the sandboxes are all open for others from other disciplines to come over and play in that of our own practiced craft. Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners; and at the same time, nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect/reciprocity in balance. :)
+_General Aside:_ UX practitioners are not keepers of some guarded skill or mystical talent. Design is a _craft_, no different from code; it takes years of practicing a craft to do it well or in an informed fashion. Yet everybody is also a designer, in practice. Small decisions in our everyday work vs focused practice. 
+
+In an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, while also embracing the paradigm that our sandboxes are also open for others from outside our own disciplines to come over and play outside their regularly practiced craft. Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners; and at the same time, nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect/reciprocity in balance. :)
 
 
 
