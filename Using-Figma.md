@@ -97,7 +97,9 @@ The below videos are being created by Nina, as ~5-20min videos to learn from. If
 
 _General Aside:_ UX practitioners are not keepers of some guarded skill or mystical talent. Design is a _craft_, no different from code; it takes years of practicing a craft to do it well or in an informed fashion. Yet everybody is also a designer, in practice. Small decisions in our everyday work vs focused practice. 
 
-In an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, while also embracing the paradigm that our sandboxes are also open for others from outside our own disciplines to come over and play outside their regularly practiced craft. Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners; and at the same time, nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect/reciprocity in balance. :)
+In an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, while also embracing the paradigm that our sandboxes are also open for others from outside our own disciplines to come over and play outside their regularly practiced craft. 
+
+Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners. Nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect & reciprocity in balance. :)
 
 
 
