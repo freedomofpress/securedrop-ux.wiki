@@ -7,12 +7,12 @@ Once more, but with feeling: '''Please never post information about specific Sec
 What are we trying to achieve in design solutions? Are there shared experiential values among the team we all agree we'd like to see reflected in our built environments? Below is our approach, to date. Don't agree with something, or want to add something? That's part of the process, bring it up in a forthcoming meeting! Nina's [https://docs.google.com/presentation/d/1XGoFyLe_o6LDoLP9Ed9ENz2ML21hpD8nxt9F5JUBzrY/edit?usp=sharing presentation on design principles] has resources that can help inform how to put these to work. "It's not personal, it's a team design principle!"
 
 '''1. Design for users'''
-Whistleblowers are a wide and varied group of humans. Likewise, newsrooms are wide and varied—and our Newsroom personas factor those variances in. Check in with the [https://github.com/freedomofpress/securedrop-ux/wiki/Users Who Are Our Users? page] early and often!
+Whistleblowers are a wide and varied group of humans. Journalists, NGO workers, server admins, and business folks interested in bringing SecureDrop to their organizations, are among the many types of humans that use SecureDrop on the newsroom side of things. Check in with the [https://github.com/freedomofpress/securedrop-ux/wiki/Users Who Are Our Users? page] early and often!
 
 '''2. Guide behavior to inform safe choices'''
 Behavior. What the user can grok in the moment and connect to behavioral actions. Knowledge-informing text is for articles, not in-app text. Cognition » behavior, not learning » memory. Martin should be an especially good person to guide this, having done user research. 
 
-'''3. Seek to contain chaos/confusion in all visual or written language choices.'''
+'''3. Seek to contain chaos/confusion in visual & written language choices.'''
 Reduce cognitive friction, cultivate calm. Written language(s), visual language, semiotics; the complete experience journey. Especially challenging when expected Javascript elements being absent, can… well, create confusion. 
 
 '''4. Clear, human, humble, neutral'''
