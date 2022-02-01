@@ -1,9 +1,9 @@
 ## All SecureDrop Users
-SecureDrop is a whistle-blowing submission system, uniquely designed to thwart the most capable of adversaries. The original team that designed SecureDrop and today's maintainers, are aware that this design prohibits many from adopting it. Other systems without SD's rigid hardening, such as [GlobalLeaks](https://www.globaleaks.org/), are reasonable alternatives. 
+SecureDrop is a whistle-blowing submission system, uniquely designed to thwart the most capable of adversaries. The original team that designed SecureDrop (and today's maintainers) are aware that this design prohibits many organizations from adopting it. Other systems without SD's rigid hardening, such as [GlobalLeaks](https://www.globaleaks.org/), are reasonable alternatives. However, [dozens of NGOs and media organizations](https://securedrop.org/directory/) still use and depend upon SecureDrop—so it is far from lacking in active users—and, its active users are assumed to be of a higher threat-profile (higher stakes in whistleblowing) than GlobalLeaks users. 
 
-So: [by design](https://docs.securedrop.org/en/latest/threat_model/threat_model.html), SecureDrop is both exclusionary and specific. Yet within that specific subset of targeted users, we seek to be as inclusive and needs-meeting as possible. 
+Per the above: [by design](https://docs.securedrop.org/en/latest/threat_model/threat_model.html), SecureDrop is both exclusionary and specific. Yet within that specific subset of targeted users, we seek to be as inclusive and needs-meeting as possible. 
 
-For UX, the primary impact of that targeting means that folks **in the [Global South](https://en.wikipedia.org/wiki/Global_North_and_Global_South) and folks vulnerable to individuals lacking social/financial power, or vulnerable to _general_ social ills (versus a single powerful adversary), are not folks SecureDrop is built to serve.**
+For UX, the primary impact of that targeting means that folks **in the [Global South](https://en.wikipedia.org/wiki/Global_North_and_Global_South) and folks vulnerable to individuals lacking social/financial power, or vulnerable to _general_ social ills (versus a single powerful adversary), are not folks SecureDrop is built to serve.** For the folks SD is built to serve, technology limitations that are a part of SD's hardening—such as no javascript for Sources—make usable design a challenge. But a worthy one, so dig in!
 
 <details>
 
