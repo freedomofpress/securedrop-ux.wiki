@@ -66,6 +66,7 @@ The below videos are being created by Nina, as ~5-20min videos to learn from. If
   - How to find the correct art to create needed assets from
   - How to export PNGs, SVGs in Figma
   - Don't forget! Cut those PNGs at 300% their 100% size, to factor-in high pixel-density displays
+  - Need to re-watch to literally just find the export functionality? It's at the 7:40 mark. :)
 - **[Components](https://drive.google.com/file/d/14ZbtWhXDejrzDZHlCkI4j1JLhNfYraBU/view?usp=sharing)** (22:24)
   - _NOTE: Audio is terrible. Will re-record and update link at some point._
   - How centralized design assets for SecureDrop exist in our Figmaverse
