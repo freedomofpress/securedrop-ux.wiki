@@ -27,7 +27,7 @@ We design for users that need security and anonymity—and while the security pa
 == Design Stuff ==
 * [[Brand Guidelines]] Use guidelines for customers, and correct file/directory links as well as general guidance, for internal folks. 
 
-* [[UI Standards & Guidelines]] Not quite a styleguide, but as close as we'll likely get—a concise documentation of standards the team has all agreed we'd like to work towards, where we're not already there—and to keep in place, unless explicitly agreed to do differently. 
+* [https://github.com/freedomofpress/securedrop-ux/wiki/Standards-%26-Guidelines UI Standards & Guidelines] Not quite a styleguide, but as close as we'll likely get—a concise documentation of standards the team has all agreed we'd like to work towards, where we're not already there—and to keep in place, unless explicitly agreed to do differently. 
 
 * [https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive Prototypes Archive] of noteworthy prototypes created to demonstrate functional ideas for the Source UI, SecureDrop Workstation, or Journalist Web UI, or for user testing.
 
