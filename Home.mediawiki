@@ -13,7 +13,13 @@ Open, community-based software projects developing tools for humans real needs, 
 * Drop on into the [https://gitter.im/freedomofpress/securedrop SecureDrop channel in Gitter] to introduce yourself & read about current happenings. 
 ** Note: As the UX:Dev ratio has much more developers working on SD, there's not much discussion of UX on Gitter... but the few of us doing UX always loves other friendlies dropping in to say hi—and all our developers love having more UX folk on board! :) 
 
-= SecureDrop UX Practice Resources =
+= SecureDrop UX =
+The user-facing portion of SecureDrop exists on two distinct platforms—the [https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation SecureDrop Workstation] experience on a [https://www.qubes-os.org Qubes OS] laptop, and three distinct web experiences (Sources, Journalists, Admins)—that folks work with on the [https://tb-manual.torproject.org/about/ Tor Browser], or on Tor within the [https://tails.boum.org/ Tails OS] experience. It is suggested that Sources use Tor from Tails, but it's unlikely that most do; whereas for Journalist and Admin users it is a requirement. The Journalist experience (JI) is a web UI, whereas the Admin experience is mostly on the command-line.
+
+Accordingly the SecureDrop UIs are split between [https://www.qt.io/ QT] created clients (a main client and an updater client), and Javascript-free (mostly) web pages. For the Source UI, everything must work without Javascript—and for the Journalist UI, "nice to have" things can require Javascript, but the core experience must work without it. All of the "No Javascript" stuff, is to enable users to access SecureDrop from their Tor Browser with its [https://tb-manual.torproject.org/security-settings/ security setting set to "Safest."] For design, the primary impacts are 1. No use of Google (or other remote) font libraries, and 2. No dynamic anythings... from :active states on buttons, to reflecting the number of (or named) items to delete, download, etc. 
+
+Everything has been migrated into Figma, from 2018 and on. @ninavizz created most of those files, and may be reached with any questions. To learn about how we use Figma with SecureDrop, all you could ever want and more » boom!
+
 == SecureDrop Users ==
 We design for users that need security and anonymity—and while the security part of that is essential, our users are still human! Learn about who those humans are on [https://github.com/freedomofpress/securedrop-ux/wiki/Users our Users page].
 
