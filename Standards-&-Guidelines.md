@@ -7,7 +7,9 @@ Accordingly the SecureDrop UIs are split between [QT](https://www.qt.io/) create
 Everything has been migrated into Figma, from 2018 and on. @ninavizz created most of those files, and may be reached with any questions. To learn about how we use Figma with SecureDrop, all you could ever want and more » boom!
 
 ### Color
-Documented below are _most_ colors in current use, and depreciated. It is important to adjust color values in production, when the positioning of objects together creates a [helation effect](https://medium.com/@huedoku/halation-is-not-magic-rather-its-4017d0b12434), or [an adjacent color value changes the perceived color value](https://www.designersreviewofbooks.com/2010/10/interaction-of-color-by-josef-albers/) of a standardized hex value. It is important for designers to recognize these situations, and to modify colors accordingly—and communicate those deviations from standardized colors, to developers. 
+Documented below are _most_ colors both in current use, and depreciated. 
+
+It is important to adjust color values in production, when the positioning of objects together creates a [helation effect](https://medium.com/@huedoku/halation-is-not-magic-rather-its-4017d0b12434), or [an adjacent color value changes the perceived color value](https://www.designersreviewofbooks.com/2010/10/interaction-of-color-by-josef-albers/) of a standardized hex value. It is important for designers to recognize these situations, and to modify colors accordingly—and communicate those deviations from standardized colors, to developers. 
 
 Related reading: The [racialized language behind Josef Albers' color theory](https://hyperallergic.com/345021/the-linguistic-overlap-of-color-theory-and-racism/) pedagogy.
 ![CoreColours2](https://user-images.githubusercontent.com/8262612/153639125-654a5b64-574c-4b1b-8121-09f81b052f8f.png)
