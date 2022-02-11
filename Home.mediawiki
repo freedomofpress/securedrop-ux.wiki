@@ -24,7 +24,7 @@ Everything has been migrated into Figma, from 2018 and on. @ninavizz created mos
 == SecureDrop Users ==
 We design for users that need security and anonymity—and while the security part of that is essential, our users are still human! Learn about who those humans are on [https://github.com/freedomofpress/securedrop-ux/wiki/Users our Users page].
 
-== Design Stuff ==
+== SD Design Resources ==
 * [[Brand Guidelines]] Use guidelines for customers, and correct file/directory links as well as general guidance, for internal folks. 
 
 * [https://github.com/freedomofpress/securedrop-ux/wiki/Standards-%26-Guidelines UI Standards & Guidelines] Not quite a styleguide, but as close as we'll likely get—a concise documentation of standards the team has all agreed we'd like to work towards, where we're not already there—and to keep in place, unless explicitly agreed to do differently. 
@@ -35,10 +35,8 @@ We design for users that need security and anonymity—and while the security pa
 
 * [https://github.com/freedomofpress/securedrop-ux/wiki/design Everything else] including our design principles, projects archive, learning materials, and helpful general resources, can be found there!
 
-== Research Stuff ==
 
-
-= Design Principles =
+= SD Design Principles =
 What are we trying to achieve in design solutions? Are there shared experiential values among the team we all agree we'd like to see reflected in our built environments? Below is our approach, to date. Don't agree with something, or want to add something? That's part of the process, bring it up in a forthcoming meeting! Nina's [https://docs.google.com/presentation/d/1XGoFyLe_o6LDoLP9Ed9ENz2ML21hpD8nxt9F5JUBzrY/edit?usp=sharing presentation on design principles] has resources that can help inform how to put these to work. "It's not personal, it's a team design principle!"
 
 '''1. Design for users'''
