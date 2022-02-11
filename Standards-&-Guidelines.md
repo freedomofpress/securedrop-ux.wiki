@@ -20,6 +20,7 @@ G00gle Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen
 G00gle Fonts' [**Montserrat** font family](https://fonts.google.com/specimen/Montserrat) and [**SourceSans Pro** font family](https://fonts.google.com/specimen/Source+Sans+Pro) are what we've chosen to standardize around for the Qubes client UIs. 
 
 The typeface used in the SecureDrop branding, is **Franchise Bold**. 
+![Franchise Family](https://github.com/freedomofpress/securedrop-ux/blob/main/FranchiseFont.png)
 
 #### Patterns
 
