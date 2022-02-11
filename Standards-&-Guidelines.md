@@ -1,10 +1,6 @@
 ## Introduction 
 
-The user-facing portion of SecureDrop exists on two distinct platforms—the [**SecureDrop Workstation**](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation) experience on a Qubes OS laptop, and three distinct web experiences (Sources, Journalists, Admins)—that folks work with on the [Tor Browser](https://tb-manual.torproject.org/about/), or on Tor within the [Tails OS](https://tails.boum.org/) experience. It is suggested that Sources use Tor from Tails, but it's unlikely that most do; whereas for Journalist and Admin users it is a requirement. The Journalist experience (JI) is a web UI, whereas the Admin experience is mostly on the command-line.
-
-Accordingly the SecureDrop UIs are split between [QT](https://www.qt.io/) created clients (a main client and an updater client), and Javascript-free (mostly) web pages. For the Source UI, everything must work without Javascript—and for the Journalist UI, "nice to have" things can require Javascript, but the core experience must work without it. All of the "No Javascript" stuff, is to enable users to access SecureDrop from their Tor Browser with its [security setting set to "Safest."](https://tb-manual.torproject.org/security-settings/) For design, the primary impacts are 1. No use of Google (or other remote) font libraries, and 2. No dynamic anythings... from :active states on buttons, to reflecting the number of (or named) items to delete, download, etc. 
-
-Everything has been migrated into Figma, from 2018 and on. @ninavizz created most of those files, and may be reached with any questions. To learn about how we use Figma with SecureDrop, all you could ever want and more » boom!
+Most things exist in more specificity in Figma, so this page is more of a quick-reference cheatsheet.
 
 ### Color
 Documented below are _most_ colors both in current use, and depreciated. 
@@ -17,9 +13,13 @@ Related reading: The [racialized language behind Josef Albers' color theory](htt
 ### Web UIs
 #### History + Overview
 #### Typography
-Google Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen/Arimo), is what we've chosen to standardize to in all Web UIs. Its [variable](https://web.dev/variable-fonts/) weights are 400-700. 
+G00gle Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen/Arimo), is what we've chosen to standardize to in all Web UIs. Its [variable](https://web.dev/variable-fonts/) weights are 400-700. 
 
 <details><summary>Why Ari-whaa??</summary><p>Fonts in Tor Browser w/o Javascript are limited to the fonts whitelisted by TorProject, what Tor ships with, and whatever a user may have on their machine. Because SecureDrop is all anti-surveillance & stuff, unlike many products, we have zero idea which platforms (Mac, Win, Lin) most frequently use it. @ninavizz initiated a long investigation to better understand all of this, determined to crack the typography nut within Tor.</p><p>For a while we were using Noto Sans, of the understanding that Tor installed with it. Then @MichaelZ <a href="https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236">picked-up that investigation</a> more recently (when implementing the flow-inversion design), emerging from it with Arimo as the clear choice—because Noto Sans is not downloaded for Latin characters... and the Noto for Latin characters, is +3mb big, anyway.</p></details>
+
+G00gle Fonts' [**Montserrat** font family](https://fonts.google.com/specimen/Montserrat) and [**SourceSans Pro** font family](https://fonts.google.com/specimen/Source+Sans+Pro) are what we've chosen to standardize around for the Qubes client UIs. 
+
+The typeface used in the SecureDrop branding, is **Franchise Bold**. 
 
 #### Patterns
 
