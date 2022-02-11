@@ -1,4 +1,4 @@
-## Design + SecureDrop
+## Introduction 
 
 The user-facing portion of SecureDrop exists on two distinct platforms—the SecureDrop Workstation experience on a Qubes OS laptop, and the web experience—that folks work with on the [Tor Browser](https://tb-manual.torproject.org/about/), or on Tor within the [Tails OS](https://tails.boum.org/) experience. It is suggested that Sources use Tor from Tails, but it's unlikely that most do; whereas for Journalist and Admin users it is a requirement. 
 
