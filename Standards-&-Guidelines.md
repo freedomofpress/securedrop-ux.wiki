@@ -17,10 +17,15 @@ Related reading: The [racialized language behind Josef Albers' color theory](htt
 ### Web UIs
 #### History + Overview
 #### Typography
+Google Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen/Arimo), is what we've chosen to standardize to in all Web UIs. Its [variable](https://web.dev/variable-fonts/) weights are 400-700. 
+
+<details><summary>Why Ari-whaa??</summary><p>Fonts in Tor Browser w/o Javascript are limited to the fonts whitelisted by TorProject, what Tor ships with, and whatever a user may have on their machine. Because SecureDrop is all anti-surveillance & stuff, unlike many products, we have zero idea which platforms (Mac, Win, Lin) most frequently use it. @ninavizz initiated a long investigation to better understand all of this, determined to crack the typography nut within Tor.</p><p>For a while we were using Noto Sans, of the understanding that Tor installed with it. Then @MichaelZ <a href="https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236">picked-up that investigation</a> more recently (when implementing the flow-inversion design), emerging from it with Arimo as the clear choice—because Noto Sans is not downloaded for Latin characters... and the Noto for Latin characters, is +3mb big, anyway.</p></details>
+
 #### Patterns
 
 ### Workstation (QT) UIs
 #### History + Overview
+In 2018 the Qubes Workstation began development. [This page](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation) was created & gives a nice overview for folks new to SD-land, around the hows, whys, and early design/research explorations, choices, etc. 
 - [QSS](https://doc.qt.io/qt-5/stylesheet-syntax.html) is QTs "almost kind of but not really" adoption of CSS. It is stated to be current to CSS2 for QT5.14, and does not support properties like line-height. Documentation is sparse and remains unclear around which selectors/classes are supported in which version of QT vs are not. Allie and Gonzalo have busted their humps, to get this stuff straight—much respect!
 
 #### Typography
