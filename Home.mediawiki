@@ -37,7 +37,7 @@ We design for users that need security and anonymity—and while the security pa
 
 
 
-= Team Resources =
+= General UX 101 Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
 === Frontend Dev === 
 * [http://wave.webaim.org/ WebAim] Accessibility tool
