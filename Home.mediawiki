@@ -36,25 +36,6 @@ We design for users that need security and anonymity—and while the security pa
 * [https://github.com/freedomofpress/securedrop-ux/wiki/design Everything else] including our design principles, projects archive, learning materials, and helpful general resources, can be found there!
 
 
-= SD Design Principles =
-What are we trying to achieve in design solutions? Are there shared experiential values among the team we all agree we'd like to see reflected in our built environments? Below is our approach, to date. Don't agree with something, or want to add something? That's part of the process, bring it up in a forthcoming meeting! Nina's [https://docs.google.com/presentation/d/1XGoFyLe_o6LDoLP9Ed9ENz2ML21hpD8nxt9F5JUBzrY/edit?usp=sharing presentation on design principles] has resources that can help inform how to put these to work. "It's not personal, it's a team design principle!"
-
-'''1. Design for users'''
-Whistleblowers are a wide and varied group of humans. Journalists, NGO workers, server admins, and business folks interested in bringing SecureDrop to their organizations, are among the many types of humans that use SecureDrop on the newsroom side of things. Check in with the [https://github.com/freedomofpress/securedrop-ux/wiki/Users Who Are Our Users? page] early and often!
-
-'''2. Guide behavior to inform safe choices'''
-Behavior. What the user can grok in the moment and connect to behavioral actions. Knowledge-informing text is for articles, not in-app text. Cognition » behavior, not learning » memory. Martin should be an especially good person to guide this, having done user research. 
-
-'''3. Seek to contain chaos/confusion in visual & written language choices.'''
-Reduce cognitive friction, cultivate calm. Written language(s), visual language, semiotics; the complete experience journey. Especially challenging when expected Javascript elements being absent, can… well, create confusion. 
-
-'''4. Clear, human, humble, neutral'''
-Aesthetics should be visually appealing and easy to consume, without calling attention to the artifacts themselves.
-SD is the messenger, not the message.
-
-'''5. ACAB'''
-"Policing" approaches to opsec guidance come from the best of intentions, yet carry as many not-obvious drawbacks as policing in civil society does. Unfortunately, wishy-wash wrapped in too many words, is often employed as its alternative. There is a middle ground—and we need to strive towards finding that. It is hard, but The Force is strong with this one. Reading: [https://t.co/40vXhMSR5Y?amp=1 Abolish the Design Police Inside Your Head]
-
 
 = Team Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
