@@ -15,8 +15,8 @@
 ### Design
 - [Prototypes Archive](https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive)
   - Random things by nina, over the months and through the iterations
+- [Design Principles](https://github.com/freedomofpress/securedrop-ux/wiki/design#design-principles)
 - [Active Design Tasks](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3AUxD)
-- [Qubes Workstation](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation)
 - **Major Projects**
   - SI Redesign
   - SD Workstation
