@@ -20,7 +20,8 @@ G00gle Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen
 The "Flow Inversion" design direction being implemented in 2022 in the Source UI, draws from [styles defined on this page, in Figma.](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=572%3A4727). 
 
 **Of Note:** All pages in Figma apart from the "Frankenstein E" page in the "Flow Inversion" Figma file (what's linked to, above), use the font _Noto Sans_. Likewise, most of the other SI Figma files use _Arial_. For the long and storied history of typography in the Web UIs (TL;DR, targeted multi-platform optimization despite Tor w/o JS challenges) using font families nobody's _that_ excited about, see discussion in Issues SDUX[81](https://github.com/freedomofpress/securedrop-ux/issues/81) and SD[6211](https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236).
-<img width="841" alt="Screen Shot 2022-02-12 at 12 37 24 PM" src="https://user-images.githubusercontent.com/8262612/153727570-9a4dcb03-344d-42ba-a7fc-5827c136a1c8.png">
+<img width="847" alt="Screen Shot 2022-02-12 at 1 12 59 PM" src="https://user-images.githubusercontent.com/8262612/153728616-749e602d-6eeb-48b4-a406-b9825e9b3622.png">
+
 
 #### Patterns
 
