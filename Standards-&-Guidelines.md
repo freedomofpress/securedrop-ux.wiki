@@ -48,13 +48,14 @@ In 2018 the Qubes Workstation began development. [This page](https://github.com/
 ## Typography
 G00gle Fonts open licensed [**Montserrat**](https://fonts.google.com/specimen/Montserrat) font family and [**SourceSans Pro** font family](https://fonts.google.com/specimen/Source+Sans+Pro) are what we've chosen to standardize around for the Qubes client UIs. 
 
-![SDW_TypeSpecimins3](https://user-images.githubusercontent.com/8262612/153775911-5e163913-af54-4cf9-a5df-19eaeca108d9.png)
+![SDW_TypeSpecimins4](https://user-images.githubusercontent.com/8262612/153776483-f095f7c8-694f-46ef-bfad-c9d1eab49287.png)
 
 [**Montserrat**](https://fonts.google.com/specimen/Montserrat) is a used for most elements. It's a wider letterform that's both elegant and highly legible in all-caps labels, and in small groupings of words. Montserrat's tall x-height and round letterforms suit its legibility in single sentences and small groupings of words. However, those same attributes wan its legibility when used in paragraphs; especially multiple paragraphs. Its design was inspired by storefront signage in Buenos Aries, and as a typeface that is slightly more expressive and decorative than purely utilitarian, it is considered a _display_ typeface.
 
 [**Source Sans Pro**](https://fonts.google.com/specimen/Source+Sans+Pro) is a narrower letterform, optimised for use on screens and in UIs. It's clear legibility in long sentences and paragraphs is unusually pleasing for a sans-serif font. Source Sans Pro was designed for Adobe as its first open-source typeface. 
 
 Source San Pro being a distinctly narrower font than Montserrat, the two compliment each other nicely to deliver a UI with strong legibility among all components, and clear hierarchies between components. Areas with denser text, or where stuffing the most characters into a width-confined space without compromise to legibility is important, get Source Sans Pro. All other areas, get Montserrat. 
+
 
 ## Design System
 All primary UI components & styling have been documented in our [**SDW Design System on Figma**](https://www.figma.com/file/vs52zFnp5zpEHfCnTI0R3U/Design-System-Library?node-id=261%3A2592). For all states, hex specs, pixel-perfect specs, artwork, interactivity—on buttons, menus, dialogs, and more—go there!
