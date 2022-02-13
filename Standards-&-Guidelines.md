@@ -12,6 +12,7 @@ Related reading: The [racialized language behind Josef Albers' color theory](htt
 
 ### Web UIs
 #### History + Overview
+— tbd —
 #### Typography
 G00gle Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen/Arimo), is what we've chosen to standardize to in all Web UIs. Its [variable](https://web.dev/variable-fonts/) weights are 400-700. 
 
@@ -22,9 +23,8 @@ The "Flow Inversion" design direction being implemented in 2022 in the Source UI
 **Of Note:** All pages in Figma apart from the "Frankenstein E" page in the "Flow Inversion" Figma file (what's linked to, above), use the font _Noto Sans_. Likewise, most of the other SI Figma files use _Arial_. For the long and storied history of typography in the Web UIs (TL;DR, targeted multi-platform optimization despite Tor w/o JS challenges) using font families nobody's _that_ excited about, see discussion in Issues SDUX[81](https://github.com/freedomofpress/securedrop-ux/issues/81) and SD[6211](https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236).
 <img width="810" alt="Screen Shot 2022-02-12 at 6 06 53 PM" src="https://user-images.githubusercontent.com/8262612/153735365-d1e4e0db-1c1d-426a-9869-4b9663f296ff.png">
 
-
-
 #### Patterns
+— tbd —
 
 ### Workstation (QT) UIs
 #### History + Overview
@@ -36,3 +36,4 @@ In 2018 the Qubes Workstation began development. [This page](https://github.com/
 G00gle Fonts' [**Montserrat** font family](https://fonts.google.com/specimen/Montserrat) and [**SourceSans Pro** font family](https://fonts.google.com/specimen/Source+Sans+Pro) are what we've chosen to standardize around for the Qubes client UIs. 
 
 #### Patterns
+— tbd —
