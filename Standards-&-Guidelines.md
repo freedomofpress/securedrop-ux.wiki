@@ -1,4 +1,4 @@
-## Introduction 
+## All Platforms 
 
 Most things exist in more specificity [in SecureDrop's Figma](https://www.figma.com/team_invite/redeem/DCuxY7a7cdKqtYWpiwCKap), so this page is more of a source-of-truth guide, as well as a quick-reference cheatsheet.
 
@@ -9,6 +9,19 @@ It is important to adjust color values in production, when the positioning of ob
 
 Related reading: The [racialized language behind Josef Albers' color theory](https://hyperallergic.com/345021/the-linguistic-overlap-of-color-theory-and-racism/) pedagogy.
 ![CoreColours2](https://user-images.githubusercontent.com/8262612/153639125-654a5b64-574c-4b1b-8121-09f81b052f8f.png)
+
+### Iconography
+Crisply rendered solid [pictographic](https://saffroninteractive.com/a-brief-history-of-pictograms-and-ideograms/) icons that prioritize simple clarity over style, angled corners & line terminals over rounded ones, are solid art (vs line art) that carefully balance proportions of negative/positive space to facilitate legibility at small sizes, and that communicate clear semiotics that cross cultural ideals as widely as possible, have been the goal for choosing or creating new icons and glyphs for SecureDrop, since ~2018ish. 
+
+The "solid/sharp" icons in [**G00gle's Material** icon family](https://material.io/resources/icons/?style=baseline) have been adopted throughout the Web and SDW UIs, and have been nina's go-to resource for glyphs, for both SecureDrop and Qubes. Sometimes custom icons do need to get made (example: the floating head atop squared shoulders, is awful for a generic "user" icon—and my weebles are far cuter), and when those are, targeting the Material icon style from artwork sourced at [The Noun Project](https://thenounproject.com/) (all open source) or Font Awesome (some open source), has been embraced. 
+
+<details><summary>Historically <a href="https://fontawesome.com/"><b>Font Awesome</b></a> had been used...</summary><p>in part because of their mass adoption by the development community, and in part because they're a font family and therefore more efficient to use than PNGs. When Tor began whitelisting fonts for added security to the Tor Browser, that rendered all the FA glyphs in the Web UIs as Tofu—and PNGs have since been adopted... along with replacements to improve the quality of glyphs, as time has permitted.</p> <p>I (nina) personally dislike Font Awesome for a few reasons: first, their stroke terminals are all rounded, which at small sizes contributes to icons rendering "globby." Second, their proportions I also find to be awkward, the smaller an icon is rendered. Third, their semiotics trend North American, to the exclusion of other cultures, on some things; not at all on purpose. It's just a project led by developers, not designers.</p>
+
+<p>Stylistically G00gle's Material Icons family have also been the rendering target, when glyphs picked-up from either TheNounProject or Font Awesome have been adapted for use by SecureDrop. Material's icon family is been tested extensively—in large part because G00gle just has that money to spend—and in part because it's a project led by designers. [IBM's icon library](https://www.ibm.com/design/language/iconography/ui-icons/library) is highly stylized to their brand needs, but has also been led by a team of phenomenal designers—and tested extensively for semiotics with their targeted customers.</p></details> 
+
+![1*kcT41A5GvXp8XrjHjiuc4A](https://user-images.githubusercontent.com/8262612/153775371-1173ebfe-f94c-4842-889b-242c18a06654.png)
+
+
 
 # Web UIs (Source + JI)
 ### History + Overview
