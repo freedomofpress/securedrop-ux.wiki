@@ -35,9 +35,9 @@ In 2018 the Qubes Workstation began development. [This page](https://github.com/
 ## Typography
 G00gle Fonts' open licensed [**Montserrat**](https://fonts.google.com/specimen/Montserrat) font family and [**SourceSans Pro** font family](https://fonts.google.com/specimen/Source+Sans+Pro) are what we've chosen to standardize around for the Qubes client UIs. 
 
-![SDW_TypeSpecimins](https://user-images.githubusercontent.com/8262612/153741780-f54c4be3-6f52-49c3-97e4-b3e5f16beb5a.png)
+![SDW_TypeSpecimins2](https://user-images.githubusercontent.com/8262612/153742666-e95b9218-084e-4773-8987-480d05235407.png)
 
-[**Montserrat**](https://fonts.google.com/specimen/Montserrat) is a used for most elements. It's a wider letterform, and is highly legible in all-caps labels, and small groupings of words. Its tall x-height and round letterforms wan its legibility toward the more cumbersome side in paragraphs; especially multiple paragraphs. Its design was inspired by storefront signage in Buenos Aries, and as a typeface that is slightly more expressive and decorative than purely utilitarian, it is considered a _display_ typeface.
+[**Montserrat**](https://fonts.google.com/specimen/Montserrat) is a used for most elements. It's a wider letterform that's both elegant and highly legible in all-caps labels, and in small groupings of words. Its tall x-height and round letterforms wan its legibility toward the more cumbersome side in paragraphs; especially multiple paragraphs. Its design was inspired by storefront signage in Buenos Aries, and as a typeface that is slightly more expressive and decorative than purely utilitarian, it is considered a _display_ typeface.
 
 [**Source Sans Pro**](https://fonts.google.com/specimen/Source+Sans+Pro) is a narrower letterform, optimised for use on screens and in UIs. It's clear legibility in long sentences and paragraphs is unusually pleasing for a sans-serif font. Source Sans Pro was designed for Adobe as its first open-source typeface. 
 
