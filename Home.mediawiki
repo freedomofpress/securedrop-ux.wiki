@@ -1,7 +1,7 @@
 Once more, but with feeling: '''Please never post information about specific SecureDrop users''' (Sources, Journalists, or Admins) '''to this public wiki.'''
 
 = Welcome! =
-SecureDrop developers and UX practitioners work collaboratively on almost everything. A blab nina wrote to guide that...
+SecureDrop developers and UX practitioners work collaboratively on almost everything. A blab nina wrote with some thoughts on that...
 
 <blockquote><p>UX practitioners are not keepers of some guarded skill or mystical talent. Design is a craft, no different from engineering; it takes years of practicing a craft to do it well and in an informed fashion. Yet everybody is also a designer, in practice. Small decisions in our everyday work vs focused practice.</p>
 
