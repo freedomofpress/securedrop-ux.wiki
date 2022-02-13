@@ -14,7 +14,7 @@ Related reading: The [racialized language behind Josef Albers' color theory](htt
 ### History + Overview
 — tbd —
 ### Typography
-G00gle Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen/Arimo), is what we've chosen to standardize to in all Web UIs. Its [variable](https://web.dev/variable-fonts/) weights are 400-700. It's body use is specified to be 400 weight and 13px `font-size` over 21px `line-height`, with 0.25px `letter-spacing`, and #3D3D3D `color`.
+G00gle Fonts open licensed [**Arimo** variable font family](https://fonts.google.com/specimen/Arimo), is what we've chosen to standardize to in all Web UIs. Its [variable](https://web.dev/variable-fonts/) weights are 400-700. It's body use is specified to be 400 weight and 13px `font-size` over 21px `line-height`, with 0.25px `letter-spacing`, and #3D3D3D `color`.
 
 <details><summary>Why Ari-whaa??</summary><p>Fonts in Tor Browser w/o Javascript are limited to the fonts whitelisted by TorProject, what Tor ships with, and whatever a user may have on their machine. Because SecureDrop is all anti-surveillance & stuff, unlike many products, we have zero idea which platforms (Mac, Win, Lin) most frequently use it. @ninavizz initiated a long investigation to better understand all of this, determined to crack the typography nut within Tor.</p><p>For a while we were using Noto Sans, of the understanding that Tor installed with it. Then @MichaelZ <a href="https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236">picked-up that investigation</a> more recently (when implementing the flow-inversion design), emerging from it with Arimo as the clear choice—because Noto Sans is not downloaded for Latin characters... and the Noto for Latin characters, is +3mb big, anyway.</p></details>
 
@@ -33,7 +33,7 @@ In 2018 the Qubes Workstation began development. [This page](https://github.com/
 - [QSS](https://doc.qt.io/qt-5/stylesheet-syntax.html) is QTs "almost kind of but not really" adoption of CSS. It is stated to be current to CSS2 for QT5.14, and does not support properties like line-height. Documentation is sparse and remains unclear around which selectors/classes are supported in which version of QT vs are not. Allie and Gonzalo have busted their humps, to get this stuff straight—much respect!
 
 ## Typography
-G00gle Fonts' open licensed [**Montserrat**](https://fonts.google.com/specimen/Montserrat) font family and [**SourceSans Pro** font family](https://fonts.google.com/specimen/Source+Sans+Pro) are what we've chosen to standardize around for the Qubes client UIs. 
+G00gle Fonts open licensed [**Montserrat**](https://fonts.google.com/specimen/Montserrat) font family and [**SourceSans Pro** font family](https://fonts.google.com/specimen/Source+Sans+Pro) are what we've chosen to standardize around for the Qubes client UIs. 
 
 ![SDW_TypeSpecimins2](https://user-images.githubusercontent.com/8262612/153742666-e95b9218-084e-4773-8987-480d05235407.png)
 
