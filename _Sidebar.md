@@ -1,25 +1,24 @@
-### Our Users
-- [Who Uses SecureDrop](https://github.com/freedomofpress/securedrop-ux/wiki/Users)
-- Personas, service design, and more!
+[_Who Uses SecureDrop?_](https://github.com/freedomofpress/securedrop-ux/wiki/Users)
+<br/>Learn about SecureDrop's users!
 
-### UX Contributors
+### Contributors
 - [Meetings Page](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings)
 - [**Contribute!**](https://github.com/freedomofpress/securedrop-ux/wiki/Volunteer-Survey)
   - _Really, we need help from practitioners around the world!_
+
+### [Design](https://github.com/freedomofpress/securedrop-ux/wiki/design)
+- [Brand Use Guidelines](https://github.com/freedomofpress/securedrop-ux/wiki/Brand-Use-Guidelines)
+- [UI Standards + Guidelines](https://github.com/freedomofpress/securedrop-ux/wiki/Standards-%26-Guidelines)
+- [Prototypes Archive](https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive)
+  - Random things by nina, over the months and through the iterations
+- [Design Principles](https://github.com/freedomofpress/securedrop-ux/wiki/design#design-principles)
+- [SecureDrop's Figma](https://www.figma.com/team_invite/redeem/DCuxY7a7cdKqtYWpiwCKap)
 
 ### Learn!
 - [About Personas](https://docs.google.com/presentation/d/1gfs10ZcaF3M2ILexsX3XM2jzrGEZpoJuQTnQFBNrxv8/edit?usp=sharing)
 - [About Design Principles](https://docs.google.com/presentation/d/1XGoFyLe_o6LDoLP9Ed9ENz2ML21hpD8nxt9F5JUBzrY/edit?usp=sharing)
 - [How We Figma (and so can you!)](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma)
-
-### Design
-- [Prototypes Archive](https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive)
-  - Random things by nina, over the months and through the iterations
-- [Design Principles](https://github.com/freedomofpress/securedrop-ux/wiki/design#design-principles)
-- [Active Design Tasks](https://github.com/freedomofpress/securedrop-ux/issues?q=is%3Aissue+is%3Aopen+label%3AUxD)
-- **Major Projects**
-  - SI Redesign
-  - SD Workstation
+- [General UX Resources](https://github.com/freedomofpress/securedrop-ux/wiki/design#General_User_Experience_Design_Resources_UxD)
 
 ### Research
 - [General Planning](https://github.com/freedomofpress/securedrop-ux/wiki/General-planning)
