@@ -1,11 +1,6 @@
 [_Who Uses SecureDrop?_](https://github.com/freedomofpress/securedrop-ux/wiki/Users)
 <br/>Learn about SecureDrop's users!
 
-### Contributors
-- [Meetings Page](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings)
-- [**Contribute!**](https://github.com/freedomofpress/securedrop-ux/wiki/Volunteer-Survey)
-  - _Really, we need help from practitioners around the world!_
-
 ### [Design](https://github.com/freedomofpress/securedrop-ux/wiki/design)
 - [Brand Use Guidelines](https://github.com/freedomofpress/securedrop-ux/wiki/Brand-Use-Guidelines)
 - [UI Standards + Guidelines](https://github.com/freedomofpress/securedrop-ux/wiki/Standards-%26-Guidelines)
@@ -13,6 +8,11 @@
   - Random things by nina, over the months and through the iterations
 - [Design Principles](https://github.com/freedomofpress/securedrop-ux/wiki/design#design-principles)
 - [SecureDrop's Figma](https://www.figma.com/team_invite/redeem/DCuxY7a7cdKqtYWpiwCKap)
+
+### Contributors
+- [Meetings Page](https://github.com/freedomofpress/securedrop-ux/wiki/Meetings)
+- [**Contribute!**](https://github.com/freedomofpress/securedrop-ux/wiki/Volunteer-Survey)
+  - _Really, we need help from practitioners around the world!_
 
 ### Learn!
 - [About Personas](https://docs.google.com/presentation/d/1gfs10ZcaF3M2ILexsX3XM2jzrGEZpoJuQTnQFBNrxv8/edit?usp=sharing)
