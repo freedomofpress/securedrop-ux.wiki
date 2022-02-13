@@ -1,12 +1,21 @@
 Once more, but with feeling: '''Please never post information about specific SecureDrop users''' (Sources, Journalists, or Admins) '''to this public wiki.'''
 
-= UX Meetings =
+= Welcome! =
+SecureDrop developers and UX practitioners work collaboratively on almost everything. A blab nina wrote to guide that...
+
+<blockquote><p>UX practitioners are not keepers of some guarded skill or mystical talent. Design is a craft, no different from engineering; it takes years of practicing a craft to do it well and in an informed fashion. Yet everybody is also a designer, in practice. Small decisions in our everyday work vs focused practice.</p>
+
+<p>In an open project ecosystem, its important to respect our colleagues whose craft of practice is different from our own, while also embracing the paradigm that our sandboxes are always open for others from outside our own disciplines to come over and play, outside their regularly practiced craft. At the end of the day all of our work is stronger and everybody has more fun, when that happens.</p>
+
+<p>Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners. Nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect & reciprocity in balance.</p></blockquote>
+
+== UX Meetings ==
 [[Meetings|Public meetings]] are scheduled bi-weekly. You don’t need to be "a member" of the UX team to participate. Just show-up and introduce yourself! RSVP's are appreciated, and meeting agendas typically come together on the [[Meetings|meeting wiki page]], ad-hoc, the day before.
 * Time: [https://www.timeanddate.com/worldclock/fixedtime.html?msg=SecureDrop+UX+Meeting&year=&month=&day=&hour=9&min=00&sec=00&p1=224&am=15 16:30-17:20 UTC (9:30 AM PDT)] every-other Thursday.
 * Place: https://meet.google.com/ekb-kkhf-mrk
 * [[Meetings|Archive of past meetings]] 
 
-== Contribute! ==
+== Contribute ==
 Open, community-based software projects developing tools for humans real needs, need user-centered research and design. Compelled to contribute? Read-on, and [[Volunteer-Survey|please do!]]  
 
 * Please review our [https://github.com/freedomofpress/securedrop/blob/develop/CODE_OF_CONDUCT.md Code of Conduct] should you choose to contribute.
