@@ -1,6 +1,6 @@
 ## All Platforms 
 
-Most things exist in more specificity [in SecureDrop's Figma](https://www.figma.com/team_invite/redeem/DCuxY7a7cdKqtYWpiwCKap), so this page is more of a source-of-truth guide with rationale/reasoning shared for systemic design decisions, as well as a quick-reference cheatsheet.
+Touchpoints exist in more specificity [in SecureDrop's Figma](https://www.figma.com/team_invite/redeem/DCuxY7a7cdKqtYWpiwCKap). This page is more of a source-of-truth guide with rationale/reasoning shared for systemic design decisions, as well as a quick-reference cheatsheet.
 
 ### Color
 Documented below are _most_ colors both in current use, and depreciated; both in the Workstation client, and the Web UIs. 
