@@ -1,13 +1,13 @@
 Once more, but with feeling: '''Please never post information about specific SecureDrop users''' (Sources, Journalists, or Admins) '''to this public wiki.'''
 
 = Welcome! =
-SecureDrop developers and UX practitioners work collaboratively on almost everything. A blab nina wrote with some thoughts on that...
+SecureDrop developers and UX practitioners work collaboratively on almost everything. A blab nina wrote with some th0ts...
 
 <blockquote><p>UX practitioners are not keepers of some guarded skill or mystical talent. Design is a craft, no different from engineering; it takes years of practicing a craft to do it well and in an informed fashion. Yet everybody is also a designer, in practice. Small decisions in our everyday work vs focused practice.</p>
 
 <p>Perspectives are often needed from non-practitioners of each craft to push that craft's boundaries, and sometimes perspectives or specialized execution are needed from skilled practitioners.</p>
 
-<p>Learning happens through critique, through dialog, and through open sharing. Nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect & reciprocity in balance. At the end of the day all of our work is stronger and everybody has more fun, when we come together like this.</p></blockquote>
+<p>Learning happens through critique, through dialog, and through open sharing. Nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom all come together in projects as makers. Respect & reciprocity in balance, with service to our end users as a shared goal. At the end of the day all of our work is stronger and everybody has more fun, when we come together like this.</p></blockquote>
 
 == UX Meetings ==
 [[Meetings|Public meetings]] are scheduled bi-weekly. You don’t need to be "a member" of the UX team to participate. Just show-up and introduce yourself! RSVP's are appreciated, and meeting agendas typically come together on the [[Meetings|meeting wiki page]], ad-hoc, the day before.
