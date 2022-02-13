@@ -8,10 +8,11 @@ Figma is a tool we use, for UX design and UX/dev collaboration. Please follow th
 1. **Ask Erik to invite you to join the _SecureDrop_ project on Figma.** Check spam folders, yay!
 2. Find the email, click on the thing in the email—it will take you to [Figma.com](http://www.figma.com) to create credentials + log in.
 4. Once you're logged-in, your view should mimic the UI shown below.
+![FigmaOverview](https://user-images.githubusercontent.com/8262612/153777860-089546ef-cac0-4213-b5b8-55398f8016cc.png)
 5. Custom [tutorial videos to navigating the SecureDrop Figma](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#tutorials) stuff, are at the bottom of the page—check 'em out as you have the time! There's also an [FAQ](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#FAQ) if you're slapping your forehead and just want a quick answer. Finally, there's the Figma channel in Slack (FPF internal) or Gitter!
-6. Many "Projects" have README files; named README and showing as giant pink rectangles with white text, in the preview. Please find and read before diving into any files for edits.
-![figmaagain](https://user-images.githubusercontent.com/8262612/140421011-3b9d5500-807c-4fd9-ab03-b65cf255fcd6.png)
+6. If you're on a Qubes machine, getting a Windows Template to run the Figma client in a Windows qube, is recommended. Figma's UI is mostly identical between the web and the client versions—just, the client version has tabs which make navigating multiple files _much_ easier.
 7. If so inclined to actually play around with things in Figma, that will require a paid "editor" seat. The cost is $15/mo per editor, just ask Erik and he'll likely be down to add you for a month (or longer if you make use of it). _Designer here coughs and adds, the more developers using Figma as editors, the merrier!_
+
 
 ## FAQ
 **Q:** This is great! How can I provide feedback to works in progress?
