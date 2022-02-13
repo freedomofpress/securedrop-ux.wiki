@@ -17,7 +17,7 @@
 ### Learn!
 - [About Personas](https://docs.google.com/presentation/d/1gfs10ZcaF3M2ILexsX3XM2jzrGEZpoJuQTnQFBNrxv8/edit?usp=sharing)
 - [About Design Principles](https://docs.google.com/presentation/d/1XGoFyLe_o6LDoLP9Ed9ENz2ML21hpD8nxt9F5JUBzrY/edit?usp=sharing)
-- [How We Figma (and so can you!)](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma)
+- [How We **Figma** (and so can you!)](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma)
 - [General UX Resources](https://github.com/freedomofpress/securedrop-ux/wiki/design#General_User_Experience_Design_Resources_UxD)
 
 ### Research
