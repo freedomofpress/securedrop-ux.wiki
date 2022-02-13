@@ -44,7 +44,7 @@ G00gle Fonts open licensed [**Montserrat**](https://fonts.google.com/specimen/Mo
 Source San Pro being a distinctly narrower font than Montserrat, the two compliment each other nicely to deliver a UI with strong legibility among all components, and clear hierarchies between components. Areas with denser text, or where stuffing the most characters into a width-confined space without compromise to legibility is important, get Source Sans Pro. All other areas, get Montserrat. 
 
 ## Design System
-All primary UI components & styling have been documented in our [**SDW Design System on Figma**](https://www.figma.com/file/vs52zFnp5zpEHfCnTI0R3U/SDW-Design-System?node-id=0%3A1). For all states, hex specs, pixel-perfect specs, artwork, interactivity—go there!
+All primary UI components & styling have been documented in our [**SDW Design System on Figma**](https://www.figma.com/file/vs52zFnp5zpEHfCnTI0R3U/Design-System-Library?node-id=261%3A2592). For all states, hex specs, pixel-perfect specs, artwork, interactivity—on buttons, menus, dialogs, and more—go there!
 
 ## Components aka "Functional Regions"
 ![Functional Regions — Beta](https://user-images.githubusercontent.com/8262612/153741354-20138fa6-a660-4f7d-a547-6608b69e23f5.png)
