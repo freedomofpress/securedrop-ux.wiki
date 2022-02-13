@@ -14,13 +14,13 @@ Related reading: The [racialized language behind Josef Albers' color theory](htt
 ### History + Overview
 — tbd —
 ### Typography
-G00gle Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen/Arimo), is what we've chosen to standardize to in all Web UIs. Its [variable](https://web.dev/variable-fonts/) weights are 400-700. 
+G00gle Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen/Arimo), is what we've chosen to standardize to in all Web UIs. Its [variable](https://web.dev/variable-fonts/) weights are 400-700. It's body use is specified to be 400 weight and 13px `font-size` over 21px `line-height`, with 0.25px `letter-spacing`, and #3D3D3D `color`.
 
 <details><summary>Why Ari-whaa??</summary><p>Fonts in Tor Browser w/o Javascript are limited to the fonts whitelisted by TorProject, what Tor ships with, and whatever a user may have on their machine. Because SecureDrop is all anti-surveillance & stuff, unlike many products, we have zero idea which platforms (Mac, Win, Lin) most frequently use it. @ninavizz initiated a long investigation to better understand all of this, determined to crack the typography nut within Tor.</p><p>For a while we were using Noto Sans, of the understanding that Tor installed with it. Then @MichaelZ <a href="https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236">picked-up that investigation</a> more recently (when implementing the flow-inversion design), emerging from it with Arimo as the clear choice—because Noto Sans is not downloaded for Latin characters... and the Noto for Latin characters, is +3mb big, anyway.</p></details>
 
 The "Flow Inversion" design direction being implemented in 2022 in the Source UI, draws from [styles defined on this page, in Figma](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=572%3A4727). 
 
-<img width="810" alt="Screen Shot 2022-02-12 at 6 06 53 PM" src="https://user-images.githubusercontent.com/8262612/153735365-d1e4e0db-1c1d-426a-9869-4b9663f296ff.png">
+<img width="810" alt="Screen Shot 2022-02-13 at 12 06 01 AM" src="https://user-images.githubusercontent.com/8262612/153744705-3ca725ea-f9d3-40d7-a893-bc723bcb7bc0.png">
 
 **Of Note:** All pages in Figma apart from the "Frankenstein E" page in the "Flow Inversion" Figma file (what's linked to, above), use the font _Noto Sans_. Likewise, most of the other SI Figma files use _Arial_. For the long and storied history of typography in the Web UIs (TL;DR, targeted multi-platform optimization despite Tor w/o JS challenges) using font families nobody's _that_ excited about, see discussion in Issues SDUX[81](https://github.com/freedomofpress/securedrop-ux/issues/81) and SD[6211](https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236).
 
