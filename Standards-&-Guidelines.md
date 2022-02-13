@@ -10,30 +10,39 @@ It is important to adjust color values in production, when the positioning of ob
 Related reading: The [racialized language behind Josef Albers' color theory](https://hyperallergic.com/345021/the-linguistic-overlap-of-color-theory-and-racism/) pedagogy.
 ![CoreColours2](https://user-images.githubusercontent.com/8262612/153639125-654a5b64-574c-4b1b-8121-09f81b052f8f.png)
 
-### Web UIs
-#### History + Overview
+# Web UIs (Source + JI)
+### History + Overview
 — tbd —
-#### Typography
+### Typography
 G00gle Fonts' [**Arimo** variable font family](https://fonts.google.com/specimen/Arimo), is what we've chosen to standardize to in all Web UIs. Its [variable](https://web.dev/variable-fonts/) weights are 400-700. 
 
 <details><summary>Why Ari-whaa??</summary><p>Fonts in Tor Browser w/o Javascript are limited to the fonts whitelisted by TorProject, what Tor ships with, and whatever a user may have on their machine. Because SecureDrop is all anti-surveillance & stuff, unlike many products, we have zero idea which platforms (Mac, Win, Lin) most frequently use it. @ninavizz initiated a long investigation to better understand all of this, determined to crack the typography nut within Tor.</p><p>For a while we were using Noto Sans, of the understanding that Tor installed with it. Then @MichaelZ <a href="https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236">picked-up that investigation</a> more recently (when implementing the flow-inversion design), emerging from it with Arimo as the clear choice—because Noto Sans is not downloaded for Latin characters... and the Noto for Latin characters, is +3mb big, anyway.</p></details>
 
-The "Flow Inversion" design direction being implemented in 2022 in the Source UI, draws from [styles defined on this page, in Figma.](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=572%3A4727). 
+The "Flow Inversion" design direction being implemented in 2022 in the Source UI, draws from [styles defined on this page, in Figma](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=572%3A4727). 
 
-**Of Note:** All pages in Figma apart from the "Frankenstein E" page in the "Flow Inversion" Figma file (what's linked to, above), use the font _Noto Sans_. Likewise, most of the other SI Figma files use _Arial_. For the long and storied history of typography in the Web UIs (TL;DR, targeted multi-platform optimization despite Tor w/o JS challenges) using font families nobody's _that_ excited about, see discussion in Issues SDUX[81](https://github.com/freedomofpress/securedrop-ux/issues/81) and SD[6211](https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236).
 <img width="810" alt="Screen Shot 2022-02-12 at 6 06 53 PM" src="https://user-images.githubusercontent.com/8262612/153735365-d1e4e0db-1c1d-426a-9869-4b9663f296ff.png">
 
-#### Patterns
+**Of Note:** All pages in Figma apart from the "Frankenstein E" page in the "Flow Inversion" Figma file (what's linked to, above), use the font _Noto Sans_. Likewise, most of the other SI Figma files use _Arial_. For the long and storied history of typography in the Web UIs (TL;DR, targeted multi-platform optimization despite Tor w/o JS challenges) using font families nobody's _that_ excited about, see discussion in Issues SDUX[81](https://github.com/freedomofpress/securedrop-ux/issues/81) and SD[6211](https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236).
+
+### Components + Patterns
 — tbd —
 
-### Workstation (QT) UIs
-#### History + Overview
+# Workstation (QT) UIs
+## History + Overview
 In 2018 the Qubes Workstation began development. [This page](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation) was created & gives a nice overview for folks new to SD-land, around the hows, whys, and early design/research explorations, choices, etc. 
 - [QSS](https://doc.qt.io/qt-5/stylesheet-syntax.html) is QTs "almost kind of but not really" adoption of CSS. It is stated to be current to CSS2 for QT5.14, and does not support properties like line-height. Documentation is sparse and remains unclear around which selectors/classes are supported in which version of QT vs are not. Allie and Gonzalo have busted their humps, to get this stuff straight—much respect!
 
-#### Typography
+## Typography
+G00gle Fonts' open licensed [**Montserrat**](https://fonts.google.com/specimen/Montserrat) font family and [**SourceSans Pro** font family](https://fonts.google.com/specimen/Source+Sans+Pro) are what we've chosen to standardize around for the Qubes client UIs. 
 
-G00gle Fonts' [**Montserrat** font family](https://fonts.google.com/specimen/Montserrat) and [**SourceSans Pro** font family](https://fonts.google.com/specimen/Source+Sans+Pro) are what we've chosen to standardize around for the Qubes client UIs. 
+![SDW_TypeSpecimins](https://user-images.githubusercontent.com/8262612/153741780-f54c4be3-6f52-49c3-97e4-b3e5f16beb5a.png)
 
-#### Patterns
-— tbd —
+[**Montserrat**](https://fonts.google.com/specimen/Montserrat) is a used for most elements. It's a wider letterform, and is highly legible in all-caps labels, and small groupings of words. Its tall x-height and round letterforms wan its legibility toward the more cumbersome side in paragraphs; especially multiple paragraphs. Its design was inspired by storefront signage in Buenos Aries, and as a typeface that is slightly more expressive and decorative than purely utilitarian, it is considered a _display_ typeface.
+
+[**Source Sans Pro**](https://fonts.google.com/specimen/Source+Sans+Pro) is a narrower letterform, optimised for use on screens and in UIs. It's clear legibility in long sentences and paragraphs is unusually pleasing for a sans-serif font. Source Sans Pro was designed for Adobe as its first open-source typeface. 
+
+Source San Pro being a distinctly narrower font than Montserrat, the two compliment each other nicely to deliver a UI with strong legibility and just a touch of character. 
+
+
+## Components aka "Functional Regions"
+![Functional Regions — Beta](https://user-images.githubusercontent.com/8262612/153741354-20138fa6-a660-4f7d-a547-6608b69e23f5.png)
