@@ -3,7 +3,7 @@
 Most things exist in more specificity [in SecureDrop's Figma](https://www.figma.com/team_invite/redeem/DCuxY7a7cdKqtYWpiwCKap), so this page is more of a source-of-truth guide, as well as a quick-reference cheatsheet.
 
 ### Color
-Documented below are _most_ colors both in current use, and depreciated. 
+Documented below are _most_ colors both in current use, and depreciated; both in the Workstation client, and the Web UIs. 
 
 It is important to adjust color values in production, when the positioning of objects together creates a [helation effect](https://medium.com/@huedoku/halation-is-not-magic-rather-its-4017d0b12434), or [an adjacent color value changes the perceived color value](https://www.designersreviewofbooks.com/2010/10/interaction-of-color-by-josef-albers/) of a standardized hex value. It is important for designers to recognize these situations, and to modify colors accordingly—and communicate those deviations from standardized colors, to developers. 
 
