@@ -37,9 +37,10 @@ We design for users that need security and anonymity—and while the security pa
 
 
 
-= General UX 101 Resources =
+= General Resources =
 Best practice guides for user-centric decisions and activities for design/research practitioners and non-practicioners, alike!
 === Frontend Dev === 
+* [https://petercollingridge.appspot.com/svg-optimiser Peter Coolingridge's SVG Optimiser Tool]. Nina's favorite; it requires cut-and-paste of big/messy SVG text to get tidier SVG text, but it's a great tool—and the best I've yet seen.
 * [http://wave.webaim.org/ WebAim] Accessibility tool
 * [https://material.io/design/usability/bidirectionality.html#localization Bi-directionality in Localization best practices] via the fine folks on the material.io team!
 * '''[https://www.patternfly.org Patternfly library]'''
