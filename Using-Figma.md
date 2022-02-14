@@ -8,17 +8,20 @@ Figma is a tool we use, for UX design and UX/dev collaboration. Please follow th
 1. **Ask Erik to invite you to join the _SecureDrop_ project on Figma.** Check spam folders, yay!
 2. Find the email, click on the thing in the email—it will take you to [Figma.com](http://www.figma.com) to create credentials + log in.
 4. Once you're logged-in, your view should mimic the UI shown below.
-![FigmaOverview](https://user-images.githubusercontent.com/8262612/153777860-089546ef-cac0-4213-b5b8-55398f8016cc.png)
+<img width="1416" alt="FigmaOverview3" src="https://user-images.githubusercontent.com/8262612/153942980-470cc5ed-0883-4182-b856-52dc8744f342.png">
 5. Custom [tutorial videos to navigating the SecureDrop Figma](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#tutorials) stuff, are at the bottom of the page—check 'em out as you have the time! There's also an [FAQ](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#FAQ) if you're slapping your forehead and just want a quick answer. Finally, there's the Figma channel in Slack (FPF internal) or Gitter!
-6. If you're on a Qubes machine, getting a Windows Template to run the Figma client in a Windows qube, is recommended. Figma's UI is mostly identical between the web and the client versions—just, the client version has tabs which make navigating multiple files _much_ easier.
+6. If you're on a Qubes machine, getting **a Windows Template to run the Figma client** in a Windows qube, is recommended. Figma's UI is mostly identical between the web and the client versions—just, the client version has tabs which make navigating multiple files _much_ easier.
 7. If so inclined to actually play around with things in Figma, that will require a paid "editor" seat. The cost is $15/mo per editor, just ask Erik and he'll likely be down to add you for a month (or longer if you make use of it). _Designer here coughs and adds, the more developers using Figma as editors, the merrier!_
 
 
 ## FAQ
-**Q:** This is great! How can I provide feedback to works in progress?
-<br/><b>A:</b> Hooray! Click on the speech-bubble UI widget in the top bar, and leave a comment. If you @ whomever's attention you want, they'll get a notification. 
+**Q:** **This is great! How can I provide feedback to works in progress?**
+<br/><b>A:</b> Hooray! Click on the speech-bubble UI widget in the top bar, and leave a comment. If you @ whomever's attention you want, they'll get a notification; however you cannot "@" someone who's not already an "editor" (ie: paid seat). 
 
-**Q:** I find the comments hard to follow—halp?
+**Q:** **How can I edit what shows in a file's Thumbnail?**
+<br/><b>A:</b> Each file will have a "Page" within it, called THUMBNAIL (yep, in all caps!) at the top of the list of pages, in the upper-left of the UI when viewing the file. Click there, and read the _wealth_ of pink instructions (because yes, I know everybody _loves_ my wealth of pink annotations).
+
+**Q:** **I find the comments hard to follow—halp?**
 <br/><b>A:</b> It's not just you—they kinda are! Some tips: Whenever there's a red-dot on the speech bubble on left of the top-bar, you have unseen comments. Likewise, new comments are always shown at the bottom of a thread. So, you kinda have to hunt for them. Look for the red dots. When there's a red dot at the top of the far right panel or on the bubble at the top left, you have unseen comments. Each comment thread is numbered, too—so the big numbers next to the dots, are those numbers. Not the number of comments on each thread.<details><summary>Check it out...</summary>
 <br/>
 Comment `#3` and `#5` are shown, below. Comment `#5` has one reply, and Comment `#3` has three replies. Comments with comments, it confusing! <br/>
@@ -26,12 +29,12 @@ Comment `#3` and `#5` are shown, below. Comment `#5` has one reply, and Comment 
 <img width="400" align="top" alt="comments thread" src="https://user-images.githubusercontent.com/8262612/140658708-813d2475-15c2-4186-b255-ab63a9835ec1.png">
 
 
-**Q:** I can't find any of the editing controls.
+**Q:** **I can't find any of the editing controls.**
 <br/><b>A:</b> If you clicked on a link in an issue, or for a prototype, and it looks like the below—you're only looking at the prototype. Log in as explained above, and you will see the SecureDrop project.
 ![FigmaProto](https://user-images.githubusercontent.com/8262612/140418594-cf8c60b7-27b1-4ada-9fab-7529f6ec4575.png)
 
 
-**Q:** I still can't find any of the editing controls!
+**Q:** **I still can't find any of the editing controls!**
 <br/><b>A:</b> When you're logged in they should be to the far right in a column. 
 <details><summary>Check it out...</summary>
 In the far right column there is a big 'ol panel. It has 3 tabs at the top, "Design," "Prototype," and "Inspect."
@@ -43,10 +46,21 @@ If you're looking for CSS values or measurements, have the "Inspection" tab sele
 <img width="1431" alt="Screen Shot 2021-11-04 at 2 20 33 PM" src="https://user-images.githubusercontent.com/8262612/140422114-5e1ef5dc-69a6-40c6-b08a-459516abd46e.png">
 </details>
 
-**Q:** How can I get back to that groovy picker page with all the SecureDrop projects on it?
-<br/><b>A:</b> Navigating Figma's web UI can be a bit of a bear with some high level things. Hoping they get a Linux client, soon. (sighs) see screenshot, below; find the Figma "F" in the top left, click on it, and navigate "Back To Files." May The Force be with you!
+**Q:** **How can I get back to that groovy picker page with all the SecureDrop projects on it?**
+<br/><b>A:</b> Navigating Figma's web UI can be a bit of a bear with some high level things. Hoping they get a Linux client, soon. (sighs) see screenshot, below; find the Figma "F" in the top left, click on it, and navigate "Back To Files." 
+
+If you're on Qubes, get a Windows Template and install the Windoze client if this really bugs ya. The client experience offers tabs w/in the client, including an omnipresent files browser tab. 
 
 <img width="746" alt="Screen Shot 2021-11-04 at 2 18 20 PM" src="https://user-images.githubusercontent.com/8262612/140422098-03401af7-4be8-4737-9112-d9284dab283a.png">
+
+**Q:** **I need a color value, but I see that the color of an object is created with an opacity value or other filter put onto a standardized color—help?**
+<br/><b>A:</b> No worries! Create a new shape anywhere, and go to assign it a Fill color—not from the SD Color library (click the chain-link icon next to the library color's name, if it shows one). In the top-left of the color picker should be an eyedropper tool. Click the eyedropper atop the value you'd like to get a straight hex for—and it will fill your new shape, with that value. TL;DR, designers should do this for you, but we don't always catch everything or have the luxury of time—so if the designer has gone snowboarding or fishing, this is how they'd do it.
+
+**Q:** **How can I fix the prototype on a "Fresh Sketch Import" file?**
+<br/><b>A:</b> All of the Invision prototypes were made from Sketch, using a 3rd party tool (Craft). Unfortunately, the Craft-managed interactivity did not get imported into Figma, with the core Sketch files. Additionally, many of the Sketch native text objects seem to break when Figma imports files. An easy thing to fix, but you have to go through each screen one-by-one and re-set a number of values, to fix. Hence, the "Fresh Sketch Import" label. 
+
+**Q:** **What are the pages called "Symbols" for?**
+<br/><b>A:</b> Symbols are how Sketch did what Figma calls Components; but without interactivity. When files are directly imported, many of the child-objects of Symbols will sill link to their Components on that page. Because it doesn't make sense to store all Components for an in-progress file on a separate page, that is not a common Figma practice—but the pages on files originally created in Sketch, remain.
 
 ## Tutorials!
 The below videos are being created by Nina, as ~5-20min videos to learn from. If videos already exist in the Figma community that accurately reflect how we're doing things, I'll put them there, too! Sorry, they'd each be a lot shorter if I were a pro at doing learning materials. 
