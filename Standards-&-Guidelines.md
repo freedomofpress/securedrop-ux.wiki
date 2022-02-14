@@ -30,7 +30,7 @@ There are three different experiences for each of our three different user roles
 All SecureDrop Web UIs are optimised to work with the <a href="https://tb-manual.torproject.org/security-settings/">Tor Browser set to work in "Safest" mode</a>. The SI is only available as an .onion, and journalists are strongly encouraged to use the JI in Tor Browser's _Safest_ mode. What's the significance? Mostly that **Javascript, SVGs, and non-whitelisted (so, most) fonts, are all blocked from use**; which doesn't seem like a big deal, but in practice is quite a big deal for shaping an experience that is intuitive...  
 
 <details><summary>Continue Reading</summary> ...and usable to folks more cognitively "trained" by everyday consumer web experiences. These limitations are why users can only upload a single file, today; why there is no "processing" state or spinner when an upload is happening; why a clear error message cannot display when a user selects a file that's more than 500mb; and, why all error/success messages are hard-coded into pages. 
-</br>
+<br/>
 <p>SecureDrop's earliest UIs were built and shaped by OSS developers whose expertise were security and Python. While the desire for usability was certainly strong, an <i>awareness</i> of consumer web experience norms and how conditioned most folks nowadays are to those things, wasn't really present. An initial, <a href="https://github.com/freedomofpress/securedrop-docs/tree/875b02dbb5308b4d1e2a70e50ea5bb13ce1c4d55/docs/images/manual/screenshots">light redesign happened in 2016</a>, and the branding was updated in 2019. That, combined with resource scarcity, kept the front-end development of the JI, AI, and SI, sparse over the years. The "Inverted Flow" redesign of the Source UI is the first major step towards bringing the SI more inline with UX best practices for consumer software experiences.</p></details> 
  
 ### Typography
@@ -45,7 +45,17 @@ The "Flow Inversion" design direction being implemented in 2022 in the Source UI
 **Of Note:** All pages in Figma apart from the "Frankenstein E" page in the "Flow Inversion" Figma file (what's linked to, above), use the font _Noto Sans_. Likewise, most of the other SI Figma files use _Arial_. For the long and storied history of typography in the Web UIs (TL;DR, targeted multi-platform optimization despite Tor w/o JS challenges) using font families nobody's _that_ excited about, see discussion in Issues SDUX[81](https://github.com/freedomofpress/securedrop-ux/issues/81) and SD[6211](https://github.com/freedomofpress/securedrop/issues/6211#issuecomment-1026934236).
 
 ### Components + Patterns
-— tbd —
+#### Source UI
+The design system looking forward (from early 2022), is being updated in two separate releases. First, from the ["Frankenstein E" design direction](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=572%3A4727). Second, from the [full Inverted Flow design direction](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=400%3A1938) (as it is in Figma, now). The pieces and components as described in GitHub tickets and the Figma, are shown below. Interactive patterns have been discussed, and as much as possible are shown in Figma. 
+<details><summary>Buttons + Links</summary> —tbd— </details>
+<details><summary>Welcome gate</summary> —tbd— </details>
+<details><summary>"Index" page</summary> —tbd— </details>
+<details><summary>Upload/Compose box</summary> —tbd— </details>
+<details><summary>"Keep In Touch" page</summary> —tbd— </details>
+<details><summary>Passphrase widget</summary> —tbd— </details>
+<details><summary>Replies box</summary> —tbd— </details>
+<details><summary>Sign In page</summary> —tbd— </details>
+<details><summary>Footer</summary> —tbd— </details>
 
 # Workstation (QT) UIs
 ## History + Overview
