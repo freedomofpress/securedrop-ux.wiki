@@ -9,6 +9,7 @@ Figma is a tool we use, for UX design and UX/dev collaboration. Please follow th
 2. Find the email, click on the thing in the email—it will take you to [Figma.com](http://www.figma.com) to create credentials + log in.
 4. Once you're logged-in, your view should mimic the UI shown below.
 <img width="1416" alt="FigmaOverview3" src="https://user-images.githubusercontent.com/8262612/153942980-470cc5ed-0883-4182-b856-52dc8744f342.png">
+
 5. Custom [tutorial videos to navigating the SecureDrop Figma](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#tutorials) stuff, are at the bottom of the page—check 'em out as you have the time! There's also an [FAQ](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma#FAQ) if you're slapping your forehead and just want a quick answer. Finally, there's the Figma channel in Slack (FPF internal) or Gitter!
 6. If you're on a Qubes machine, getting **a Windows Template to run the Figma client** in a Windows qube, is recommended. Figma's UI is mostly identical between the web and the client versions—just, the client version has tabs which make navigating multiple files _much_ easier.
 7. If so inclined to actually play around with things in Figma, that will require a paid "editor" seat. The cost is $15/mo per editor, just ask Erik and he'll likely be down to add you for a month (or longer if you make use of it). _Designer here coughs and adds, the more developers using Figma as editors, the merrier!_
@@ -111,11 +112,5 @@ The below videos are being created by Nina, as ~5-20min videos to learn from. If
 
 ***
 
-_General Aside:_ UX practitioners are not keepers of some guarded skill or mystical talent. Design is a _craft_, no different from engineering; it takes years of practicing a craft to do it well and in an informed fashion. Yet everybody is also a designer, in practice. Small decisions in our everyday work vs focused practice. 
-
-In an open project ecosystem, we each respect our colleagues whose craft of practice is different from our own, while also embracing the paradigm that our sandboxes are always open for others from outside our own disciplines to come over and play, outside their regularly practiced craft. At the end of the day all of our work is stronger and everybody has more fun, when that happens. 
-
-Some perspectives are needed from non-practitioners of each craft to push that craft's boundaries, and some perspectives are needed from skilled practitioners. Nobody is an "expert;" only "skilled practitioners" and "enthusiasts," whom at the end of the day all come together to build project together as makers. Respect & reciprocity in balance. :)
-
-
+_General Aside:_ UX practitioners are not keepers of some guarded skill or mystical talent. All of this is more fun, when developers have Editor seats, and play along! :) 
 
