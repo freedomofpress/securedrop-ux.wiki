@@ -57,6 +57,9 @@ If you're on Qubes, get a Windows Template and install the Windoze client if thi
 **Q:** **I need a color value, but I see that the color of an object is created with an opacity value or other filter put onto a standardized color—help?**
 <br/><b>A:</b> No worries! Create a new shape anywhere, and go to assign it a Fill color—not from the SD Color library (click the chain-link icon next to the library color's name, if it shows one). In the top-left of the color picker should be an eyedropper tool. Click the eyedropper atop the value you'd like to get a straight hex for—and it will fill your new shape, with that value. TL;DR, designers should do this for you, but we don't always catch everything or have the luxury of time—so if the designer has gone snowboarding or fishing, this is how they'd do it.
 
+**Q:** **Ack! I used to be able to export art to make PNGs, and now I can't?**
+<br/><b>A:</b>In the very upper-right you should see a blue "Share" button. Just underneath that, at the top of the Right UI column, are three tabbed headers — Design, Prototype, and Inspect. Code is what shows under "Inspect," and for some dumb reason "Export" is only visible at the bottom of the "Design" pane. 
+
 **Q:** **How can I fix the prototype on a "Fresh Sketch Import" file?**
 <br/><b>A:</b> All of the Invision prototypes were made from Sketch, using a 3rd party tool (Craft). Unfortunately, the Craft-managed interactivity did not get imported into Figma, with the core Sketch files. Additionally, many of the Sketch native text objects seem to break when Figma imports files. An easy thing to fix, but you have to go through each screen one-by-one and re-set a number of values, to fix. Hence, the "Fresh Sketch Import" label. 
 
