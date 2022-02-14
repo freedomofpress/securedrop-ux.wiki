@@ -46,7 +46,7 @@ The "Flow Inversion" design direction being implemented in 2022 in the Source UI
 
 ### Components + Patterns
 #### Source UI
-The design system looking forward (from early 2022), is being updated in two separate releases. First, from the ["Frankenstein E" design direction](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=572%3A4727). Second, from the [full Inverted Flow design direction](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=400%3A1938) (as it is in Figma, now). The pieces and components as described in GitHub tickets and the Figma, are shown below. Interactive patterns have been discussed, and as much as possible are shown in Figma. 
+The design system looking forward (from early 2022), is being updated in two separate releases. First, from the ["Frankenstein E" design direction](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=572%3A4727). Second, from the [full Inverted Flow design direction](https://www.figma.com/file/rHT1RE7zpNttqIGdZpPkhQ/SI_FlowInversion-deux?node-id=400%3A1938) (as it is in Figma, now). The pieces and components as described in GitHub tickets and the Figma, are shown below. Interactive patterns have been discussed, and as much as possible are shown in Figma. The below is mostly to guide team conversation.
 <details><summary>Buttons + Links</summary> —tbd— </details>
 <details><summary>Welcome gate</summary> —tbd— </details>
 <details><summary>"Index" page</summary> —tbd— </details>
@@ -56,6 +56,7 @@ The design system looking forward (from early 2022), is being updated in two sep
 <details><summary>Replies box</summary> —tbd— </details>
 <details><summary>Sign In page</summary> —tbd— </details>
 <details><summary>Footer</summary> —tbd— </details>
+
 #### Journalist/Admin Experience
 The SASS controlling the JI/AI screens is shared with today's (as of this writing) SI. The "Inverted Flow" direction is being coded to give the SI its own styles. As such, the JI/AI will live on, appearing slightly different from the SI. The JI also does use Javascript, but is coded to gracefully degrade. Because the SD team is developing the Workstation experience as the next-generation of SecureDrop, the JI is likely to be phased-out... so does not receive much UX love. The AI is TBD, but also receives little love as its users are heavily trained and expected to be comfortable on the command-line.
 <details><summary>All Sources table</summary> —tbd— </details>
