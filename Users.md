@@ -18,7 +18,33 @@ For personas themselves, we use examples of real-life whistle-blowers. Because S
   - [Source User Profiles (below) PDF](https://drive.google.com/open?id=1mdbXFtLmRo_ee7RLGhoyAgfroLBc56Rv)
   - [Source Persona: Karen](https://drive.google.com/open?id=1OeVT5_iiwVROHnjkF8gNxlui2zottLQr)
   - [Source Research Preso](https://drive.google.com/open?id=1cBsLkW1wTGV5KTvJD2ST8yRrVET4Lw37)
+
 ![SDpersonas022](https://user-images.githubusercontent.com/8262612/142741585-6c8062b1-099b-4f91-ad1d-e7e24cb7e46f.png)
+
+#### Profiles framework considerations
+- Position w/in power-structure their whistleblowing challenges
+- Situational motivation for whistleblowing
+- Risk tolerance
+- Motivation for enduring that risk
+- Technical capabilities
+
+#### Sources SD desires to support in differing degrees
+- Technical Public Servant
+- Non-Technical Public Servant
+- Non-management worker
+- Industry Gatekeeper (management worker)
+- Industry Underdog (small biz owner)
+- Celebrity Sexual Assault Survivor
+
+#### Sources SD desires to Discourage
+- Misdirected source
+- Recent crime victim
+- Targeted Individuals
+- "Tinfoil Hat" source
+
+#### Sources to neither encourage or discourage
+- Social Justice Warriors 
+
 
 ## Backstage (Newsroom) Users
 ![BackstageSD](https://user-images.githubusercontent.com/8262612/142741345-229bc8b6-1cf0-42bc-adbf-89098742b36b.png)
