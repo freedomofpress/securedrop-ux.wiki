@@ -52,8 +52,8 @@ The design system looking forward (from early 2022), is being updated in two sep
 <details><summary>Core Components</summary> —tbd— </details>
 <details><summary>Upload/Compose box</summary> —tbd— </details>
 <details><summary>Replies box</summary> —tbd— </details>
-<details><summary>Source Safety Guide</summary> —tbd— </details>
-<details><summary>Source User Guide</summary> —tbd— </details>
+<details><summary>Source <i>Safety</i> Guide</summary> —tbd— </details>
+<details><summary>Source <i>User</i> Guide</summary> —tbd— </details>
 <details><summary>Footer</summary> —tbd— </details>
 <details><summary>Licensing</summary> —icons, fonts, attribution for ux contribs, tbd— </details>
 
