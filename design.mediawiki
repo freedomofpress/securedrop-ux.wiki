@@ -20,7 +20,7 @@ SD is the messenger, not the message.
 = SecureDrop UxD Resources=
 == Learning ==
 * [https://docs.google.com/presentation/d/1sjfm-BbfVuvJBgSrMEg-dbWXzgLzlYM3Rx_gD9Yxfv0/edit?usp=sharing design framework] preso nina did to provide structure to how/why ui design problems get solved as they do.
-** [https://www.divio.com/blog/documentation/] Writing usable documentation; often referenced by erik for writing SD docs.
+** [https://www.divio.com/blog/documentation/ Divio's guide] to writing usable documentation; often referenced by erik for writing SD docs.
 
 == GitHub Issues ==
 * [https://github.com/freedomofpress/securedrop-ux/issues Active tasks] in this repo
