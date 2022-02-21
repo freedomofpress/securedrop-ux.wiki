@@ -1,3 +1,7 @@
+## NOTE
+The below was created when UX for SecureDrop was entirely crowdsourced and not led by FPF. Since, far more rigor has been brought to the process—in large part to un-bias findings from prior outreach restrictions to only orgs in the internet freedom community. Please find [equivalent document](https://docs.google.com/document/d/1_2WK7Z4k8rZMWr5V0mn47XAcHGNiBDZenohDrOlInY8/edit?usp=sharing) in the GDrive. 
+
+## Original Page Contents
 We aim to treat our research participants with utmost respect. Our main priority during research activities is their well being, preserving their privacy and anonymity.
 
 We treat participants not as research subjects, but as co-creators of insights that can help us improve SecureDrop. We are immensely thankful for their time, and for their willingness to share their knowledge and experience.
