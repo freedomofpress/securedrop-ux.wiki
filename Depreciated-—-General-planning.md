@@ -1,3 +1,7 @@
+# NOTE
+I believe this page started as an effort to coordinate work between Nina, Erik, Jen, and Allie. It hasn't been touched since 2019. Clearly it didn't stick, lol. :)
+
+# Original Document
 ## Meeting Notes
 <details><summary><strong>May 1st:</strong> Nina, Jen, Erik, Allie(ish—1st half)</summary>
 <ul><li>Recap of first round of SecureDrop user Research</li>
