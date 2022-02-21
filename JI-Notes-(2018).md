@@ -1,6 +1,8 @@
 # Introduction
 
-The journalist interface covers how a journalist interacts with the online server in which encrypted submissions from sources are stored.
+The journalist interface (JI) is the UI from which journalists download encrypted submissions, onto a "Transfer" stick. They are then opened on the SVS, Secure Viewing Station.
+
+The below page was created by a developer, participating in a community effort to improve SD's usability in 2018. 
 
 # Description
 
