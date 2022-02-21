@@ -1,3 +1,7 @@
+# Notes
+No idea what the intent of this page was, when I created it. Issues are the standard for documenting needs; and increasingly, moving those from here and into the main SD repo. 
+
+# Original document
 Have an idea for something that could benefit from a proper design effort? Jot it down below, or create a project page for it and jot the link below! Please also follow the Problem/Solution/Need format, shown in the example... and include links to research if evidence exists to support a need or hypothesis.
 
 ## Example
