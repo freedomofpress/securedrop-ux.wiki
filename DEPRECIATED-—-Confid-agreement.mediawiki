@@ -1,3 +1,9 @@
+## NOTE
+The below was created when UX for SecureDrop was entirely crowdsourced and not led by FPF. Since, far more rigor has been brought to the process—in large part to un-bias findings from prior outreach restrictions to only orgs in the internet freedom community. Also, to bring best practices in UX, to research for SD (so, no, sending participants a transcript of what they said, is not a part of that). 
+
+Please find [equivalent document](https://docs.google.com/document/d/1_2WK7Z4k8rZMWr5V0mn47XAcHGNiBDZenohDrOlInY8/edit?usp=sharing) in the GDrive. 
+
+## Original page contents
 Dear /name/,
 
 Thank you for taking to participate in our SecureDrop user research.
