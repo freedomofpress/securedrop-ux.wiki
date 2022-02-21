@@ -1,3 +1,6 @@
+# NOTE
+Unsure where the below interview questions originated—they were from an older wiki, imported by Erik on the "created" date shown, here. That said, much of the below contains "leading questions"—which is discouraged. They also presume a lot of IFF crossover, which we've since learned most journalists do not have. 
+
 ## About you
 
 - Can you tell me what is your name?
