@@ -7,7 +7,7 @@ Whistleblowers are a wide and varied group of humans. Journalists, NGO workers, 
 '''2. Guide behavior to inform safe choices'''
 Behavior. What the user can grok in the moment and connect to behavioral actions. Knowledge-informing text is for articles, not in-app text. Cognition » behavior, not learning » memory. Martin should be an especially good person to guide this, having done user research. 
 
-'''3. Seek to contain chaos/confusion in visual & written language choices.'''
+'''3. Calm and clarity in visual & written language choices.'''
 Reduce cognitive friction, cultivate calm. Written language(s), visual language, semiotics; the complete experience journey. Especially challenging when expected Javascript elements being absent, can… well, create confusion. 
 
 '''4. Clear, human, humble, neutral'''
