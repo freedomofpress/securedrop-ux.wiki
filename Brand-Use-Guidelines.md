@@ -5,7 +5,9 @@ What is known, is that when current contributors engaged with the project ~2015,
 
 Open source and security projects love their cubes, and **SecureDrop** is no different. When the most veteran of current contributors began our engagement with the project ~2015, an earlier version of "the cube" existed in bluish grays. 
 
-Harris Lapiroff's 2018 design for the SecureDrop website gave birth to the current color palette, and to the schema of presenting the SD cube among a grid of hexagons—no single hexagon a solid blue, rather the full grid a soft wave of gentle gradients. It was a brilliant solution for what at the time was an awkward conundrum of a simple logo with zero brand maturity, a modest budget, and a modern website needed to support the project's growth. Unfortunately the project-files he had developed with his team at the time, no longer exist; but a folder does exist on FPF's GDrive with explorations Nina did of a re-created grid in Photoshop, Illustrator, and Sketch. 
+Harris Lapiroff's 2018 design for the SecureDrop website gave birth to the current color palette, and to the schema of presenting the SD cube among a grid of hexagons—no single hexagon a solid blue, rather the full grid a soft wave of gentle gradients. It was a brilliant solution for what at the time was an awkward conundrum of a simple logo with zero brand maturity, a modest budget, and a modern website needed to support the project's growth. 
+
+Unfortunately the project-files Harris had developed with his team at the time, no longer exist; but [a folder does exist on FPF's GDrive](https://drive.google.com/drive/folders/16aAqCmYlA0yY4xFEdPfbE3YPeZ1uRCR6?usp=sharing) with explorations Nina did of a re-created grid in Photoshop, Illustrator, and Sketch. 
  
 # Brand Use Guidelines
 These have been assembled for simple, good-faith use, for a few different purposes:
@@ -15,29 +17,53 @@ These have been assembled for simple, good-faith use, for a few different purpos
 - NGOs desiring use of the SecureDrop brand for printed or digitally published training or safety guides.
 - Peer/partner projects desiring use of SecureDrop branding for printed artifacts used at conferences, hackathons, or other events.
 
-Of note in the above, is the difference between _digital_ and _analog_ artifacts. It is requested that the correct _artwork files_ for the final display size, and a vendor's unique [color space](https://en.wikipedia.org/wiki/Color_space) for printing analog outputs, be considered in choosing artwork to use, and in managing that handoff. Most notably: Slightly different variations of the solid/single-color "cube" logos exist, for **use at less-than 75px, and larger than 75px**. Also, the SecureDrop colors are quite specifically RGB-spectrum colors, that can easily be distorted with an incorrect CMYK conversion; which many modern "direct-to-print" devices will often do. 
+Important is understanding the use-difference between _digital_ and _analog_ artifacts. It is requested that the correct _artwork files_ for the final display size, and a vendor's unique [color space](https://en.wikipedia.org/wiki/Color_space) for printing analog outputs, be considered in choosing artwork to use, and in managing that handoff. The SecureDrop colors are quite specifically RGB-spectrum colors, that can easily be distorted with an incorrect CMYK conversion; which many modern "direct-to-print" devices will often do. 
 
+Slightly different variations of the solid/single-color "cube" logos exist, for **use at less-than 75px, and larger than 75px**. 
+
+<details><summary><b>Licensing</b></summary><p>Historically, designers and artists have never bothered with licensing, whereas open-source projects with elaborate code architectures, derivations and dependencies, need to. Derivative pieces of code often require a far greater effort to prove and test, than small tweaks to artwork. Artists much more simply either don't want their stuff messed with, or don't care; and if we don't care, we also just don't want to deal with the hassle of disambiguating creative commons or other licensing particulars. While the axis of Creative Commons get it right (profit, attribution, derivation) the broader concept of a licensing system just isn't how creatives work. And yet, this is an OSS project, created by one of the Creative Commons authors.</p><p>I'm sure there is some flavor of Creative Commons that Trevor or Erik or Conor have assigned to the SD Brand, but I don't know what that is (and as a conscientious-objector to CC, oppose documenting it)—and simply ask others needing to use these assets, to please just adhere to our olde code of ethics and exercise good-faith in working with our system, expressed here. Presuming Erik is reading this while shaking his head or rolling his eyes, pls just remove the content of this second paragraph, and simply insert which CC license has been attributed, here? 😄 </p></details>  
+
+## Name
+Pull from David's doc
 ## Color
 Intro + distinguish between digital screens, silkscreen on garments, direct-to-print on garments, and offset printing.
 ### Digital Displays
 ### Printed on Garments, Swag, Conference Materials, etc. 
 ## Typography
+The typeface used in the SecureDrop branding, is **Franchise Bold**. It can be downloaded from the files directory in this repo (click on the "code" tab, up above). Nothing more is known about Franchise, unfortunately—as it's not a well established type family, and there appear to be multiple variations of it everywhere. 
+![Franchise Family](https://github.com/freedomofpress/securedrop-ux/blob/main/FranchiseFont.png)
 ## Logo
 ### Lockups
+- Side-by-side & why
+- Over/Under & Why
 ### The "Cube"
 A few points that may or may not be relevant to each person's individual needs with the logo:
-- It was updated in 2019
-- It's also not "square"
-- ...unless it's being used within a grid of hexagons!
-- We love our hexagons
-- Variations of the +2019 cube
+<details><summary><b>It was updated in 2019</b></summary>Blah blah here attributing Ura w/ a screenshot, then Nina w/ a screenie</details>
+<details><summary><b>It's also not "square"</b></summary>image and a few sentences</details>
+<details><summary><em>...unless it's being used within a grid of hexagons!</em></summary>image and a few sentences</details>
+<details><summary><b>We love our hexagons!</b></summary>Link to GDrive, maybe an image</details>
+<details><summary><b>Variations of the +2019 cube</b></summary>Images, link to PDF expo, some writing</details>
 
+# Page Notes
+This page in its current form, is a draft that Nina put together. :)
+Erik, and possibly Trevor may even need to approve it. 
 
-### Use Recommendations
-SecureDrop is open-source, with our customers and peer/partner projects also modestly funded not for profit efforts. So, unlike most brands, we don't really do "requirements." Likewise, in lieu of the elaborate licensing `code` is subjected to, we ask that our below requirements simply be respected to the best of each organization's ability.
+David began [a Brand Use Guidelines doc](https://docs.google.com/document/d/1xc5snbX0q1ZCftnVxPaFz6V6xtuasGVhG6fY4uSI2FI/edit) some time ago. He based it, largely on [Spotify's BUG for developers](https://www.google.com/url?q=https://developer.spotify.com/branding-guidelines/&sa=D&source=docs&ust=1645916819546219&usg=AOvVaw2GJyAujZpmUPCkimQ8Xpgn), as FPF's lawyer suggested that. Trevor had also secured a lawyer involved to advise on licensing and use of specific language, etc. 
 
-**Why no CC? **
-Historically, designers and artists have never bothered with licensing, whereas open-source projects with elaborate code architectures, derivations and dependencies, somewhat need to. Derivative pieces of code, often require a far greater effort to prove and test, than small tweaks to artwork. Artists much more simply either don't want their stuff messed with, or don't care; and if we don't care, we also just don't want to deal with the hassle of disambiguating creative commons or other licensing particulars. While the axis of Creative Commons get it right (profit, attribution, derivation) the broader concept of a licensing system just isn't how creatives work.  
+In hindsight, I (nina) did want to add-in the note, that "Brand Use Guidelines" exist for a wide variety of organizations and use-types. They're no different than software, **in needing to consider specific use-cases and user-types**, as well as end-user needs. 
+
+**Spotify** is a very profit-centric brand, and its business model is a subscription music service through its platform. Its platform and service need to be branded, and then thousands of artists co-brand their works with its mark. So: its brand use guidelines need to be incredibly rigid, and to presume engagement from thousands of individuals—many in design departments at record companies, and a few self-publishing artists. It's number-one priority is profit, and because money is so central to its values, fiercely protecting its brand is of the utmost importance. 
+
+SecureDrop, by contrast, is not a profit-centric brand; and yet its brand usage still needs to be protected, because many end-users ascertain the credibility of a product (so in our case, its security properties) or its use-legitimacy, based on how "well" they perceive its brand to be expressed in external contexts. So, for us, that matters. We also have learned a not-insignificant amount of information around how news organizations operate, and how under-supported orgs are in building their own landing pages. Similarly, for swag or conference materials, digital printing processes (direct-to-garment, direct-to-plate) not mediated by a design professional, that often muddle color-spaces are often used for either cost or other reasons—and how to not muddle the brand colors needs to be documented. Supporting end-user trust in legitimate instances of our product, is our primary goal; not protecting a public corporation's dumb thing.
+
+Of note, as EFF demonstrates, a [Brand Use & Trademark Policy document](https://www.eff.org/pages/trademark-and-brand-usage-policy), is very, very different from a [Brand Use Guidelines doc](https://www.eff.org/press/logos). 
+
+IMHO more appropriate BUGs to base SecureDrop's off of, are [Mozilla's](https://mozilla.design/mozilla/), [Firefox's](https://mozilla.design/firefox/), [Slack's](https://a.slack-edge.com/0f43e/marketing/img/media-kit/Slack-Brand-Guidelines.pdf), and Salesforce's. BUG developed by designers, for practical use. 
+
+In swag or printed materials FPF produces, brand use accuracy mostly matters in satisfying the pleasure of contributors or donors, seeing our "thing" shine its brightest. In co-branded swag, newsroom-created training materials for internal use, or event materials OSS contributors or news media professionals will see/interact with, it's also the "see our thing shine" interests. OSS governance of brand use is incredibly low; "If it's a traffic cone in any way, it's VLC!" is about where OSS is at, with protecting brand assets. 
+
+TL;DR, pls spend the money on more developers for SD, or on technical writers making a Source User Guide or Source Safety Guide materials... and not on a lawyer's time or team effort, on this stuff. :) 
+ 
 
 **Tentative outline of what will go here...**
 - Downloadable PDF to send to customers, for implementing SD branding on their landing pages
@@ -49,6 +75,3 @@ Historically, designers and artists have never bothered with licensing, whereas 
 - Basic Do/Don't guide for using the identity assets
 - Explanded below blab on Franchise font w/ link to download from repo
 - Branding "history" blurb, crediting Ura and also if Conor/Trevor know, who created the OG SD branding
-
-The typeface used in the SecureDrop branding, is **Franchise Bold**. It can be downloaded from the files directory in this repo (click on the "code" tab, up above).
-![Franchise Family](https://github.com/freedomofpress/securedrop-ux/blob/main/FranchiseFont.png)
