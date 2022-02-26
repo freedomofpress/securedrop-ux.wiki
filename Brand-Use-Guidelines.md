@@ -1,9 +1,11 @@
-# Branding Story
-The origins of the SecureDrop brand are not very well known, and are probably best documented in what can be scraped from the web.
+# Brand Story
+The origins of the SecureDrop brand are not very well known, and are probably best documented in what can be scraped from the web. It [began as Strongbox](https://www.newyorker.com/news/news-desk/strongbox-and-aaron-swartz), then was branded by The New Yorker as DeadDrop. At some point it matured into SecureDrop. 
 
 What is known, is that when current contributors engaged with the project ~2015, there was the SecureDrop _lettermark_ (aka "the cube") and there was a distinctive typeface used for the SecureDrop _wordmark_ (and the letterforms within the lettermark). To help with disambiguating branding terminology, [this quick article](https://designtlc.com/what-is-the-difference-between-a-logotype-logomark-and-logo-lockup/) is suggested.
 
-Open source and security projects love their cubes, and **SecureDrop** is no different. When the most veteran of current contributors began our engagement with the project ~2015, an earlier version of "the cube" existed in bluish grays. Harris Lapiroff's 2018 design for the SecureDrop website gave birth to the current color palette, and to the schema of presenting the SD cube among a grid of hexagons—no single hexagon a solid blue, rather the full grid a soft wave of gentle gradients. It was a brilliant solution for what at the time was an awkward conundrum of a simple logo with zero brand maturity, a modest budget, and a modern website needed for the post-2016 onslaught of demand.
+Open source and security projects love their cubes, and **SecureDrop** is no different. When the most veteran of current contributors began our engagement with the project ~2015, an earlier version of "the cube" existed in bluish grays. 
+
+Harris Lapiroff's 2018 design for the SecureDrop website gave birth to the current color palette, and to the schema of presenting the SD cube among a grid of hexagons—no single hexagon a solid blue, rather the full grid a soft wave of gentle gradients. It was a brilliant solution for what at the time was an awkward conundrum of a simple logo with zero brand maturity, a modest budget, and a modern website needed to support the project's growth. Unfortunately the project-files he had developed with his team at the time, no longer exist; but a folder does exist on FPF's GDrive with explorations Nina did of a re-created grid in Photoshop, Illustrator, and Sketch. 
  
 # Brand Use Guidelines
 These have been assembled for simple, good-faith use, for a few different purposes:
