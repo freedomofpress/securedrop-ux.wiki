@@ -1,3 +1,5 @@
+### NOTE: In quickly scanning the below, much of the implied opsec is not up to current standards.
+
 ## About you
 
 - Can you tell me what is your name?
