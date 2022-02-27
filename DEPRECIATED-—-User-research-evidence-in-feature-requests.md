@@ -2,9 +2,11 @@ The SecureDrop template for feature requests includes a section titled **User Re
 
 ## What is "user research evidence"?
 
-By **user research evidence** we mean any observations or insights obtained via interactions with SecureDrop users that can support or justify the need for your feature request. 
+Methodically sound evidence produced by user researchers, or developers following specific user research methods in-line with UxR best practices. Below are examples of anecdotal evidence, by an early contributor enthusiastic about UX but not himself a skilled practitioner.
 
-Interactions with users can happen directly (primary research) and indirectly (secondary research):
+<strike>By **user research evidence** Loic meant any observations or insights obtained via interactions with SecureDrop users that can support or justify the need for your feature request.</strike> 
+
+Interactions with users can happen directly and indirectly:
 
 * Some examples of direct interactions with users:
   * Planned user research activities such as [interviews](http://internetfreedom.secondmuse.com/framework-elements/intercept-interviews/), [contextual enquiries](https://en.wikipedia.org/wiki/Contextual_inquiry) or [usability studies](https://en.wikipedia.org/wiki/Usability_testing).
