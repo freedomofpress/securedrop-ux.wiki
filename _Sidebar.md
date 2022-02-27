@@ -2,7 +2,7 @@
 <br/>Learn about SecureDrop's users!
 
 ### [Design](https://github.com/freedomofpress/securedrop-ux/wiki/design)
-- [Brand Use Guidelines](https://github.com/freedomofpress/securedrop-ux/wiki/Brand-Use-Guidelines)
+- [Brand Use](https://github.com/freedomofpress/securedrop-ux/wiki/Brand-Use-Guidelines)
 - [UI Standards + Guidelines](https://github.com/freedomofpress/securedrop-ux/wiki/Standards-%26-Guidelines)
 - [Prototypes Archive](https://github.com/freedomofpress/securedrop-ux/wiki/Prototypes-Archive)
   - Random things by nina, over the months and through the iterations
