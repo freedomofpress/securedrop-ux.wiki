@@ -21,7 +21,7 @@
 - [How We **Figma** (and so can you!)](https://github.com/freedomofpress/securedrop-ux/wiki/Using-Figma)
 - [General UX Resources](https://github.com/freedomofpress/securedrop-ux/wiki/design#General_User_Experience_Design_Resources_UxD)
 
-### Research
+### [[User Research]]
 - [General Planning](https://github.com/freedomofpress/securedrop-ux/wiki/General-planning)
 - [Qubes Workstation](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018)) (Q3-Q4:2018)
 - Newsroom Discovery (Q3:2018)
