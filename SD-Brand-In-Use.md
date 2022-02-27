@@ -1,6 +1,6 @@
-_Note: This began as an attempt at a scrappy "Brand Use Guidelines" resource, and I finally resigned to just making a good, not-too-hard-to-follow regurgitation of all that's in my head; and I really look forward to FPF's first full-time designer taking-on the finalization of and really owning this! 
+_Note: This began as an attempt at a scrappy "Brand Use Guidelines" resource, and I finally resigned to just making a good, not-too-hard-to-follow regurgitation of all that's in my head; and I really look forward to FPF's first full-time designer taking-on the finalization of and really owning this!_ 
 
-My ask of everyone else— pls no lawyers, this is a Brand Use Guide, not a Trademark Guide. More on how they're different, below. xoxo_
+_My ask of everyone else— pls no lawyers, this is a Brand Use Guide, not a Trademark Guide. More on how they're different, below. xoxo_
 
 # Brand Story
 The origins of the SecureDrop brand are not very well known, and are probably best documented in what can be scraped from the web. It [began as Strongbox](https://www.newyorker.com/news/news-desk/strongbox-and-aaron-swartz), then was branded by The New Yorker as DeadDrop. At some point it matured into SecureDrop. note: Conor should be interviewed to learn more history!
@@ -62,9 +62,9 @@ Analog reproduction without Pantone Matching System (PMS) inks is strongly disco
 ![Versions2](https://user-images.githubusercontent.com/8262612/155874320-8dccaa43-a390-4dd4-af58-635671adf5a1.png)
 <img width="790" alt="Terminology" src="https://user-images.githubusercontent.com/8262612/155864657-9cd12df6-42be-435c-8c9e-281f7bdc16d7.png">
 
-There are currently two presentations of the SecureDrop lockup, today: the "Over-Under" (or, "Stacked") presentation and the "Side-By-Side" (or, "Inline") presentations. 
+There are currently two presentations of the SecureDrop lockup, today: the "Over-Under" presentation and the "Side-By-Side" presentation. Within each, there are composite (RGB), monochromatic, and halftone (or, translucent) treatments. 
 
-Historically, the product logo SecureDrop installs with 
+Historically, the product logo SecureDrop installs with is a 500x500 large square with the "Over-Under" lockup on it. It is hoped to eventually replace that image with something to encourage organizations to brand their instances—but right now, that space is used for primary branding (that we hope customers replace with their own). The "Side By Side" was created a few years ago with the hope that it'd take off. 
 
 ### The "Cube"
 The Solid Monochromatic version was created in 2019, and never really took-off. [Explorations were done](https://drive.google.com/file/d/1ep__GPRg7tBquMs0hfGzztXieOq4wxCK/view?usp=sharing) to update the website's primary logo with it, and they just weren't that great. It could likely be great for customer landing pages, but a proper design guide for this version would need to be created to evangelize those.
