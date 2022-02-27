@@ -11,7 +11,7 @@ They should not be very long, taking no more 15-30 minutes. This interview scrip
 ## Essential parts of the interview are:
 
 - Introduction (to explain to the participant who you are, why you are talking to them)
-- Get consent (to establish trust with the participant)
+- Get consent (because it's ethical, dammit <strike>to establish trust with the participant</strike>)
 - About the participant (to learn about the participant, and their organisation)
 - About SecureDrop, and Usage of SecureDrop (to learn about their uderstanding, and usage of SecureDrop)
 - Usability of SecureDrop (to learn about difficulties the user may have)
