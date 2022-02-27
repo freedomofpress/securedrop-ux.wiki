@@ -1,4 +1,4 @@
-_Note: Until this sentence is removed, this entire page should be considered a draft. It was thrown together by Nina, as a regurgitation of all that's in my head; and I really look forward to FPF's first full-time designer taking-on the finalization of and really owning this! My ask of everyone else— pls no lawyers, this is a Brand Use Guide, not a trademark guide. More on how they're different, below. xoxo_
+_Note: This began as an attempt at a scrappy "Brand Use Guidelines" resource, and I finally resigned to just making a good, not-too-hard-to-follow regurgitation of all that's in my head; and I really look forward to FPF's first full-time designer taking-on the finalization of and really owning this! My ask of everyone else— pls no lawyers, this is a Brand Use Guide, not a Trademark Guide. More on how they're different, below. xoxo_
 
 # Brand Story
 The origins of the SecureDrop brand are not very well known, and are probably best documented in what can be scraped from the web. It [began as Strongbox](https://www.newyorker.com/news/news-desk/strongbox-and-aaron-swartz), then was branded by The New Yorker as DeadDrop. At some point it matured into SecureDrop. note: Conor should be interviewed, and Trevor, to learn more history!
@@ -11,23 +11,25 @@ Harris Lapiroff's 2018 design for [the SecureDrop website](https://securedrop.or
 
 Unfortunately the project-files Harris had developed with his team at the time, no longer exist; but [a folder does exist on FPF's GDrive](https://drive.google.com/drive/folders/16aAqCmYlA0yY4xFEdPfbE3YPeZ1uRCR6?usp=sharing) with explorations Nina did of a re-created grid in Photoshop, Illustrator, and Sketch. 
 
-# Brand Use Guidelines(ish)
-To date, [this PDF](https://drive.google.com/file/d/1ep__GPRg7tBquMs0hfGzztXieOq4wxCK/view?usp=sharing) that was circulated for the 1.0 release of SecureDrop, is the closest to a comprehensive brand use guidelines, to date. 
+# Brand Use Guideli... someday they'll happen!
+To date, [this PDF](https://drive.google.com/file/d/1ep__GPRg7tBquMs0hfGzztXieOq4wxCK/view?usp=sharing) (authored by Nina) that was circulated for the 1.0 release of SecureDrop, is the closest to a comprehensive brand use guidelines, to date. So, yes: lots of room to grow!
 
-From [David's GDoc](https://docs.google.com/document/d/1xc5snbX0q1ZCftnVxPaFz6V6xtuasGVhG6fY4uSI2FI/edit?usp=sharing) created with support from FPF lawyer, to begin this process in early 2019 (Nina was marooned on Workstation island at the time):
+[David began a GDoc](https://docs.google.com/document/d/1xc5snbX0q1ZCftnVxPaFz6V6xtuasGVhG6fY4uSI2FI/edit?usp=sharing) with support from a trademark attorney (Jon), to begin this process in early 2019 (Nina not involved):
 > Freedom of the Press Foundation (“FPF”) has implemented these guidelines to protect the integrity of the SecureDrop brand to ensure that users continue to view the SecureDrop name and trademark as signifying a trusted source for secure file transmission software. 
-
+>
 > These guidelines describe the only acceptable uses of the SecureDrop brand assets, including the SecureDrop name and logo. By using any of the SecureDrop brand assets, you consent to be bound by these guidelines.
 
-## Who guidelines should be written for
-- **FPF folks** needing SecureDrop branding for fundraiser materials, swag, or other FPF created digital or printed materials.
-- **Newsroom, NGO, or Government customers** desiring use of the SecureDrop brand on their Landing Page, and/or digital ad units to encourage tips.
-- Customers desiring use of the SecureDrop brand for _internal_ staff use.
-- NGOs or individuals desiring use of the SecureDrop brand for printed or digitally published **training or safety guides**.
-  - Note: This use should require prior consent from an FPF employee, before proceeding. 
+## Who guidelines should be written to support
+### Primary
+- **Newsroom, NGO, or Government customers** desiring use of the SecureDrop brand on their Landing Page, and/or digital ad units to encourage tips. 
 - **Funders** seeking to include SecureDrop branding on a page listing supported projects.
 - **Peer/partner projects** desiring use of SecureDrop branding for printed artifacts used at conferences, hackathons, or other events.
   - Note: This use should prior consent from an FPF employee, before proceeding. 
+### Secondary
+- **FPF folks** needing SecureDrop branding for fundraiser materials, swag, or other FPF created digital or printed materials.
+- Customers desiring use of the SecureDrop brand for _internal_ staff use.
+- NGOs or individuals desiring use of the SecureDrop brand for printed or digitally published **training or safety guides**.
+  - Note: This use should require prior consent from an FPF employee, before proceeding.
 
 How large will you need a logo to be, in it's end implementation?
 How will that end implementation be produced—by pixels on a screen, by a swag vendor, or by a print shop that you're working with?
@@ -55,7 +57,7 @@ Analog reproduction without Pantone Matching System (PMS) inks is strongly disco
 ## Logo
 ### Lockups
 <img width="790" alt="Terminology" src="https://user-images.githubusercontent.com/8262612/155864657-9cd12df6-42be-435c-8c9e-281f7bdc16d7.png">
-There are currently two presentations of the SecureDrop lockup, today: the "Stacked" presentation and the "Inline" presentation.
+There are currently two presentations of the SecureDrop lockup, today: the "Over-Under" (or, "Stacked") presentation and the "Side-By-Side" (or, "Inline") presentations. 
 
 Historically, the product logo SecureDrop installs with 
 
