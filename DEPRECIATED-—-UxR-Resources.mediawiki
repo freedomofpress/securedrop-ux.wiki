@@ -1,3 +1,5 @@
+Life is short. Who wants to manually update everything from MediaWiki to MD?!
+
 = New Study Time! =
 * [https://github.com/freedomofpress/securedrop-ux/wiki/New-Study-Template-Page Template Page] to get you started
 
