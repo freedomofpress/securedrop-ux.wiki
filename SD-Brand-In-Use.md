@@ -1,9 +1,11 @@
-_Note: This began as an attempt at a scrappy "Brand Use Guidelines" resource, and I finally resigned to just making a good, not-too-hard-to-follow regurgitation of all that's in my head; and I really look forward to FPF's first full-time designer taking-on the finalization of and really owning this! My ask of everyone else— pls no lawyers, this is a Brand Use Guide, not a Trademark Guide. More on how they're different, below. xoxo_
+_Note: This began as an attempt at a scrappy "Brand Use Guidelines" resource, and I finally resigned to just making a good, not-too-hard-to-follow regurgitation of all that's in my head; and I really look forward to FPF's first full-time designer taking-on the finalization of and really owning this! 
+
+My ask of everyone else— pls no lawyers, this is a Brand Use Guide, not a Trademark Guide. More on how they're different, below. xoxo_
 
 # Brand Story
 The origins of the SecureDrop brand are not very well known, and are probably best documented in what can be scraped from the web. It [began as Strongbox](https://www.newyorker.com/news/news-desk/strongbox-and-aaron-swartz), then was branded by The New Yorker as DeadDrop. At some point it matured into SecureDrop. note: Conor should be interviewed to learn more history!
 
-What is known, is that dating back to ~2014, there was the SecureDrop _lettermark_ (aka "the cube") and there was a distinctive typeface used for the SecureDrop _wordmark_ (and the letterforms within the lettermark). To help with disambiguating branding terminology, [this quick article](https://designtlc.com/what-is-the-difference-between-a-logotype-logomark-and-logo-lockup/) is suggested.
+What is known, is that dating back to ~2014, there was the SecureDrop _logomark_ (aka "the cube") and there was a distinctive typeface used for the SecureDrop _logotype_ (and the letterforms within the lettermark). To help with disambiguating branding terminology, [this quick article](https://designtlc.com/what-is-the-difference-between-a-logotype-logomark-and-logo-lockup/) is suggested.
 
 <img width="893" alt="SecureDrop logos from 2014 until today" src="https://user-images.githubusercontent.com/8262612/155864599-cbe8db43-4b0f-4a21-b8ad-c9075a86a35a.png">
 
@@ -13,8 +15,8 @@ Harris Lapiroff's 2018 design for [the SecureDrop website](https://securedrop.or
 
 Unfortunately the project-files Harris had developed with his team at the time, no longer exist; but [a folder does exist on FPF's GDrive](https://drive.google.com/drive/folders/16aAqCmYlA0yY4xFEdPfbE3YPeZ1uRCR6?usp=sharing) with explorations Nina did of a re-created grid in Photoshop, Illustrator, and Sketch. 
 
-# Brand Use Guideli... someday they'll happen!
-To date, [this PDF](https://drive.google.com/file/d/1ep__GPRg7tBquMs0hfGzztXieOq4wxCK/view?usp=sharing) (authored by Nina) that was circulated for the 1.0 release of SecureDrop, is the closest to a comprehensive brand use guidelines, to date. So, yes: lots of room to grow!
+# Brand Use Guid... someday it'll happen!
+To date, [this PDF](https://drive.google.com/file/d/1ep__GPRg7tBquMs0hfGzztXieOq4wxCK/view?usp=sharing) (authored by Nina) that was circulated for the 1.0 release of SecureDrop, is the closest artifact that exists, to a comprehensive brand use guidelines to date. So, yes: lots of room to grow!
 
 [David began a GDoc](https://docs.google.com/document/d/1xc5snbX0q1ZCftnVxPaFz6V6xtuasGVhG6fY4uSI2FI/edit?usp=sharing) with support from a trademark attorney (Jon), to begin this process in early 2019 (Nina not involved):
 > Freedom of the Press Foundation (“FPF”) has implemented these guidelines to protect the integrity of the SecureDrop brand to ensure that users continue to view the SecureDrop name and trademark as signifying a trusted source for secure file transmission software. 
@@ -57,8 +59,9 @@ Analog reproduction without Pantone Matching System (PMS) inks is strongly disco
 <img width="702" alt="Colour" src="https://user-images.githubusercontent.com/8262612/155864202-7212fd13-ce9c-4300-9553-c074969f18db.png">
 
 ## Logo
-### Lockups
+![Versions2](https://user-images.githubusercontent.com/8262612/155874320-8dccaa43-a390-4dd4-af58-635671adf5a1.png)
 <img width="790" alt="Terminology" src="https://user-images.githubusercontent.com/8262612/155864657-9cd12df6-42be-435c-8c9e-281f7bdc16d7.png">
+
 There are currently two presentations of the SecureDrop lockup, today: the "Over-Under" (or, "Stacked") presentation and the "Side-By-Side" (or, "Inline") presentations. 
 
 Historically, the product logo SecureDrop installs with 
