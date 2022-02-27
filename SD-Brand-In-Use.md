@@ -58,14 +58,14 @@ Analog reproduction without Pantone Matching System (PMS) inks is strongly disco
 <details><summary><b>Using direct-to-garment or direct-to-item printing?</b></summary><p>Unique and color-corrected CMYK logo files do exist, and are encouraged for use if in fact a vendor's equipment prints in CMYK composite process.</p><p>Most vendors will insist they "can work with RGB," because automated color conversions are a common software capability. They just usually suck. As such, it is best for a design professional with experience in printing or color correction, to manage conversions before the handoff.</p><p>For garment printing, "direct to garment" is often marketed as more environmentally responsible, yet that claim is negligible; especially in high-quality screenprinting shops that have state-of-the-art recovery processes.</p><p>CMYKOG (aka "hexachrome") devices also exist, however not to serve the needs of brighter blues. The presence of magenta and black, without a red-leaning blue is what "muddles" the SecureDrop colors on a CMYK device—so CMYKOG will only worsen it. CMYKOG machines are terrific things like bright green grass, reproducing skin tones, or things with a lot of reds that benefit where Magenta alone falls short.</p><p>More <a href="https://www.mohawkconnects.com/article/mohawk-blog/understanding-spot-colors-and-their-role-digital-printing">on spot colors, and how color works with digital machines</a>.</p></details>
 
 <img width="702" alt="Colour" src="https://user-images.githubusercontent.com/8262612/155864202-7212fd13-ce9c-4300-9553-c074969f18db.png">
+
 ### Product
 The [product colors](https://www.figma.com/file/gMltGAq8YhrjhpLHyr7PpyqR/SD-Colors-Library?node-id=0%3A1) are varied, and shaped both for brand expression and accessibility/usability needs in a product. As such, "Urgent Coral" is much more a product-specific color and would not make sense on a tee-shirt; and "Limon" is unlikely to be recognized as part of the SecureDrop brand, but is the background color for success messages. 
 
 Yep, there's a LOT of blues, and that was to create an aesthetic with the product that is balanced and not overwhelmingly BLUE all the time. If that makes sense. Colors are used equally between the SDW Client and the +2.3.0 Source UI design system... and have yet to be implemented in the Admin UI and the web JI.
 
-
 ## Logo
-<img src="https://user-images.githubusercontent.com/8262612/155874320-8dccaa43-a390-4dd4-af58-635671adf5a1.png" alt="Different Lockups" width="967" height="356">
+<img src="https://user-images.githubusercontent.com/8262612/155874320-8dccaa43-a390-4dd4-af58-635671adf5a1.png" alt="Different Lockups" width="967">
 <img width="790" alt="Terminology" src="https://user-images.githubusercontent.com/8262612/155864657-9cd12df6-42be-435c-8c9e-281f7bdc16d7.png">
 
 There are currently two presentations of the SecureDrop lockup, today: the "Over-Under" presentation and the "Side-By-Side" presentation. Within each, there are composite (RGB), monochromatic, and halftone (or, translucent) treatments. 
