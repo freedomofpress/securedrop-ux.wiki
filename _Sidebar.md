@@ -22,10 +22,12 @@
 - [General UX Resources](https://github.com/freedomofpress/securedrop-ux/wiki/design#General_User_Experience_Design_Resources_UxD)
 
 ### [[User Research]]
-- [General Planning](https://github.com/freedomofpress/securedrop-ux/wiki/General-planning)
-- [Qubes Workstation](https://github.com/freedomofpress/securedrop-ux/wiki/Qubes-Journalist-Workstation-Testing:-2nd-Round-(Q4-2018)) (Q3-Q4:2018)
-- Newsroom Discovery (Q3:2018)
-- [Journalist Discovery](https://docs.google.com/document/d/1HCWU1LlhACt7nX1a02mZripq7539AAcXb1mf47C9MrM/edit?usp=sharing) (Q1-Q3:2018)
+- [Survey Resources](https://github.com/freedomofpress/securedrop-ux/wiki/Survey-Resources)
+- [Redaction Guide](https://github.com/freedomofpress/securedrop-ux/wiki/Redaction-Guide) 
+- [Template Docs](https://drive.google.com/drive/folders/1uUMgGrntGb_MUZdsu3omVLDWJJJfXZDi?usp=sharing)
+  - _FPF Only: UxR Participant Disclosure, New Study Template, Email Templates, etc., from +2019_ 
+- [Digital UxR Tools](https://github.com/freedomofpress/securedrop-ux/wiki/Digital-tool-resources-for-research)
+- [Sample Participant Disclosure](https://drive.google.com/drive/folders/1ur5jD6kWr6loepexdgVvMHXdCMyBf430?usp=sharing)
 
 ### Et cetera
-- [Resources](https://github.com/freedomofpress/securedrop-ux/wiki#resources)
+- [General Resources](https://github.com/freedomofpress/securedrop-ux/wiki#resources)
