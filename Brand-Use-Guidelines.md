@@ -1,4 +1,4 @@
-_Note: Until this sentence is removed, this entire page should be considered a draft. It was thrown together by Nina, as a regurgitation of all that's in my head; and I really look forward to a new designer taking-on the finalization of this! Seriously, tho—no lawyers, this is a Brand Use Guide, not a trademark guide. xoxo_
+_Note: Until this sentence is removed, this entire page should be considered a draft. It was thrown together by Nina, as a regurgitation of all that's in my head; and I really look forward to FPF's first full-time designer taking-on the finalization of and really owning this! My ask of everyone else— pls no lawyers, this is a Brand Use Guide, not a trademark guide. More on how they're different, below. xoxo_
 
 # Brand Story
 The origins of the SecureDrop brand are not very well known, and are probably best documented in what can be scraped from the web. It [began as Strongbox](https://www.newyorker.com/news/news-desk/strongbox-and-aaron-swartz), then was branded by The New Yorker as DeadDrop. At some point it matured into SecureDrop. note: Conor should be interviewed, and Trevor, to learn more history!
@@ -7,7 +7,7 @@ What is known, is that when current contributors engaged with the project ~2015,
 
 Open source and security projects love their cubes, and **SecureDrop** is no different. When the most veteran of current contributors began our engagement with the project ~2015, an earlier version of "the cube" existed in bluish grays. 
 
-Harris Lapiroff's 2018 design for [the SecureDrop website](https://securedrop.org/) gave birth to the current color palette, and to the schema of presenting the SD cube among a grid of hexagons—no single hexagon a solid blue, rather the full grid presenting a soft wave of gentle gradients. It was a brilliant solution for what at the time was an awkward conundrum of a simple logo with zero brand maturity, a modest budget, and a modern website needed to support the project's growth. 
+Harris Lapiroff's 2018 design for [the SecureDrop website](https://securedrop.org/) gave birth to the current color palette, and to the schema of presenting the SD cube among a grid of hexagons. [The primary "hexagrid"](https://codepen.io/harris/pen/VMbwLZ) has no single hexagon a solid blue, rather the full plane glistening as a soft wave of gentle gradients. The website also contains a hexagrid in hues of [purple](https://securedrop.org/news/), and [grayscale](https://securedrop.org/directory/). It was a brilliant solution for what at the time was only SeureDrop's second real step towards brand maturity, with a modest budget and the need for a modern website needed to support the project's growth. 
 
 Unfortunately the project-files Harris had developed with his team at the time, no longer exist; but [a folder does exist on FPF's GDrive](https://drive.google.com/drive/folders/16aAqCmYlA0yY4xFEdPfbE3YPeZ1uRCR6?usp=sharing) with explorations Nina did of a re-created grid in Photoshop, Illustrator, and Sketch. 
 
@@ -26,9 +26,10 @@ These guidelines describe the only acceptable uses of the SecureDrop brand asset
 - **Peer/partner projects** desiring use of SecureDrop branding for printed artifacts used at conferences, hackathons, or other events.
   - Note: This use requires prior consent from an FPF employee, before proceeding. 
 
-Understanding the use-difference between _digital_ and _analog_ artifacts is important. It is requested that the correct _artwork files_ for the final display size, and a vendor's unique [color space](https://en.wikipedia.org/wiki/Color_space) for printing analog outputs, and how that process is managed when a design professional is not involved. be considered in choosing artwork to use, and in managing that handoff. The SecureDrop colors are quite specifically RGB-spectrum colors, that can easily be distorted with an incorrect CMYK conversion; which many modern "direct-to-print" devices will often do. 
+How large will you need a logo to be, in it's end implementation?
+How will that end implementation be produced—by pixels on a screen, by a swag vendor, or by a print shop that you're working with?
 
-Slightly different variations of the solid/single-color "cube" logos exist, for **use at less-than 75px, and larger than 75px**. 
+Both are important considerations for choosing which artwork(s) to download and either use directly, or handoff to a vendor or other producer. Please read the below carefully to ensure you grab the right materials!
 
 <details><summary><b>Licensing</b></summary><p>This document is intended to be a brand _**use**_ guidelines doc, not a Trademark document.</p><p> Historically, designers and artists have never bothered with licensing, whereas open-source projects with elaborate code architectures, derivations and dependencies, need to. Derivative pieces of code often require a far greater effort to prove and test, than small tweaks to artwork. Artists much more simply either don't want their stuff messed with, or don't care; and if we don't care, we also just don't want to deal with the hassle of disambiguating creative commons or other licensing particulars. While the axis of Creative Commons get it right (profit, attribution, derivation) the broader concept of a licensing system just isn't how creatives work. And yet, this is an OSS project, created by one of the Creative Commons authors.</p><p>I'm sure there is some flavor of Creative Commons that Trevor or Erik or Conor have assigned to the SD Brand, but I don't know what that is (and as a conscientious-objector to CC, oppose documenting it)—and simply ask others needing to use these assets, to please just adhere to our olde code of ethics and exercise good-faith in working with our system, expressed here. Presuming Erik is reading this while shaking his head or rolling his eyes, pls just remove the content of this second paragraph, and simply insert which CC license has been attributed, here? 😄 </p><p>Per below "Doc Notes" section, if a "Trademark/Copyright Use Guideliens" thing is sought, that should also be a totally different document.</p></details>  
 
@@ -40,31 +41,38 @@ SecureDrop is spelled as a single proper noun with no space between “Secure”
 - Use the SecureDrop name in a way that implies an affiliation with, or sponsorship, endorsement, or approval by FPF of your products or services, unless express consent has been granted by Freedom of The Press Foundation's counsel or ED, Trevor Timm.
 
 ## Color
-The SecureDrop colors are **specifically RGB-spectrum colors** that can easily be distorted (or "muddled") with an incorrect CMYK conversion; which many modern "direct-to-print" devices will often do. Unique and color-corrected CMYK logo files do exist. 
+When printing analog artifacts (swag, banners, brochures) each vendor's unique process and [color space](https://en.wikipedia.org/wiki/Color_space) for both [prepress](https://en.wikipedia.org/wiki/Prepress) and on-press processes, needs to be considered in choosing artwork to use. The SecureDrop colors are **specifically RGB-spectrum colors** that can easily be distorted (or "muddled") with an incorrect CMYK conversion; which many modern "direct-to-print" devices will often do. 
 
-When printing analog artifacts (swag, banners, brochures) each vendor's unique process and [color space](https://en.wikipedia.org/wiki/Color_space) for printing analog outputs, needs to be considered in choosing artwork to use. A design professional should be involved in supporting or managing the handoff as often as possible; especially with more "fully digital" and economic-minded vendors. 
+Analog reproduction without Pantone Matching System (PMS) colored inks or RGB composite processes, is strongly discouraged; especially on worn garments and stickers, where spot-color printing is more common and available. Unique and color-corrected CMYK logo files do exist, and are encouraged for use if in fact a vendor's equipment requires it. 
 
-### Color For Digital Displays
-— RGB stuff —
-### Printed on Garments, Swag, Conference Materials, etc. 
-#### CMYK
-#### PMS
+<details><summary><b>Note that most vendors will insist they "can work with RGB," but...</b></summary><p>Most systems are capable of doing color conversions. However, it is best for a design professional with experience in printing or color correction, to manage conversions before the handoff. Add to the list of things AI will never get right.</p><p>CMYKOG (aka "hexachrome") devices also exist, however not to serve the needs of brighter blues. The presence of magenta and black, without a red-leaning blue is what "muddles" the SecureDrop colors on a CMYK device—so CMYKOG will only worsen it. CMYKOG machines are terrific things like bright green grass, reproducing skin tones, or things with a lot of reds that benefit where Magenta alone falls short.</p><p>More <a href="https://www.mohawkconnects.com/article/mohawk-blog/understanding-spot-colors-and-their-role-digital-printing">on spot colors, and how color works with digital machines</a>.</p></details>
+
+<img width="702" alt="Colour" src="https://user-images.githubusercontent.com/8262612/155864202-7212fd13-ce9c-4300-9553-c074969f18db.png">
 
 ## Logo
+<img width="790" alt="Terminology" src="https://user-images.githubusercontent.com/8262612/155864657-9cd12df6-42be-435c-8c9e-281f7bdc16d7.png">
+
 ### Lockups
 - Inline & why
 - Stacked & Why
+
 ### The "Cube"
+The Solid Monochromatic version was created in 2019, and never really took-off; I suspect because it was not clearly documented which variation was intended for which size, and how to use. 
 A few points that may or may not be relevant to each person's individual needs with the logo:
-<details><summary><b>It was updated in 2019</b></summary>In 2018, Ura Design in Albania was awarded an Open Tech Fund grant to update SecureDrop's branding. It was [from that engagement](https://github.com/freedomofpress/securedrop-styleguide), that today's cube-colors find their roots.</details>
+<details><summary><b>It was updated in 2019</b></summary>In 2018, Ura Design in Albania was awarded an Open Tech Fund grant to update SecureDrop's branding. It was [from that engagement](https://github.com/freedomofpress/securedrop-styleguide), that today's cube-colors find their roots. <img width="893" alt="SecureDrop logos from 2014 until today" src="https://user-images.githubusercontent.com/8262612/155864599-cbe8db43-4b0f-4a21-b8ad-c9075a86a35a.png"></details>
 <details><summary><b>It's also not "square"</b></summary><p>See the yellow sliver between the top of the blue cube an the black line? That is the tiiny gulf between what would make the regular logomark a truly square hexagon, and how the artwork exists for use outside a grid of hexagons.</p><p>Why not just make it square to keep things simple? Well, outside of a grid with other hexagons, the inferred lighting and the skew of the lock, all suggest dimensionality. When the stand-alone cube is a perfect hexagon, it just looks "off." Proportions matter.</p><img src="https://user-images.githubusercontent.com/8262612/155861789-47c42e88-cac9-49e0-b560-b0960f1b4d76.png" alt="Comparison of SecureDrop's cube lettermark to a perfect magenta hexagon"></details>
- 
-![NotSquare](https://user-images.githubusercontent.com/8262612/155861789-47c42e88-cac9-49e0-b560-b0960f1b4d76.png)
-
-
-<details><summary><em>...unless it's being used within a grid of hexagons!</em></summary>image and a few sentences</details>
+ <details><summary><em>...unless it's being used within a grid of hexagons!</em></summary>image and a few sentences</details>
 <details><summary><b>We love our hexagons!</b></summary>Link to GDrive, maybe an image</details>
 <details><summary><b>Variations of the +2019 cube</b></summary>Images, link to PDF expo, some writing</details>
+In its current form, the cube exists in three variations for 3rd party use:
+- Non-Square, Full RGB: PDF · In Figma
+- Non-Square, Halftone Monochromatic: PDF · In Figma
+- Non-Square, Solid Monochromatic: PDF For Small (-75px) Use · PDF For Large (+75px) Use
+
+For internal FPF use or for special projects, the "Square" versions for use in a hexagrid, also exists:
+- Square, Solid Monochromatic in a hexagrid
+- Square, Full RGB in a hexagrid
+
 ## Typography
 The typeface used in the SecureDrop branding, is **Franchise Bold**. It can be downloaded from the files directory in this repo (click on the "code" tab, up above). Nothing more is known about Franchise, unfortunately—as it's not a well established type family, and there appear to be multiple variations of it everywhere. 
 ![Franchise Family](https://github.com/freedomofpress/securedrop-ux/blob/main/FranchiseFont.png)
