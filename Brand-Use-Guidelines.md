@@ -1,5 +1,7 @@
+_Note: Until this sentence is removed, this entire page should be considered a draft. It was thrown together by Nina, as a regurgitation of all that's in my head; and I really look forward to a new designer taking-on the finalization of this! Seriously, tho—no lawyers, this is a Brand Use Guide, not a trademark guide. xoxo_
+
 # Brand Story
-The origins of the SecureDrop brand are not very well known, and are probably best documented in what can be scraped from the web. It [began as Strongbox](https://www.newyorker.com/news/news-desk/strongbox-and-aaron-swartz), then was branded by The New Yorker as DeadDrop. At some point it matured into SecureDrop. 
+The origins of the SecureDrop brand are not very well known, and are probably best documented in what can be scraped from the web. It [began as Strongbox](https://www.newyorker.com/news/news-desk/strongbox-and-aaron-swartz), then was branded by The New Yorker as DeadDrop. At some point it matured into SecureDrop. note: Conor should be interviewed, and Trevor, to learn more history!
 
 What is known, is that when current contributors engaged with the project ~2015, there was the SecureDrop _lettermark_ (aka "the cube") and there was a distinctive typeface used for the SecureDrop _wordmark_ (and the letterforms within the lettermark). To help with disambiguating branding terminology, [this quick article](https://designtlc.com/what-is-the-difference-between-a-logotype-logomark-and-logo-lockup/) is suggested.
 
