@@ -82,8 +82,12 @@ As such, the _RGB Cube_ and the _Transluscent Halftone_ version from the current
 A few points that may or may not be relevant to each person's individual needs with the logo:
 <details><summary><b>It was updated in 2019</b></summary>In 2018, Ura Design in Albania was awarded an Open Tech Fund grant to update SecureDrop's branding. It was <a href="https://github.com/freedomofpress/securedrop-styleguide">from that engagement</a>, that today's cube-colors find their roots. <img width="893" alt="SecureDrop logos from 2014 until today" src="https://user-images.githubusercontent.com/8262612/155864599-cbe8db43-4b0f-4a21-b8ad-c9075a86a35a.png"></details>
 <details><summary><b>It's also not "square"</b></summary><p>See the yellow sliver between the top of the blue cube an the black line? That is the tiiny gulf between what would make the regular logomark a truly square hexagon, and how the artwork exists for use outside a grid of hexagons.</p><p>Why not just make it square to keep things simple? Well, outside of a grid with other hexagons, the inferred lighting and the skew of the lock, all suggest dimensionality. When the stand-alone cube is a perfect hexagon, it just looks "off." Proportions matter.</p><img src="https://user-images.githubusercontent.com/8262612/155861789-47c42e88-cac9-49e0-b560-b0960f1b4d76.png" alt="Comparison of SecureDrop's cube lettermark to a perfect magenta hexagon"></details>
- <details><summary><em>...unless it's being used within a grid of hexagons!</em></summary>image and a few sentences</details>
-<details><summary><b>We love our hexagons!</b></summary>Link to GDrive, maybe an image</details>
+ <details><summary><em>...unless it's being used within a grid of hexagons!</em></summary>
+<img src="https://user-images.githubusercontent.com/8262612/155899289-5461cc99-1e41-4652-baaa-70204e7111a7.gif">
+<p>Because, yes, we love our hexagons. :) <a href="https://drive.google.com/drive/folders/16aAqCmYlA0yY4xFEdPfbE3YPeZ1uRCR6?usp=sharing">Directory in GDrive</a> with abundant hexagrid and animated hexagon explorations.</p>
+<img src="https://user-images.githubusercontent.com/8262612/155899314-09ab702e-0a97-4761-b25a-b401b4ad1cfb.gif">
+
+</details>
 
 
 ## Typography
