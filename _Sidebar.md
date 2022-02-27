@@ -23,7 +23,7 @@
 
 ### [[User Research]]
 - [Survey Resources](https://github.com/freedomofpress/securedrop-ux/wiki/Survey-Resources)
-- [Redaction Guide](https://github.com/freedomofpress/securedrop-ux/wiki/Redaction-Guide) 
+- [Redaction Guide](https://docs.google.com/document/d/1JS8BcOm8EorVNufKRlCDh21tQAJW__oKnaoSU-K5AX0/edit?usp=sharing) 
 - [Template Docs](https://drive.google.com/drive/folders/1uUMgGrntGb_MUZdsu3omVLDWJJJfXZDi?usp=sharing)
   - _FPF Only: UxR Participant Disclosure, New Study Template, Email Templates, etc., from +2019_ 
 - [Digital UxR Tools](https://github.com/freedomofpress/securedrop-ux/wiki/Digital-tool-resources-for-research)
