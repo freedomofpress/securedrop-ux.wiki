@@ -11,20 +11,23 @@ Harris Lapiroff's 2018 design for [the SecureDrop website](https://securedrop.or
 
 Unfortunately the project-files Harris had developed with his team at the time, no longer exist; but [a folder does exist on FPF's GDrive](https://drive.google.com/drive/folders/16aAqCmYlA0yY4xFEdPfbE3YPeZ1uRCR6?usp=sharing) with explorations Nina did of a re-created grid in Photoshop, Illustrator, and Sketch. 
 
-# Brand Use Guidelines
-Freedom of the Press Foundation (“FPF”) has implemented these guidelines to protect the integrity of the SecureDrop brand to ensure that users continue to view the SecureDrop name and trademark as signifying a trusted source for secure file transmission software. 
+# Brand Use Guidelines(ish)
+To date, [this PDF](https://drive.google.com/file/d/1ep__GPRg7tBquMs0hfGzztXieOq4wxCK/view?usp=sharing) that was circulated for the 1.0 release of SecureDrop, is the closest to a comprehensive brand use guidelines, to date. 
 
-These guidelines describe the only acceptable uses of the SecureDrop brand assets, including the SecureDrop name and logo. By using any of the SecureDrop brand assets, you consent to be bound by these guidelines.
+From [David's GDoc](https://docs.google.com/document/d/1xc5snbX0q1ZCftnVxPaFz6V6xtuasGVhG6fY4uSI2FI/edit?usp=sharing) created with support from FPF lawyer, to begin this process in early 2019 (Nina was marooned on Workstation island at the time):
+> Freedom of the Press Foundation (“FPF”) has implemented these guidelines to protect the integrity of the SecureDrop brand to ensure that users continue to view the SecureDrop name and trademark as signifying a trusted source for secure file transmission software. 
 
-## Who these guidelines were written for
+> These guidelines describe the only acceptable uses of the SecureDrop brand assets, including the SecureDrop name and logo. By using any of the SecureDrop brand assets, you consent to be bound by these guidelines.
+
+## Who guidelines should be written for
 - **FPF folks** needing SecureDrop branding for fundraiser materials, swag, or other FPF created digital or printed materials.
 - **Newsroom, NGO, or Government customers** desiring use of the SecureDrop brand on their Landing Page, and/or digital ad units to encourage tips.
 - Customers desiring use of the SecureDrop brand for _internal_ staff use.
 - NGOs or individuals desiring use of the SecureDrop brand for printed or digitally published **training or safety guides**.
-  - Note: This use requires prior consent from an FPF employee, before proceeding. 
+  - Note: This use should require prior consent from an FPF employee, before proceeding. 
 - **Funders** seeking to include SecureDrop branding on a page listing supported projects.
 - **Peer/partner projects** desiring use of SecureDrop branding for printed artifacts used at conferences, hackathons, or other events.
-  - Note: This use requires prior consent from an FPF employee, before proceeding. 
+  - Note: This use should prior consent from an FPF employee, before proceeding. 
 
 How large will you need a logo to be, in it's end implementation?
 How will that end implementation be produced—by pixels on a screen, by a swag vendor, or by a print shop that you're working with?
@@ -50,14 +53,17 @@ Analog reproduction without Pantone Matching System (PMS) inks is strongly disco
 <img width="702" alt="Colour" src="https://user-images.githubusercontent.com/8262612/155864202-7212fd13-ce9c-4300-9553-c074969f18db.png">
 
 ## Logo
-<img width="790" alt="Terminology" src="https://user-images.githubusercontent.com/8262612/155864657-9cd12df6-42be-435c-8c9e-281f7bdc16d7.png">
-
 ### Lockups
-- Inline & why
-- Stacked & Why
+<img width="790" alt="Terminology" src="https://user-images.githubusercontent.com/8262612/155864657-9cd12df6-42be-435c-8c9e-281f7bdc16d7.png">
+There are currently two presentations of the SecureDrop lockup, today: the "Stacked" presentation and the "Inline" presentation.
+
+Historically, the product logo SecureDrop installs with 
 
 ### The "Cube"
-The Solid Monochromatic version was created in 2019, and never really took-off; I suspect because it was not clearly documented which variation was intended for which size, and how to use. 
+The Solid Monochromatic version was created in 2019, and never really took-off. [Explorations were done](https://drive.google.com/file/d/1ep__GPRg7tBquMs0hfGzztXieOq4wxCK/view?usp=sharing) to update the website's primary logo with it, and they just weren't that great. It could likely be great for customer landing pages, but a proper design guide for this version would need to be created to evangelize those.
+
+As such, the _RGB Cube_ and the _Transluscent Halftone_ version from the current website, are the two most common in use. The Solid Monochromatic version is however, in use in the minimized header for the website. 
+
 A few points that may or may not be relevant to each person's individual needs with the logo:
 <details><summary><b>It was updated in 2019</b></summary>In 2018, Ura Design in Albania was awarded an Open Tech Fund grant to update SecureDrop's branding. It was [from that engagement](https://github.com/freedomofpress/securedrop-styleguide), that today's cube-colors find their roots. <img width="893" alt="SecureDrop logos from 2014 until today" src="https://user-images.githubusercontent.com/8262612/155864599-cbe8db43-4b0f-4a21-b8ad-c9075a86a35a.png"></details>
 <details><summary><b>It's also not "square"</b></summary><p>See the yellow sliver between the top of the blue cube an the black line? That is the tiiny gulf between what would make the regular logomark a truly square hexagon, and how the artwork exists for use outside a grid of hexagons.</p><p>Why not just make it square to keep things simple? Well, outside of a grid with other hexagons, the inferred lighting and the skew of the lock, all suggest dimensionality. When the stand-alone cube is a perfect hexagon, it just looks "off." Proportions matter.</p><img src="https://user-images.githubusercontent.com/8262612/155861789-47c42e88-cac9-49e0-b560-b0960f1b4d76.png" alt="Comparison of SecureDrop's cube lettermark to a perfect magenta hexagon"></details>
