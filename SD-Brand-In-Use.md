@@ -59,7 +59,7 @@ Analog reproduction without Pantone Matching System (PMS) inks is strongly disco
 <img width="702" alt="Colour" src="https://user-images.githubusercontent.com/8262612/155864202-7212fd13-ce9c-4300-9553-c074969f18db.png">
 
 ## Logo
-![Versions2](https://user-images.githubusercontent.com/8262612/155874320-8dccaa43-a390-4dd4-af58-635671adf5a1.png)
+<img src="https://user-images.githubusercontent.com/8262612/155874320-8dccaa43-a390-4dd4-af58-635671adf5a1.png" alt="Different Lockups" width="967" height="356">
 <img width="790" alt="Terminology" src="https://user-images.githubusercontent.com/8262612/155864657-9cd12df6-42be-435c-8c9e-281f7bdc16d7.png">
 
 There are currently two presentations of the SecureDrop lockup, today: the "Over-Under" presentation and the "Side-By-Side" presentation. Within each, there are composite (RGB), monochromatic, and halftone (or, translucent) treatments. 
@@ -69,6 +69,8 @@ Historically, the product logo SecureDrop installs with is a 500x500 large squar
 ### The "Cube"
 The Solid Monochromatic version was created in 2019, and never really took-off. [Explorations were done](https://drive.google.com/file/d/1ep__GPRg7tBquMs0hfGzztXieOq4wxCK/view?usp=sharing) to update the website's primary logo with it, and they just weren't that great. It could likely be great for customer landing pages, but a proper design guide for this version would need to be created to evangelize those.
 
+<img src="https://user-images.githubusercontent.com/8262612/155897051-66f68502-1292-4493-a5b0-94f7f6b83998.png" width="445" height="261">
+
 As such, the _RGB Cube_ and the _Transluscent Halftone_ version from the current website, are the two most common in use. The Solid Monochromatic version is however, in use in the minimized header for the website. 
 
 A few points that may or may not be relevant to each person's individual needs with the logo:
@@ -76,15 +78,7 @@ A few points that may or may not be relevant to each person's individual needs w
 <details><summary><b>It's also not "square"</b></summary><p>See the yellow sliver between the top of the blue cube an the black line? That is the tiiny gulf between what would make the regular logomark a truly square hexagon, and how the artwork exists for use outside a grid of hexagons.</p><p>Why not just make it square to keep things simple? Well, outside of a grid with other hexagons, the inferred lighting and the skew of the lock, all suggest dimensionality. When the stand-alone cube is a perfect hexagon, it just looks "off." Proportions matter.</p><img src="https://user-images.githubusercontent.com/8262612/155861789-47c42e88-cac9-49e0-b560-b0960f1b4d76.png" alt="Comparison of SecureDrop's cube lettermark to a perfect magenta hexagon"></details>
  <details><summary><em>...unless it's being used within a grid of hexagons!</em></summary>image and a few sentences</details>
 <details><summary><b>We love our hexagons!</b></summary>Link to GDrive, maybe an image</details>
-<details><summary><b>Variations of the +2019 cube</b></summary>Images, link to PDF expo, some writing</details>
-In its current form, the cube exists in three variations for 3rd party use:
-- Non-Square, Full RGB: PDF · In Figma
-- Non-Square, Halftone Monochromatic: PDF · In Figma
-- Non-Square, Solid Monochromatic: PDF For Small (-75px) Use · PDF For Large (+75px) Use
 
-For internal FPF use or for special projects, the "Square" versions for use in a hexagrid, also exists:
-- Square, Solid Monochromatic in a hexagrid
-- Square, Full RGB in a hexagrid
 
 ## Typography
 The typeface used in the SecureDrop branding, is **Franchise Bold**. It can be downloaded from the files directory in this repo (click on the "code" tab, up above). Nothing more is known about Franchise, unfortunately—as it's not a well established type family, and there appear to be multiple variations of it everywhere. 
@@ -110,14 +104,3 @@ In swag or printed materials FPF produces, brand use accuracy mostly matters in 
 
 TL;DR, pls spend the money on more developers for SD, or on technical writers making a Source User Guide or Source Safety Guide materials... and not on a lawyer's time or team effort, on this stuff. :) 
  
-
-**Tentative outline of what will go here...**
-- Downloadable PDF to send to customers, for implementing SD branding on their landing pages
-  - Slightly adapted version of what was done in 2019 when the logo update rolled-out
-- PMS, RGB, CMYK palettes
-  - Explain how SD colors are uniquely RGB and bork when directly converted; hence, use custom/adjusted conversion that will be provided
-- Logo artwork
-  - Downloadable SVG, PNG, and PDF/AI files
-- Basic Do/Don't guide for using the identity assets
-- Explanded below blab on Franchise font w/ link to download from repo
-- Branding "history" blurb, crediting Ura and also if Conor/Trevor know, who created the OG SD branding
