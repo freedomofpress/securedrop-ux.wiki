@@ -15,6 +15,8 @@ Harris Lapiroff's 2018 design for [the SecureDrop website](https://securedrop.or
 
 Unfortunately the project-files Harris had developed with his team at the time, no longer exist; but [a folder does exist on FPF's GDrive](https://drive.google.com/drive/folders/16aAqCmYlA0yY4xFEdPfbE3YPeZ1uRCR6?usp=sharing) with explorations Nina did of a re-created grid in Photoshop, Illustrator, and Sketch. 
 
+Voice/tone and other brand elements have of course evolved organically, over the years—and have yet to be concretely documented. Some effort was made with the styleguide Ura was funded to develop (in Jekyll, so not maintained for many reasons) however a fresh start from a new set of eyes and perspective, would likely be very welcome!
+
 # Brand Use Guid... someday it'll happen!
 To date, [this PDF](https://drive.google.com/file/d/1ep__GPRg7tBquMs0hfGzztXieOq4wxCK/view?usp=sharing) (authored by Nina) that was circulated for the 1.0 release of SecureDrop, is the closest artifact that exists, to a comprehensive brand use guidelines to date. So, yes: lots of room to grow!
 
