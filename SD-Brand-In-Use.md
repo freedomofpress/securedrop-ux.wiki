@@ -51,6 +51,12 @@ A legal finger-wag of bullets for the Trademark guide that should be presented v
 > - Use the SecureDrop name in a way that implies an affiliation with, or sponsorship, endorsement, or approval by FPF of your products or services, unless express consent has been granted by Freedom of The Press Foundation's counsel or ED, Trevor Timm.
 
 ## Color
+### Evolution
+<details><summary><b>Color in the SD Cube</b></summary>
+<img src="https://user-images.githubusercontent.com/8262612/156845777-c5c1084d-5722-4f01-bbc4-247338ec8d13.png"></details>
+SecureDrop began in the world of Blurple, and has since evolved into a garden of sparkling RGB-specific hues from Smurfette to Cerulean, to Lazuli to Grimace. In 2019 the colors were updated to what is currently nicknamed the "tee-shirt palette." Design efforts in support of the Workstation needed to bring-in a greater diversity of hues, as well as colors that work well on low-contrast Lenovo displays; so the current palette seen below, came to be. It was further extended to include the Web UIs, and was used in developing the design system for the Source Inversion of the Source UI.
+<img src="https://user-images.githubusercontent.com/8262612/156845764-a06e9c03-1660-4883-b827-f316da63d700.png">
+
 ### Analog vs Digital
 When printing analog artifacts (swag, banners, brochures) each vendor's unique process and [color space](https://en.wikipedia.org/wiki/Color_space) for both [prepress](https://en.wikipedia.org/wiki/Prepress) and on-press processes, needs to be considered in choosing artwork to use. The SecureDrop colors are **specifically RGB-spectrum colors** that can easily be distorted (or "muddled") with an incorrect CMYK conversion; which many modern "direct-to-print" devices will often do. 
 
