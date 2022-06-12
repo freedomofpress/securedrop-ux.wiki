@@ -1,5 +1,5 @@
 ## Problem 
-#### Current web-based Journalist experience is cumbersome and time-intensive.
+#### SecureDrop's current web-based Journalist experience is cumbersome and time-intensive.
 Multi-device (6!) experience is confusing and time-involved. Dependence on, [Tails](https://tails.boum.org/) (a [live USB](https://en.wikipedia.org/wiki/Live_USB) operating system for USB sticks) hampers host orgs with manual maintenence burdens, and end-users with Tails usability issues—which have proven to not be trivial—despite respect and immense gratitude from *__all__* users for best-in-breed security benefits. 
 > <details><summary>Read More</summary>
 > Time-on-task for each new check of SD by journalists within smaller news orgs imposes workflow burden that is speculated to influence source disengagement via subsequent infrequency of use by journalists; time-on-task for all users in newsrooms of all sizes, feels excessive. The current architecture's encryption needs additionally make it impossible for journalists to immediately access relevant metadata, which is hypothesized to force the creation a manual-spreadsheet "log" to overcome.
